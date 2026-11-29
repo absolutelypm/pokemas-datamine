@@ -135,7 +135,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
-			Present no.5 🍬 None x1
+			Present no.5 🍬 5★ Custom Move Candy (Arc Suit Gladion & Silvally) x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
@@ -163,7 +163,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
-			Present no.10 🍬 None x1
+			Present no.10 🍬 5★ Custom Move Candy (Arc Suit Gladion & Silvally) x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
@@ -408,7 +408,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
-			Present no.5 🍬 None x1
+			Present no.5 🍬 5★ Custom Move Candy (Arc Suit Hau & Raichu) x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
@@ -436,7 +436,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
-			Present no.10 🍬 None x1
+			Present no.10 🍬 5★ Custom Move Candy (Arc Suit Hau & Raichu) x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Paid) | Limit Scout: 1
@@ -743,7 +743,7 @@ Require
 		Scout Points get: 1
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.1  None x1
+			Present no.1  5★ Great Scout Ticket P x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -751,7 +751,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.3  None x1
+			Present no.3  5★ Great Scout Ticket P x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -759,7 +759,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.5  None x1
+			Present no.5  5★ Great Scout Ticket P x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -767,7 +767,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.7  None x1
+			Present no.7  5★ Great Scout Ticket P x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -775,7 +775,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.9  None x1
+			Present no.9  5★ Great Scout Ticket P x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -783,7 +783,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.11  None x1
+			Present no.11  5★ Great Scout Ticket P x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -866,7 +866,7 @@ Require
 	Tier 3
 	Sync Pair Scout ×11
 		x2000 💎 Gems (Paid) | Limit Scout: 1
-			Present no.1  None x1
+			Present no.1  5★ Great Scout Ticket O x1
 	Tier 4
 	Sync Pair Scout ×11
 		x2500 💎 Gems (Paid) | Limit Scout: 1
@@ -932,7 +932,7 @@ Require
 		Scout Points get: 1
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.1  None x1
+			Present no.1  5★ Great Scout Ticket Q x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -940,7 +940,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.3  None x1
+			Present no.3  5★ Great Scout Ticket Q x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -948,7 +948,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.5  None x1
+			Present no.5  5★ Great Scout Ticket Q x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -956,7 +956,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.7  None x1
+			Present no.7  5★ Great Scout Ticket Q x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -964,7 +964,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.9  None x1
+			Present no.9  5★ Great Scout Ticket Q x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
@@ -972,7 +972,7 @@ Require
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
-			Present no.11  None x1
+			Present no.11  5★ Great Scout Ticket Q x1
 		Scout Points get: 33
 	Sync Pair Scout ×11
 		x3000 💎 Gems (Non-Paid) | Limit Scout: 1
