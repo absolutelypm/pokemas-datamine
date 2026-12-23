@@ -1,0 +1,545 @@
+=========================================
+1. No. 141 Hop (New Year's 2027) & Dubwool (Male♂️)
+2. No. 192 Arc Suit Grusha & Cetitan (Male♂️)
+3. No. 234 Arc Suit Kieran & Hydrapple (Male♂️)
+4. No. 259 Corbeau & Garbodor (Male♂️)
+5. No. 259 Corbeau & Scolipede (Male♂️)
+6. No. 93 Jasmine & Mareep (Female♀️)
+=========================================
+
+No. 141 Hop (New Year's 2027) & Dubwool (Male♂️)
+
+Dialog 5 Stars: Winter festivals can be cold, but that won’t stop me!
+Descriptions: Hop became the head organizer of a winter festival. When all of Pasio lost electricity, he resolved the crisis with Dubwool by his side.
+Role: Sprint | EX Role 🌈: Support
+Type: Normal | Weakness: Fighting
+Rarity: ⭐⭐⭐⭐⭐
+Expedition 🤝: Rare ↑2 Soothing ↓1 Wistful ↓1
+Method: ☀️🍁❄️🌸 Seasonal Scout
+EX Color 👕🌈: Yes✅
+👥 Team Skill
+1. Normal Sprint
+2. Galar Sprint
+3. Rival Sprint
+4. Seasonal Outfit Sprint
+5. Galar Adventurer Sprint
+
+Sync Pair Available: 8/1/2027 06:00:00
+EX Effect Available: 8/1/2027 06:00:00
+EX Role Available: 8/1/2027 06:00:00
+
+⚔️ Moves Details ⚔️
+Move 1: Double-Edge
+Type: Normal
+Category: Physical
+User: Pokemon
+Description: The user also takes 25% of the damage it dealt to the target.
+Power: 167 (1)/200 (5↑ MAX) | Accuracy: 100 | Gauge: 3 | Target: An opponent | Effect Tag: Recoil | Max uses: --
+
+Move 2: Move Gauge Boost
+Category: Status
+User: Pokemon
+Description: Charges the user’s move gauge by three.
+Power: -- | Accuracy: -- | Gauge: -- | Target: Self | Effect Tag: -- | Max uses: 2
+
+Move 3: Springy Mega Kick
+Type: Normal
+Category: Physical
+User: Pokemon
+Description: Activation Condition: When your team’s sync pair uses a sync move once. Deactivation Condition: When this move is used. Never misses. Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one to three ranks at random. (The increase is the same for all allied sync pairs.)
+Power: 600 (1)/720 (5↑ MAX) | Accuracy: -- | Gauge: 2 | Target: An opponent | Effect Tag: Sure Hit | Max uses: --
+
+Move 4: My Victory!
+Category: Status
+User: Trainer
+Description: Raises the user’s Attack by four stat ranks. Raises the user’s critical-hit rate by three stat ranks. Applies the Enduring effect to the user.
+Power: -- | Accuracy: -- | Gauge: -- | Target: Self | Effect Tag: -- | Max uses: 1
+
+Sync Move: Up to the Challenge Normal Impact
+Type: Normal
+Category: Physical
+User: Pokemon
+Description: The more the user’s Attack is raised, the greater the power of this attack.
+Power: 250 (1)/300 (5↑ MAX) | Accuracy: -- | Gauge: -- | Target: An opponent | Effect Tag: -- | Max uses: --
+
+🛡️ Passive Details 🌟
+Passive 1: The True Start of Our Adventure!
+Reduces the MP for the user’s Move Gauge Boost by one and grants all of the following effects after your team’s sync pair uses their sync move: Reduces the user’s sync move countdown by three. Charges the user’s move gauge by six.
+
+Passive 2: Move: Free Move Next & Recoil Removal 9
+Applies the Free Move Next effect to the user when its move is successful. Negates recoil damage when using moves that have the Recoil effect tag.
+
+Passive 3: Vigilance
+Protects the user against critical hits.
+
+
+📊 Base Stats 📊
+Lv. 1
+HP : 98 | Attack : 20 | Defense : 17 | Sp. Atk : 17 | Sp. Def : 15 | Speed : 17
+
+Lv. 140
+HP : 652 | Attack : 448 | Defense : 190 | Sp. Atk : 424 | Sp. Def : 179 | Speed : 353
+
+Lv. 150
+HP : 682 | Attack : 472 | Defense : 200 | Sp. Atk : 446 | Sp. Def : 187 | Speed : 371
+
+Lv. 200
+HP : 832 | Attack : 592 | Defense : 250 | Sp. Atk : 556 | Sp. Def : 227 | Speed : 461
+
+
+
+----
+-------------------------------END-------------------------------
+
+No. 192 Arc Suit Grusha & Cetitan (Male♂️)
+
+Dialog 5 Stars: I guess it’s pretty cool to feel passionate about what I’m doing.
+Descriptions: Grusha has drawn out the power of his sync stone ultimate and received the blessing of Arceus. He tackles challenges head-on together with Cetitan.
+Role: Multi | EX Role 🌈: Support
+Type: Ice | Weakness: Steel
+Rarity: ⭐⭐⭐⭐⭐
+Expedition 🤝: Rare ↑2 Fiery ↓1 Soothing ↓1
+Method: ✨🌟 Arc Suit Fair Scout
+EX Color 👕🌈: Yes✅
+👥 Team Skill
+1. Ice Multi
+2. Paldea Multi
+3. Gym Leader Multi
+4. Arc Suit Multi
+5. Scarf Multi
+
+Sync Pair Available: 17/1/2027 06:00:00
+EX Effect Available: 17/1/2027 06:00:00
+EX Role Available: 17/1/2027 06:00:00
+
+⚔️ Moves Details ⚔️
+Move 1: Almighty Ice Fang
+Type: Ice
+Category: Physical
+User: Pokemon
+Description: Activation Condition: When there is at least one Pokémon with a lowered Type Rebuff on the opponent’s field of play. Deactivation Condition: Cannot be deactivated. Has a chance (10%) of making the target flinch. Has a chance (10%) of leaving the target frozen. The power and chance of applying additional effects of this move are not lowered even if there are multiple targets. Raises the Defense and Sp. Def of all allied sync pairs by two stat ranks.
+Power: 100 (1)/120 (5↑ MAX) | Accuracy: 100 | Gauge: 1 | Target: All opponents | Effect Tag: -- | Max uses: --
+
+Move 2: Max Revive
+Category: Status
+User: Pokemon
+Description: Applies the Endure and Restore effect to an ally.
+Power: -- | Accuracy: -- | Gauge: 1 | Target: An ally | Effect Tag: -- | Max uses: 1
+
+Move 3: Almighty Ice Beam
+Type: Ice
+Category: Special
+User: Pokemon
+Description: Activation Condition: When the user’s Defense is raised. Deactivation Condition: Cannot be deactivated. Leaves the target frozen. Turns the field of play’s zone into an EX Ice Zone the first time this attack move is successful each battle. (An EX Ice Zone powers up Ice-type attacks.) Reduces the user’s sync move countdown by one. Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by two ranks.
+Power: 200 (1)/240 (5↑ MAX) | Accuracy: 100 | Gauge: 2 | Target: An opponent | Effect Tag: -- | Max uses: 2
+
+Move 4: Freeze and Snow!
+Category: Status
+User: Trainer
+Description: Restores the user’s HP by approximately 30% of its maximum HP. In addition, restores the HP of all allied sync pairs by approximately 20% of their maximum HP. Removes all status conditions and the flinching, confused, and trapped conditions from all allied sync pairs. Applies the Gradual Healing effect to all allied sync pairs.
+Power: -- | Accuracy: -- | Gauge: -- | Target: All allies | Effect Tag: Heals | Max uses: 2
+
+Sync Move: Weather It All Divine Avalanche
+Type: Ice
+Category: Physical
+User: Pokemon
+Description: Restores the HP of all allied sync pairs by approximately 20% of their maximum HP the first time the user’s sync move is used each battle.
+Power: 300 (1)/360 (5↑ MAX) | Accuracy: -- | Gauge: -- | Target: An opponent | Effect Tag: -- | Max uses: --
+
+🛡️ Passive Details 🌟
+Passive 1(✨): Icicle Myth
+Powers up the moves of all allied sync pairs by 10%. Reduces attack move damage taken by all allied sync pairs by 20%. The more allied sync pairs with the Ice theme you have on your team, the higher these percentages are. (Each additional sync pair powers up moves by 10% and reduces damage by 3%. The maximum power-up is 30%, and the maximum damage reduction is 26%.)
+
+Passive 2(✨): Icicle Judgment
+Raises the Ice Type Rebuff of all allied sync pairs by one rank the first time the user enters a battle each battle. Lowers the Ice Type Rebuff of all opposing sync pairs by one rank the first time the user enters a battle each battle.
+
+Passive 3: Burning Passion for the Future
+Powers up the sync moves of all allied sync pairs during a hailstorm. Reduces damage when an ally is hit by an attack move or sync move during a hailstorm. Protects all allied sync pairs from damage from a hailstorm.
+
+Passive 4: Snow Falling and Piling Up
+Causes a hailstorm when an ally turns the field of play’s zone into an Ice Zone. Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one rank when an ally activates a weather, terrain, or zone effect.
+
+Passive 5: Hail & Ice Zone Extension 3
+Extends the duration of a hailstorm when a hailstorm is caused while the user is on the field. Extends the duration of the Ice Zone when the zone turns into an Ice Zone while the user is on the field.
+
+
+📊 Base Stats 📊
+Lv. 1
+HP : 117 | Attack : 13 | Defense : 25 | Sp. Atk : 13 | Sp. Def : 24 | Speed : 12
+
+Lv. 140
+HP : 695 | Attack : 312 | Defense : 325 | Sp. Atk : 312 | Sp. Def : 324 | Speed : 331
+
+Lv. 150
+HP : 727 | Attack : 328 | Defense : 341 | Sp. Atk : 328 | Sp. Def : 340 | Speed : 349
+
+Lv. 200
+HP : 887 | Attack : 408 | Defense : 421 | Sp. Atk : 408 | Sp. Def : 420 | Speed : 439
+
+
+
+----
+-------------------------------END-------------------------------
+
+No. 234 Arc Suit Kieran & Hydrapple (Male♂️)
+
+Dialog 5 Stars: We’ll be the heroes of this story—and shine brighter than anyone!
+Descriptions: Kieran has drawn out the power of his sync stone ultimate and received the blessing of Arceus. With Hydrapple, he shines brighter than anyone.
+Role: Multi | EX Role 🌈: Strike (Special)
+Type: Grass | Weakness: Ice
+Rarity: ⭐⭐⭐⭐⭐
+Expedition 🤝: Rare ↑2 Wistful ↓2
+Method: ✨🌟 Arc Suit Fair Scout
+EX Color 👕🌈: Yes✅
+👥 Team Skill
+1. Grass Multi
+2. Paldea Multi
+3. Rival Multi
+4. Arc Suit Multi
+5. Blueberry Academy Multi
+
+Sync Pair Available: 15/1/2027 06:00:00
+EX Effect Available: 15/1/2027 06:00:00
+EX Role Available: 15/1/2027 06:00:00
+
+⚔️ Moves Details ⚔️
+Move 1: Almighty Energy Ball
+Type: Grass
+Category: Special
+User: Pokemon
+Description: Activation Condition: When the user’s Sp. Atk is raised. Deactivation Condition: Cannot be deactivated. Never misses. Lowers the target’s Sp. Def by three stat ranks. Has a chance (50%) of increasing this attack’s power by 50%.
+Power: 300 (1)/360 (5↑ MAX) | Accuracy: -- | Gauge: 2 | Target: All opponents | Effect Tag: Sure Hit | Max uses: --
+
+Move 2: Sitrus Berry
+Category: Status
+User: Pokemon
+Description: Restores an ally’s HP by approximately 20% of its maximum HP.
+Power: -- | Accuracy: -- | Gauge: -- | Target: An ally | Effect Tag: Heals, Berry | Max uses: 3
+
+Move 3: Almighty Syrup Bomb
+Type: Grass
+Category: Special
+User: Pokemon
+Description: Activation Condition: When your team’s sync pair uses a sync move once. Deactivation Condition: Cannot be deactivated. Never misses. Lowers the target’s Speed by three stat ranks.
+Power: 1000 (1)/1200 (5↑ MAX) | Accuracy: -- | Gauge: 3 | Target: An opponent | Effect Tag: Sure Hit | Max uses: 1
+
+Move 4: A Lotta Fun!
+Category: Status
+User: Trainer
+Description: Reduces the user’s sync move countdown by two. Increases the user’s Sync Move ↑ Next effect by five ranks. Applies the Enduring effect to the user.
+Power: -- | Accuracy: -- | Gauge: -- | Target: Self | Effect Tag: -- | Max uses: 1
+
+Sync Move: Nature All Around Divine Syrup Bomb
+Type: Grass
+Category: Special
+User: Pokemon
+Description: The more the target’s Sp. Def is lowered, the greater the power of this attack.
+Power: 300 (1)/360 (5↑ MAX) | Accuracy: -- | Gauge: -- | Target: An opponent | Effect Tag: -- | Max uses: --
+
+🛡️ Passive Details 🌟
+Passive 1(✨): Meadow Myth
+Powers up the moves of all allied sync pairs by 10%. Reduces attack move damage taken by all allied sync pairs by 20%. The more allied sync pairs with the Grass theme you have on your team, the higher these percentages are. (Each additional sync pair powers up moves by 10% and reduces damage by 3%. The maximum power-up is 30%, and the maximum damage reduction is 26%.)
+
+Passive 2(✨): Meadow Judgment
+Raises the Grass Type Rebuff of all allied sync pairs by one rank the first time the user enters a battle each battle. Lowers the Grass Type Rebuff of all opposing sync pairs by one rank the first time the user enters a battle each battle.
+
+Passive 3: Seven Moods Aligned
+Raises the user’s Sp. Atk by six stat ranks the first time it enters a battle each battle. Except in certain circumstances, successful hits with the user’s following attacks become critical hits: Pokémon’s moves or sync move.
+
+Passive 4: Big Attack Snack
+Reduces the MP for the user’s Sitrus Berry by one and grants all of the following effects when it uses its sync move: Powers up the user’s sync move. Restores the user’s HP by approximately 30% of its maximum HP.
+
+Passive 5: Hometown Apple Memories
+Applies the Special Move Break effect to all opposing sync pairs the first time the user’s sync move is used each battle. Turns the field of play’s terrain into Grassy Terrain the first time the user’s sync move is used each battle.
+
+
+📊 Base Stats 📊
+Lv. 1
+HP : 110 | Attack : 20 | Defense : 20 | Sp. Atk : 20 | Sp. Def : 15 | Speed : 15
+
+Lv. 140
+HP : 688 | Attack : 448 | Defense : 210 | Sp. Atk : 448 | Sp. Def : 188 | Speed : 297
+
+Lv. 150
+HP : 720 | Attack : 472 | Defense : 220 | Sp. Atk : 472 | Sp. Def : 198 | Speed : 313
+
+Lv. 200
+HP : 880 | Attack : 592 | Defense : 270 | Sp. Atk : 592 | Sp. Def : 248 | Speed : 393
+
+
+
+----
+-------------------------------END-------------------------------
+
+No. 259 Corbeau & Garbodor (Male♂️)
+
+Descriptions: The boss of the Rust Syndicate, an organization that operates in Lumiose City. He protects the city in his own way and primarily uses Poison-type Pokémon.
+Role: Tech
+Type: Poison | Weakness: Ground
+Rarity: ⭐⭐⭐⭐
+Expedition 🤝: Fiery ↑1 Soothing ↑1
+Method: 🏨 Exchange - Friendship Level-Up 100 in Lodge
+Item Exchange: 🗿 Lodge Stone (After Level 100)
+EX Color 👕🌈: No❌
+👥 Team Skill
+1. Poison Tech
+2. Kalos Tech
+4. Glasses Tech
+
+Sync Pair Available: 31/12/2026 15:00:00
+EX Effect Available: 31/12/2026 15:00:00
+
+⚔️ Moves Details ⚔️
+Move 1: Gunk Shot
+Type: Poison
+Category: Physical
+User: Pokemon
+Description: Has a chance (30%) of leaving the target poisoned.
+Power: 194 (1)/232 (5↑ MAX) | Accuracy: 80 | Gauge: 4 | Target: An opponent | Effect Tag: -- | Max uses: --
+
+Move 2: X Speed
+Category: Status
+User: Pokemon
+Description: Raises the user’s Speed by two stat ranks.
+Power: -- | Accuracy: -- | Gauge: -- | Target: Self | Effect Tag: -- | Max uses: 2
+
+Move 3: Protect
+Type: Normal
+Category: Status
+User: Pokemon
+Description: Applies the Damage Guard Next effect to the user.
+Power: -- | Accuracy: -- | Gauge: 2 | Target: Self | Effect Tag: -- | Max uses: 1
+
+Move 4: I’m Gonna Enjoy This!
+Category: Status
+User: Trainer
+Description: Applies the Move Gauge Acceleration effect to the allied field of play. Raises the user’s Attack by four stat ranks. Raises the user’s critical-hit rate by three stat ranks.
+Power: -- | Accuracy: -- | Gauge: -- | Target: Self | Effect Tag: -- | Max uses: 1
+
+Sync Move: Get Your Hands Dirty Poison Impact
+Type: Poison
+Category: Physical
+User: Pokemon
+Description: The more the target’s stats are lowered, the greater the power of this attack.
+Power: 200 (1)/240 (5↑ MAX) | Accuracy: -- | Gauge: -- | Target: An opponent | Effect Tag: -- | Max uses: --
+
+🛡️ Passive Details 🌟
+Passive 1: Hostile Environment 3
+Raises the chance of inflicting status conditions with the additional effects of moves.
+
+Passive 2: Ruthless Toxin 9
+Lowers one of the target’s following stats by two stat ranks at random when the user’s attack move is successful against a poisoned or badly poisoned opponent: Attack, Defense, Sp. Atk, Sp. Def, Speed, accuracy, or evasiveness.
+
+Passive 3: Last Word
+The user uses Explosion immediately before fainting.
+
+
+📊 Base Stats 📊
+Lv. 1
+HP : 97 | Attack : 11 | Defense : 9 | Sp. Atk : 9 | Sp. Def : 9 | Speed : 13
+
+Lv. 140
+HP : 596 | Attack : 414 | Defense : 145 | Sp. Atk : 370 | Sp. Def : 145 | Speed : 295
+
+Lv. 150
+HP : 624 | Attack : 436 | Defense : 153 | Sp. Atk : 390 | Sp. Def : 153 | Speed : 311
+
+Lv. 200
+HP : 764 | Attack : 546 | Defense : 193 | Sp. Atk : 490 | Sp. Def : 193 | Speed : 391
+
+
+
+----
+-------------------------------END-------------------------------
+
+No. 259 Corbeau & Scolipede (Male♂️)
+
+Dialog 5 Stars: There’s no way I’ll lose! There’s still so much I need to do.
+Descriptions: The boss of the Rust Syndicate, an organization that operates in Lumiose City. He protects the city in his own way and primarily uses Poison-type Pokémon.
+Role: Field | EX Role 🌈: Sprint
+Type: Poison | Weakness: Fire
+Rarity: ⭐⭐⭐⭐⭐
+Expedition 🤝: Soothing ↑1 Wistful ↑1
+Method: 🎈🌟 EX Fair Scout
+EX Color 👕🌈: Yes✅
+👥 Team Skill
+1. Poison Field
+2. Kalos Field
+4. Glasses Field
+
+Sync Pair Available: 31/12/2026 15:00:00
+EX Effect Available: 31/12/2026 15:00:00
+EX Role Available: 31/12/2026 15:00:00
+Superawakened Available: 31/12/2026 15:00:00
+
+⚔️ Moves Details ⚔️
+Move 1: Poison Jab
+Type: Poison
+Category: Physical
+User: Pokemon
+Description: Has a chance (30%) of leaving the target poisoned.
+Power: 92 (1)/110 (5↑ MAX) | Accuracy: 100 | Gauge: 3 | Target: An opponent | Effect Tag: -- | Max uses: --
+
+Move 2: Kalos Passion
+Category: Status
+User: Pokemon
+Description: Increases the Physical Moves ↑ Next effect of all allied sync pairs by one rank. Applies Kalos Circle (Physical) to the allied field of play. Kalos Circle (Physical) grants all of the following effects: Powers up the physical attack moves and physical sync moves of all allied sync pairs by 10%. Reduces physical attack move and physical sync move damage taken by all allied sync pairs by 5%. The more sync pairs with the Kalos theme that are on the allied field of play, the higher these percentages are. (Each additional sync pair powers up moves and sync moves by 10% and reduces damage by 3%. The maximum power-up is 40%, and the maximum damage reduction is 14%.)
+Power: -- | Accuracy: -- | Gauge: 2 | Target: Allied side | Effect Tag: -- | Max uses: 2
+
+Move 3: Pernicious Poison Gunk Shot
+Type: Poison
+Category: Physical
+User: Pokemon
+Description: Activation Condition: When a Kalos Circle is applied to the allied field of play. Deactivation Condition: When there are no longer any Kalos Circles applied to the allied field of play. Never misses. Lowers the target’s Defense by three stat ranks. Leaves the target poisoned. The power of this move is not lowered even if there are multiple targets. Turns the field of play’s zone into an EX Poison Zone the first time this attack move is successful each battle. (An EX Poison Zone powers up Poison-type attacks.)
+Power: 350 (1)/420 (5↑ MAX) | Accuracy: -- | Gauge: 2 | Target: All opponents | Effect Tag: Sure Hit | Max uses: 3
+
+Move 4: I’ll Lend a Hand!
+Category: Status
+User: Trainer
+Description: Applies the Supereffective ↑ Next effect to an ally. Increases the Physical Moves ↑ Next effect of an ally by two ranks.
+Power: -- | Accuracy: -- | Gauge: -- | Target: An ally | Effect Tag: -- | Max uses: 2
+
+Sync Move: Rust Syndicate Lumiose Protector Gunk Shot
+Type: Poison
+Category: Physical
+User: Pokemon
+Description: Become Mega Scolipede until the end of battle.
+Power: 160 (1)/192 (5↑ MAX) | Accuracy: -- | Gauge: -- | Target: An opponent | Effect Tag: -- | Max uses: --
+
+🛡️ Passive Details 🌟
+(🌅🌟) Superawakened Passive: Outlaw Hero for the Masses
+Powers up the sync moves of all allied sync pairs when a circle applies to the allied field of play. Reduces the user’s sync move countdown by one the first time its sync move is used each battle. Applies Kalos Circle (Physical) to the allied field of play the first time the user’s sync move is used each battle.
+
+Passive 1(🏅): Kalos Rush
+Reduces the user’s sync move countdown by one the first time it enters a battle each battle. When used in a co-op battle, reduces the user’s sync move countdown by one the first time your team enters a battle each battle instead. The more allied sync pairs with the Kalos theme you have on your team, the greater the reduction is. (Each additional sync pair increases the reduction by one, and the maximum reduction is three.) The effects do not stack if you have more than one sync pair on your team with passive skills of the same name.
+
+Passive 2: Repaying Lumiose with Protection
+Extends the duration of Kalos Circle (Physical) when Kalos Circle (Physical) is applied to the allied field of play. Raises the user’s Attack by six stat ranks when it enters a battle. Raises the user’s critical-hit rate by three stat ranks when it enters a battle.
+
+Passive 3: Face Any Pinch with a Smile!
+Reduces the user’s sync move countdown by three the first time it applies Kalos Circle (Physical) to the allied field of play each battle.
+
+Passive 4: The Best Part of Battle
+The power of the user’s Poison Jab is tripled. Charges the user’s move gauge by three when it uses Poison Jab.
+
+
+📊 Base Stats 📊
+Lv. 1
+HP : 95 | Attack : 20 | Defense : 15 | Sp. Atk : 13 | Sp. Def : 14 | Speed : 17
+
+Lv. 140
+HP : 649 | Attack : 356 | Defense : 192 | Sp. Atk : 336 | Sp. Def : 187 | Speed : 336
+
+Lv. 150
+HP : 679 | Attack : 374 | Defense : 202 | Sp. Atk : 354 | Sp. Def : 197 | Speed : 354
+
+Lv. 200
+HP : 829 | Attack : 464 | Defense : 252 | Sp. Atk : 444 | Sp. Def : 247 | Speed : 444
+
+
+📌 Mega Details 📌
+📊🔄 Mega Stats 📊🔄
+
+Lv. 1
+HP : 95 | Attack : 23 | Defense : 17 | Sp. Atk : 13 | Sp. Def : 14 | Speed : 17
+
+Lv. 140
+HP : 649 | Attack : 427 | Defense : 230 | Sp. Atk : 336 | Sp. Def : 187 | Speed : 336
+
+Lv. 150
+HP : 679 | Attack : 448 | Defense : 242 | Sp. Atk : 354 | Sp. Def : 197 | Speed : 354
+
+Lv. 200
+HP : 829 | Attack : 556 | Defense : 302 | Sp. Atk : 444 | Sp. Def : 247 | Speed : 444
+
+-
+
+----
+-------------------------------END-------------------------------
+
+No. 93 Jasmine & Mareep (Female♀️)
+
+Descriptions: This Gym Leader is known to have a heart that cares for Pokémon. While she appears calm and gentle, she can get quite fired up when talking about Steel-type Pokémon.
+Role: Support | EX Role 🌈: Tech
+Type: Electric | Weakness: Ground
+Rarity: ⭐⭐⭐⭐⭐
+Expedition 🤝: Wistful ↑2
+Method: 📅🎯 Monthly BP Challenge
+EX Color 👕🌈: No❌
+👥 Team Skill
+1. Electric Support
+2. Johto Support
+3. Gym Leader Support
+4. Pokéathlete Support
+5. Contest Lover Support
+
+Sync Pair Available: 1/1/2027 06:00:00
+EX Effect Available: 1/1/2027 06:00:00
+EX Role Available: 1/1/2027 06:00:00
+
+⚔️ Moves Details ⚔️
+Move 1: Thunder Shock
+Type: Electric
+Category: Special
+User: Pokemon
+Description: Has a chance (10%) of leaving the target paralyzed.
+Power: 17 (1)/20 (5↑ MAX) | Accuracy: 100 | Gauge: 1 | Target: An opponent | Effect Tag: -- | Max uses: --
+
+Move 2: Mini Potion All
+Category: Status
+User: Pokemon
+Description: Restores the HP of all allied sync pairs by approximately 20% of their maximum HP.
+Power: -- | Accuracy: -- | Gauge: -- | Target: All allies | Effect Tag: Heals | Max uses: 2
+
+Move 3: Growl
+Type: Normal
+Category: Status
+User: Pokemon
+Description: Lowers the target’s Attack by one stat rank.
+Power: -- | Accuracy: 100 | Gauge: 1 | Target: All opponents | Effect Tag: -- | Max uses: --
+
+Move 4: Er...um...
+Category: Status
+User: Trainer
+Description: Raises the Defense and Sp. Def of all allied sync pairs by four stat ranks. Applies the Gradual Healing effect to the user.
+Power: -- | Accuracy: -- | Gauge: -- | Target: All allies | Effect Tag: -- | Max uses: 1
+
+Sync Move: Sheepy Shock Electric Beam
+Type: Electric
+Category: Special
+User: Pokemon
+Description: No additional effect.
+Power: 250 (1)/300 (5↑ MAX) | Accuracy: -- | Gauge: -- | Target: An opponent | Effect Tag: -- | Max uses: --
+
+🛡️ Passive Details 🌟
+Passive 1(🏅): Electric Teamwork
+Powers up the moves of all allied sync pairs by 10%. Reduces attack move damage taken by all allied sync pairs by 10%. The more allied sync pairs with the Electric theme you have on your team, the higher these percentages are. (Each additional sync pair powers up moves by 5% and reduces damage by 2%. The maximum power-up is 20%, and the maximum damage reduction is 14%.)
+
+Passive 2: Static Cling 9
+Leaves an opponent that attacked the user paralyzed when the user is hit by an attack move.
+
+Passive 3: Hit Paralyzed Opp: Team Attack ↑ & Sp. Atk ↑ 9
+Raises the Attack and Sp. Atk of all allied sync pairs by one stat rank when the user’s attack move is successful against a paralyzed opponent.
+
+Passive 4: Endurance
+Applies the Enduring effect to the user if its HP is full when it enters a battle.
+
+
+📊 Base Stats 📊
+Lv. 1
+HP : 95 | Attack : 11 | Defense : 8 | Sp. Atk : 10 | Sp. Def : 9 | Speed : 11
+
+Lv. 140
+HP : 690 | Attack : 200 | Defense : 263 | Sp. Atk : 224 | Sp. Def : 264 | Speed : 268
+
+Lv. 150
+HP : 722 | Attack : 210 | Defense : 277 | Sp. Atk : 236 | Sp. Def : 278 | Speed : 282
+
+Lv. 200
+HP : 882 | Attack : 260 | Defense : 347 | Sp. Atk : 296 | Sp. Def : 348 | Speed : 352
+
+
+
+----
+-------------------------------END-------------------------------
+
