@@ -1,0 +1,63 @@
+🥠 Corbeau Lucky Cookie 1
+
+Passive: Poison Zone: S-Moves ↑ 4
+Description: Powers up the user’s sync move when the zone is a Poison Zone.
+
+📋 Trainer List (1):
+  - Corbeau & Scolipede (Male♂️)
+--------
+
+🥠 Rika (2) Lucky Cookie 1
+
+Passive: Brawn Sync 4
+Description: Powers up the user’s sync move when its Attack is raised.
+
+📋 Trainer List (1):
+  - Rika & Great Tusk (Genderless)
+--------
+
+🥠 Hop (New Year’s 2027) Lucky Cookie 1
+
+Passive: Defense Crush 9
+Description: Lowers the target’s Defense by one stat rank when the user’s attack move against it is successful.
+
+📋 Trainer List (1):
+  - Hop (New Year's 2027)
+--------
+
+🥠 Lear Lucky Cookie 1
+
+Passive: Brain Sync 4
+Description: Powers up the user’s sync move when its Sp. Atk is raised.
+
+📋 Trainer List (1):
+  - Lear & Hoopa (Genderless)
+--------
+
+🥠 Arc Suit Grusha Lucky Cookie 1
+
+Passive: Hit: HP Recovery 9
+Description: Restores the user’s HP when its attack move is successful.
+
+📋 Trainer List (1):
+  - Arc Suit Grusha
+--------
+
+🥠 Arc Suit Kieran Lucky Cookie 1
+
+Passive: Unfortuitous 9
+Description: Lowers one of the target’s following stats by one stat rank at random when the user’s attack move against it is successful: Attack, Defense, Sp. Atk, Sp. Def, Speed, accuracy, or evasiveness.
+
+📋 Trainer List (1):
+  - Arc Suit Kieran
+--------
+
+🥠 Grusha Lucky Cookie 1
+
+Passive: 1st S-Move: Team Physical Boost 1
+Description: Increases the Physical Moves ↑ Next effect of all allied sync pairs by one rank the first time the user’s sync move is used each battle.
+
+📋 Trainer List (1):
+  - Grusha & Cetitan (Male♂️)
+--------
+
