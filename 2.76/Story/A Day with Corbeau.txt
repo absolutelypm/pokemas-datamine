@@ -1,0 +1,31 @@
+===== A Day with Corbeau =====
+Narration: Player came across Corbeau chatting with Team Break.
+Narration: But before long, Team Break rushed out of there...
+Corbeau: Oh, did you see that?
+Corbeau: Listen, that wasn’t a fight, all right? We were just having a nice little chat.
+Corbeau: I told them to stop causing trouble for people on Pasio.
+Corbeau: I guess they’re good at following orders, because they got out of here quick.
+Corbeau: Those troublemakers are always bothering people.
+Corbeau: Well, I guess to your average person, my organization and I might seem the same.
+Corbeau: But we in the Rust Syndicate are only trying to protect the city in our own way.
+Corbeau: In Kalos, we protected Lumiose, but now that I’m on Pasio, this island is also under our protection.
+Corbeau: We use any means necessary, so it’s true some people have been wary of us.
+Corbeau: What about you? What do you think of me?
+Player: You’re a little scary.
+Corbeau: That’s fine. You should maintain a healthy distance from me.
+Player: You’re a nice person.
+Corbeau: Give me a break! Nice people don’t end up in my line of work.
+Corbeau: The truth is, wherever the Rust Syndicate goes, we always face some backlash. But that doesn’t bother me.
+Corbeau: I understood what I was getting into with this line of work.
+Corbeau: But I don’t like it when even our Pokémon are treated as suspicious.
+Corbeau: I’m sure Scolipede has gone through some rough times because of me...
+Corbeau: but he’s always been there to lend me his strength, without a single complaint.
+Corbeau: I couldn’t tell you how much it means to me that Scolipede stays with me just because he believes in me.
+Corbeau: He’s a truly amazing, reliable Pokémon.
+Corbeau: I couldn’t ask for a better partner.
+Corbeau: Scolipede and I’ve faced all kinds of pinches together, and we’ve always come out with a smile!
+Corbeau: That’s why I have to get stronger—not just for myself but for Scolipede too.
+Corbeau: As a Rust Syndicate member, I’m always ready to get my hands dirty, if that’s what it takes to protect my city.
+Corbeau: I can never go back to being squeaky clean, but I can stay true to myself and keep getting stronger.
+Corbeau: It’s the only way I know how to repay Scolipede for everything he’s done.
+Corbeau: As Scolipede’s partner, I aim to be a guy he can be proud of!

@@ -1,0 +1,167 @@
+===== Other Side Story =====
+Corbeau: Pasio, huh? Such an interesting island...
+Corbeau: Pasio has some interesting people, for sure.
+Corbeau: You seem to enjoy helping people almost as much as Paxton.
+Corbeau: I wonder, does this island attract people like you?
+
+===== An Interesting Fellow =====
+Preschooler: I think I got split up from my Eevee...
+Preschooler: D’you think you can find it for me?
+Paxton: Don’t worry—helping people and Pokémon is what Team MZ does! We’ll find your Eevee. I promise.
+Preschooler: Thank you so much!
+Paxton: OK. Player, let’s split up and get searching!
+Paxton: If either of us finds anything, let’s make sure we tell each other immediately.
+Paxton: Now, let’s get going!
+??? (Corbeau): Off helping people again, huh.
+??? (Corbeau): Coming to Pasio hasn’t changed you at all, has it, Paxton.
+??? (Corbeau): And who is that with you...?
+
+===== The Guy Only Passing By =====
+Narration: Player and Paxton split up to search for the missing Eevee. However...
+Narration: It turned out it had been cornered by Team Break!
+Masked Man (Street Thug): Huh? What’s your deal?
+Masked Woman (Punk Girl): Wait, are you here for this Eevee?
+Player: That’s right!
+Masked Man (Street Thug): Hahaha! How brave!
+Player: Stop causing trouble!
+Masked Man (Street Thug): What we do is none of your business!
+Masked Woman (Punk Girl): Are you trying to play hero or something? What’s one kid gonna do, huh?
+??? (Corbeau): Oh, but it’s not just one kid.
+Player: And you are?
+Corbeau: The name’s Corbeau. I’ve had the pleasure of working with Paxton before.
+Player: Who are you?
+Corbeau: The name’s Corbeau. Consider me a sort of handyman.
+Corbeau: Don’t worry... We’re on the same side.
+Corbeau: So, what’s the deal with you two, anyway?
+Corbeau: You sure act like you own this place.
+Masked Man (Street Thug): We’re the dreaded Team Break!
+Masked Woman (Punk Girl): Yeah! Beg all you want. We’re never giving back this Pokémon we stole!
+Corbeau: Did you say “stole”...?
+Corbeau: That’s not very nice of you, is it.
+Corbeau: That poor Pokémon must be scared... Not to mention its Trainer.
+Masked Man (Street Thug): S-so what? You got a problem?!
+Paxton: Player! Are you OK?
+Paxton: And...Mr. Corbeau?!
+Corbeau: Running around as always, eh, Paxton? You look like you’re doing well.
+Paxton: I didn’t know you were on Pasio, Mr. Corbeau!
+Paxton: And you’re helping Player look for that missing Eevee.
+Corbeau: Nah, it’s nothing like that. I was only passing by.
+Paxton: We can talk about it later! Right now, we need to get Eevee back!
+Masked Woman (Punk Girl): H-hey, this might be a bit more than we can handle.
+Masked Man (Street Thug): Yeah. There’s no way we can win two against three.
+Masked Man (Street Thug): Count yourselves lucky. We’re letting you off the hook for today!
+Corbeau: Hope that wasn’t too scary for you.
+Player: I’m fine!
+Corbeau: That’s good to hear.
+Player: Thanks for helping me!
+Corbeau: Like I said, I was just passing by.
+Corbeau: You know, the way you stood up to those two without even waiting for backup...
+Corbeau: You’ve got nerves of steel. I like you!
+Paxton: Anyway, I’m glad we found the Eevee!
+Paxton: Good job, Player!
+Paxton: Leave the rest to me. I’ll take the Eevee to our client.
+Paxton: Thank you too, Mr. Corbeau!
+Corbeau: It’s not like I actually did anything.
+Corbeau: Still, it’d be a shame to part ways now.
+Corbeau: Would you mind showing me around Pasio? I just got here, so I’m not sure what’s where.
+Corbeau: That’ll be a huge help. You’re a good kid, you know that?
+Corbeau: Well then, let me introduce myself again— properly this time.
+Corbeau: My name’s Corbeau. I arrived from Lumiose City in the Kalos region, same as Paxton.
+Corbeau: I run the Rust Syndicate...but just think of me as a friendly handyman.
+Corbeau: Now, I’ve run my mouth long enough. Why don’t you tell me about yourself?
+
+===== Who’re You Supposed to Be? =====
+Corbeau: Huh...
+Corbeau: This place is as lively as Lumiose! I guess that’s not surprising, with Trainers all over the world coming here.
+Corbeau: So, any favorite shops you’d recommend?
+Masked Man (Hiker): Hello there, you two! Might I interest you in Pasio’s signature sweet?
+Masked Woman (Rising Star): It makes a perfect souvenir!
+Corbeau: Those masks... I guess some Team Break members actually have honest work, eh?
+Corbeau: Ah. It’s styled like the Poison-type Pokémon Glimmora.
+Corbeau: I like that. Poison types are my thing.
+Masked Man (Hiker): I knew you were a discerning customer! I’ll have you know these can only be found here. They’re very special!
+??? (Sawyer): You there! You two shopkeepers!
+Sawyer: This shop was reported to be selling stolen goods. We’re going to have to check your inventory!
+Masked Man (Hiker): That’s a baseless accusation! What proof do you have?!
+Corbeau: What’s all the commotion?
+Rika: Sorry ’bout all the noise...
+Rika: Oh, hey, Player! Fancy meeting you here!
+Player: What’s going on?
+Rika: Well, thing is...our stock of Pasio’s signature sweets was stolen.
+Player: Were these sweets stolen?
+Rika: That’s right. We have proof they did it, too. I swear, this bunch is only trouble.
+Rika: My boss’s Glimmora was the model for Pasio’s signature sweets’ packaging, so...
+Rika: She sent good ol’ Rika to investigate.
+Rika: Oh, sorry for chattin’ up a storm and ignoring you, sir.
+Corbeau: Don’t worry about it. But...who’re you supposed to be?
+Rika: I’m Rika, one of Paldea’s Elite Four. At your service!
+Corbeau: I’m Corbeau. I’m as good as any Elite Four member when it comes to Pokémon battles. Nice to meet you.
+Rika: Nahahaha! That’s some way to introduce yourself!
+Rika: Y’know, you seem easy to talk to. I think we’re gonna get along just fine!
+Corbeau: Well, I only just made it to Pasio. I’d be grateful if you could show me around.
+Rika: Not to worry! Good ol’ Rika will get you sorted in no time!
+Rika: But first...I need to deal with these two troublemakers.
+Rika: We’ve enough evidence to prove everything! Your time’s up!
+Masked Man (Hiker): Blast! This is gonna ruin our business!
+Masked Man (Hiker): Take THIS!
+Sawyer: Smokescreen?! Blast... *cough cough*
+Sawyer: Gah, they got away!
+Rika: I can’t believe I fell for that! I gotta go after them!
+Rika: Player! Corbeau! We’ll catch up later!
+Rika: ...Wait, where’s Corbeau?
+
+Masked Man (Hiker): Heh heh heh, that showed ’em! They’ll never catch us!
+Masked Woman (Rising Star): They’ll be after us soon. Quick, let’s find somewhere to sell this stuff!
+Corbeau: Hello there, you two. Where do you think you’re going?
+Masked Man (Hiker): Huh?! You!
+Corbeau: Odd of you to run off like that, when I was looking to buy those sweets.
+
+===== I’ll Be Keeping You Company =====
+Corbeau: Come on, won’t you sell me some?
+Masked Man (Hiker): Get out of our way!
+Corbeau: Aww, poor us! It sounds like they’re not going to sell us any after all, Scolipede.
+Masked Man (Hiker): Why do you keep going on about those sweets?!
+Masked Woman (Rising Star): What’s this guy’s deal?
+Masked Man (Street Thug): Hey, you lot! What’s the situation on those Pasio sweets you stole and—
+Masked Woman (Punk Girl): Look! It’s that guy from earlier!
+Corbeau: Ooh, I see. Seems you steal more than just Pokémon, eh?
+Masked Man (Hiker): Come on, let’s get him!
+Masked Woman (Rising Star): Yeah! We outnumber you!
+Corbeau: Four against one, huh? Shouldn’t be a problem.
+Masked Man (Street Thug): You think we’re a joke?!
+Corbeau: You’re the one joking if you think you can beat me. My Scolipede’s pretty strong, you know.
+
+Masked Man (Street Thug): Wait for us, boss!
+Corbeau: How long are you four planning to follow me around, exactly?
+Rika: What’s goin’ on, Corbeau? Since when do you have groupies?
+Masked Woman (Punk Girl): The boss was so cool and strong in battle! We want to learn from him!
+Masked Man (Hiker): We’re ready to follow him anywhere!
+Corbeau: *sigh* Fine. Do what you like.
+Masked Man (Street Thug): Yes! We won’t let you down, boss!
+Corbeau: If you want to call me “boss,” you’d better stop causing trouble.
+Masked Woman (Rising Star): Yes, sir!
+Corbeau: From now on, I expect you to help people. Got that?
+Masked Man (Hiker): You got it! No more mischief. We’ll work for people, Pokémon, and society itself!
+Corbeau: That’s the right attitude, but you’d better mean it. Now go—and do your best.
+Paxton: Those people... Did you have any trouble with them?
+Corbeau: No, nothing serious. We just had a big old Pokémon showdown together.
+Rika: It was one heck of a battle! Don’t get to see somethin’ like that too often!
+Rika: When ol’ Rika caught up, Scolipede had already Mega Evolved!
+Rika: Corbeau was truly amazing!
+Corbeau: What’s with all the praise? It’s not like I’ve anything to give you in return.
+Rika: Nahahaha! We’re the ones who should be givin’ YOU something—for all your help!
+Rika: Here ya go! Your own set of Pasio’s signature sweets! Sawyer was real grateful too, you know.
+Corbeau: I was curious about these. I’ve never seen anything like them in Lumiose. Much obliged.
+Corbeau: Tell me, Player... Are there more like Team Break on this island?
+Player: There are.
+Corbeau: I see. Pasio’s certainly a lively place, isn’t it.
+Player: Yes—that’s why we stand up to them.
+Corbeau: You’ve got spirit, but you’d better not go charging into things alone, got it?
+Corbeau: You know...
+Corbeau: I think I’ll stay here for a while.
+Paxton: In that case, let’s work together again to keep this city safe!
+Corbeau: Somehow I knew you’d say that.
+Corbeau: It’s going to take more than a day to explore Pasio...
+Corbeau: And if there are still troublemakers like those fools, then I want to help where I can.
+Corbeau: I think that’s what he would want, too...
+Corbeau: So from now on, I’ll be keeping you company. Hope you don’t mind.

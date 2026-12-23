@@ -1,0 +1,48 @@
+===== A Special Day with Corbeau: Part 1 =====
+Narration: Team Break had surrounded Player in an alley.
+Narration: Suddenly, Team Break’s faces all went white, and they took off running...
+Corbeau: Are you all right?
+Corbeau: There are troublemakers everywhere you go.
+Corbeau: But I don’t think they’ll try anything else while I’m on the lookout.
+Corbeau: Why were so many surrounding you?
+Corbeau: You were trying to stop Team Break from causing more trouble?
+Corbeau: You know what could happen if you face them alone, right?
+Corbeau: You’re awfully reckless.
+Corbeau: I guess that’s why everyone around you can’t leave you alone.
+Player: (Say thanks.)
+Corbeau: You’re a good kid.
+Corbeau: But don’t try that again. Leave that kind of dirty work to me.
+Player: (Say you were fine by yourself.)
+Corbeau: Don’t confuse recklessness with courage.
+Corbeau: If you keep trying to act tough, one of these days, you’re going to get hurt.
+Corbeau: But I can’t say I don’t understand.
+Corbeau: When I see you in action, I can’t look away.
+Corbeau: I like people who attack problems head-on.
+Corbeau: If you keep charging ahead, maybe you’ll make it all the way to the top of Pasio.
+Corbeau: I’ll be there to celebrate when you do— so give it your all.
+
+===== A Special Day with Corbeau: Part 2 =====
+Narration: A few days later...
+Corbeau: Sorry for calling you out here.
+Corbeau: I’ve been wanting us to have a nice, long conversation.
+Corbeau: I like people like you who attack problems head-on to help others.
+Corbeau: Seeing you reminds me of my past.
+Corbeau: When I was a kid and had no family to rely on, there was somebody who helped me out.
+Corbeau: If it meant I could repay him and the city of Lumiose, I didn’t mind getting my hands dirty.
+Corbeau: That’s how I ended up on my current path.
+Corbeau: We may not operate the same way, but when I see you being so earnest and straightforward, it makes me think...
+Corbeau: maybe it’s all right to keep believing in the path I’ve chosen—to protect what I want to protect.
+Corbeau: You better not breathe a word of this to anyone, understand?
+Corbeau: This is just between us.
+Player: (Say thanks for the chat.)
+Corbeau: There’s that straightforwardness I like.
+Player: (Ask if that means he thinks you’re special.)
+Corbeau: Well, you’re free to think so.
+Corbeau: Anyway, Player, can I tell you one more thing?
+Corbeau: If you ever feel lost or run into a wall...
+Corbeau: you can always count on me.
+Corbeau: Ne’er-do-wells like me have our own way of getting things done, after all.
+Corbeau: So do me a favor and don’t turn out like me.
+Corbeau: Keep charging ahead on the straight and narrow.
+Corbeau: Don’t stray into darkness.
+Corbeau: You promise?
