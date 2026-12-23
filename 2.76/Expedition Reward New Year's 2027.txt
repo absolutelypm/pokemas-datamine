@@ -1,0 +1,22 @@
+Special Team
+Time Drop: 60
+Resource Limit: 30000
+Fiery Level: 0
+Soothing Level: 1
+Wistful Level: 0
+Rare Boost Level: 1
+List Trainer Boost
+Lisia (New Year's 2023) & Rapidash (Male♂️) | Rare Boost Level: 1
+Dawn (New Year's 2023) & Oricorio (Female♀️) | Rare Boost Level: 1
+Volkner (New Year's 2022) & Electivire (Male♂️) | Rare Boost Level: 1
+Sabrina (New Year's 2022) & Chingling (Female♀️) | Rare Boost Level: 1
+Lillie (New Year's 2021) & Ribombee (Female♀️) | Rare Boost Level: 1
+Lance (New Year's 2021) & Gyarados (Male♂️) | Rare Boost Level: 1
+Clair (New Year's 2024) & Drampa (Female♀️) | Rare Boost Level: 1
+Wallace (New Year's 2024) & Blacephalon (Genderless) | Rare Boost Level: 1
+Raihan (New Year's 2025) & Sandaconda (Male♂️) | Rare Boost Level: 1
+Poppy (New Year's 2025) & Steelix (Female♀️) | Rare Boost Level: 1
+Lana (New Year’s 2026) & Dondozo (Female♀️) | Rare Boost Level: 1
+Hop (New Year's 2027) & Dubwool (Male♂️) | Rare Boost Level: 1
+Start: 31/12/2026 15:00:00
+End: 27/1/2027 06:00:00
