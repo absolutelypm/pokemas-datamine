@@ -1,0 +1,3068 @@
+=========================================
+1. No. 103 Lillie (New Year's 2021) & Ribombee (Female♀️) Cell 49 - 54
+2. No. 105 Volkner (New Year's 2022) & Electivire (Male♂️) Cell 49 - 54
+3. No. 107 Lisia (New Year's 2023) & Rapidash ✨(Male♂️) - Galarian Form Cell 49 - 54
+4. No. 123 Raihan (New Year's 2025) & Sandaconda (Male♂️) Cell 49 - 54
+5. No. 129 Lana (New Year’s 2026) & Dondozo ✨(Female♀️) - Tera Type Dragon Cell 49 - 54
+6. No. 130 Kiawe & Marowak (Male♂️) - Alola Form Cell 49 - 54
+7. No. 14 Clair (New Year's 2024) & Drampa (Female♀️) Cell 49 - 54
+8. No. 141 Hop (New Year's 2027) & Dubwool (Male♂️) Cell 54
+9. No. 192 Arc Suit Grusha & Cetitan (Male♂️) Cell 52
+10. No. 204 Poppy (New Year's 2025) & Steelix ✨(Female♀️) Cell 52 - 57
+11. No. 234 Arc Suit Kieran & Hydrapple (Male♂️) Cell 52
+12. No. 259 Corbeau & Garbodor (Male♂️) Cell 48
+13. No. 259 Corbeau & Scolipede (Male♂️) Cell 57
+14. No. 77 Lance (New Year's 2021) & Gyarados (Male♂️) Cell 49 - 54
+15. No. 85 Sabrina (New Year's 2022) & Chingling (Female♀️) Cell 49 - 54
+16. No. 90 Wallace (New Year's 2024) & Blacephalon (Genderless) Cell 49 - 54
+17. No. 93 Jasmine & Mareep (Female♀️) Cell 48
+18. No. 94 Dawn (New Year's 2023) & Oricorio (Female♀️) - Sensu Style Cell 49 - 54
+=========================================
+
+No. 103 Lillie (New Year's 2021) & Ribombee (Female♀️)
+
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Defense 20
+	Defense 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	1st Hit: Bug Zone
+	Turns the field of play’s zone into a Bug Zone the first time the user’s attack move is successful each battle. (A Bug Zone powers up Bug-type attacks.)
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Bug Zone Extension 3
+	Extends the duration of the Bug Zone when the zone turns into a Bug Zone while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 40
+	HP 40
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Combo Freebie 9
+	Applies the Free Move Next effect to the user when its attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Opp Fail: Team Phys & Spec Boost ↑1 9
+	Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one rank when an opponent’s attack move targeting the user misses.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 105 Volkner (New Year's 2022) & Electivire (Male♂️)
+
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Speed 20
+	Speed 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 9 Energy | 🔮 108 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	1st Hit: Electric Terrain
+	Turns the field of play’s terrain into Electric Terrain the first time the user’s attack move is successful each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 9 Energy | 🔮 108 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Electric Terrain Extension 3
+	Extends the duration of Electric Terrain when the terrain turns into Electric Terrain while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Atk 20
+	Sp. Atk 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Superduper Effective 5
+	Powers up moves that are super effective.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (1,-4,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Double Down 9
+	Powers up the user’s sync moves that are super effective.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 107 Lisia (New Year's 2023) & Rapidash ✨(Male♂️)
+Form: Galarian Form
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 20
+	Attack 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Dream It, Be It Fairy Impact: Power 50
+	Dream It, Be It Fairy Impact: Power ↑ 50
+	Color Grid: 🌈 Rainbow (Sync Move)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	1st Hit: Fairy Zone
+	Turns the field of play’s zone into a Fairy Zone the first time the user’s attack move is successful each battle. (A Fairy Zone powers up Fairy-type attacks.)
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Speed 20
+	Speed 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Giga Impact: Power 25
+	Giga Impact: Power ↑ 25
+	Color Grid: 🟩 Green (Move Boost)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (1,-4,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Hit: Physical Boost ↑1 9
+	Increases the user’s Physical Moves ↑ Next effect by one rank when its attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 123 Raihan (New Year's 2025) & Sandaconda (Male♂️)
+
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Def 20
+	Sp. Def 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Opp Fail: Team Phys & Spec Boost ↑1 9
+	Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one rank when an opponent’s attack move targeting the user misses.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Sand Alert 5
+	Extends the duration of a sandstorm when a sandstorm is caused while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Defense 20
+	Defense 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Endurance
+	Applies the Enduring effect to the user if its HP is full when it enters a battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Sandstorm: Team Moves ↑ 2
+	Powers up the moves of all allied sync pairs during a sandstorm.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 129 Lana (New Year’s 2026) & Dondozo ✨(Female♀️)
+Form: Tera Type: Dragon
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 40
+	HP 40
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	First Aid 4
+	Restores the user’s HP by approximately 40% of its maximum HP the first time it is in a pinch each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Debut: Team 7 Stats ↑ 1
+	Raises the Attack, Defense, Sp. Atk, Sp. Def, Speed, accuracy, and evasiveness of all allied sync pairs by one stat rank the first time the user enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Defense 20
+	Defense 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Debut: Team Sync Move Boost 5
+	Increases the Sync Move ↑ Next effect of all allied sync pairs by five ranks the first time the user enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Adrenaline 2
+	Reduces the user’s sync move countdown by two the first time its sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 130 Kiawe & Marowak (Male♂️)
+Form: Alola Form
+Cell 49 | 🎯 Cord (-2,1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	HP 40
+	HP 40
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 25/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (-3,2,1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Dancing Fever!: Move: Team Attack ↑ & Sp. Atk ↑ 9
+	Move: Dancing Fever!
+	Raises the Attack and Sp. Atk of all allied sync pairs by one stat rank when the user’s move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+	Grid Expand Unlock: 25/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-3,1,2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Defense Crush 9
+	Lowers the target’s Defense by one stat rank when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 25/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (2,-1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 20
+	Defense 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 25/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (2,0,-2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Dancing Fever!: Critical Squad 1
+	Move: Dancing Fever!
+	Raises the critical-hit rate of all allied sync pairs by one stat rank when the user’s move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+	Grid Expand Unlock: 25/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (2,-2,0) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Dashing Team 9
+	Raises the Speed of all allied sync pairs by one stat rank when the user’s attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 25/1/2027 06:00:00
+
+
+================================END================================
+
+No. 14 Clair (New Year's 2024) & Drampa (Female♀️)
+
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Defense 20
+	Defense 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Hit: Attack ↓ & Sp. Atk ↓ 9
+	Lowers the target’s Attack and Sp. Atk by one stat rank when the user’s attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	X Defense All: Barricade Buddies 2
+	Move: X Defense All
+	Raises the Sp. Def of all allied sync pairs by two stat ranks when the user’s move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Def 20
+	Sp. Def 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	1st Hit: Dragon Zone
+	Turns the field of play’s zone into a Dragon Zone the first time the user’s attack move is successful each battle. (A Dragon Zone powers up Dragon-type attacks.)
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	T-Move: Team Phys & Spec Boost ↑1 9
+	Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one rank when the user’s Trainer uses a move.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 141 Hop (New Year's 2027) & Dubwool (Male♂️)
+
+Cell 1 | 🎯 Cord (-1,1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 2 | 🎯 Cord (-1,0,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 3 | 🎯 Cord (0,-1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 4 | 🎯 Cord (1,-1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 5 | 🎯 Cord (1,0,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 6 | 🎯 Cord (0,1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 7 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 20
+	Attack 20
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 8 | 🎯 Cord (0,4,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Hit: Interference (1 Kind) 9
+	Leaves the target either flinching, confused, or trapped when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 9 | 🎯 Cord (1,3,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Head Start 2
+	Reduces the user’s sync move countdown by two the first time it enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 10 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Speed 20
+	Speed 20
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 11 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	1st S-Move: Team Physical & Special Boost 2
+	Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by two ranks the first time the user’s sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 12 | 🎯 Cord (-1,-3,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Move Gauge Boost: 1st MP 0: Restore MP 1
+	Move: Move Gauge Boost
+	Restores one MP of the user’s move the first time the remaining MP for that move is zero each battle.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 13 | 🎯 Cord (2,-1,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 14 | 🎯 Cord (3,-1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 15 | 🎯 Cord (2,0,-2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Double-Edge: Power 3
+	Double-Edge: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 16 | 🎯 Cord (1,1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 17 | 🎯 Cord (3,0,-3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Double-Edge: Power 3
+	Double-Edge: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 18 | 🎯 Cord (2,1,-3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	My Victory!: MP Refresh 2
+	Move: My Victory!
+	Has a chance (30%) of restoring one MP of the user’s move when that move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 19 | 🎯 Cord (1,2,-3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Natural Remedy
+	Removes all status conditions from the user the first time it is inflicted by any status condition each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 20 | 🎯 Cord (3,1,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Soften Up 1
+	Critical hits land more easily when the user attacks with a sync move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 21 | 🎯 Cord (2,2,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Haymaker
+	The more the user’s Attack is raised, the more it powers up the user’s sync move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 22 | 🎯 Cord (-2,1,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 23 | 🎯 Cord (-3,1,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 24 | 🎯 Cord (-2,0,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Springy Mega Kick: Power 4
+	Springy Mega Kick: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 25 | 🎯 Cord (-1,-1,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Springy Mega Kick: Power 4
+	Springy Mega Kick: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 26 | 🎯 Cord (-3,0,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Springy Mega Kick: Power 4
+	Springy Mega Kick: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 27 | 🎯 Cord (-2,-1,3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Springy Mega Kick: Move Gauge Refresh 3
+	Move: Springy Mega Kick
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 28 | 🎯 Cord (-1,-2,3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Quick Cure
+	Removes the confused, flinching, and trapped conditions from the user the first time they are inflicted each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 29 | 🎯 Cord (-3,-1,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	P-Move: Team Sync Move Boost ↑2 9
+	Increases the Sync Move ↑ Next effect of all allied sync pairs by two ranks when the user’s Pokémon uses a move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 30 | 🎯 Cord (-2,-2,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Furious Brawn
+	The more the user’s Attack is raised, the more it powers up the user’s moves.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 31 | 🎯 Cord (1,-2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 32 | 🎯 Cord (2,-3,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 33 | 🎯 Cord (3,-4,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 34 | 🎯 Cord (1,-3,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 35 | 🎯 Cord (2,-4,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Double-Edge: Power 3
+	Double-Edge: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 36 | 🎯 Cord (3,-5,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Double-Edge: Power 3
+	Double-Edge: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 37 | 🎯 Cord (1,-4,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Double-Edge: Power 3
+	Double-Edge: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 38 | 🎯 Cord (2,-5,3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Double-Edge: Move Gauge Refresh 3
+	Move: Double-Edge
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 39 | 🎯 Cord (3,-6,3) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 10
+	Attack 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 40 | 🎯 Cord (1,-5,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	First Aid 4
+	Restores the user’s HP by approximately 40% of its maximum HP the first time it is in a pinch each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 41 | 🎯 Cord (2,-6,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Endure Again
+	Except in certain circumstances, when the user’s Enduring effect activates for the first time and the user has 1 HP remaining, applies the Enduring effect to the user again each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 42 | 🎯 Cord (-1,2,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 43 | 🎯 Cord (-2,3,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 44 | 🎯 Cord (-3,4,-1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Unbending
+	Defense cannot be lowered.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 45 | 🎯 Cord (-1,3,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 46 | 🎯 Cord (-2,4,-2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Springy Mega Kick: Power 4
+	Springy Mega Kick: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 47 | 🎯 Cord (-3,5,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 48 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Springy Mega Kick: Power 4
+	Springy Mega Kick: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 49 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	My Victory!: Hit and Heal 9
+	Move: My Victory!
+	Applies the Gradual Healing effect to the user when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 50 | 🎯 Cord (-3,6,-3) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 10
+	Attack 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 51 | 🎯 Cord (-1,5,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Unfortuitous 9
+	Lowers one of the target’s following stats by one stat rank at random when the user’s attack move against it is successful: Attack, Defense, Sp. Atk, Sp. Def, Speed, accuracy, or evasiveness.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 52 | 🎯 Cord (-2,6,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Fierce Entry 2
+	Raises the user’s Attack by two stat ranks when it enters a battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 53 | 🎯 Cord (0,3,-3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Up to the Challenge Normal Impact: Power 25
+	Up to the Challenge Normal Impact: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 54 | 🎯 Cord (0,-3,3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Up to the Challenge Normal Impact: Power 25
+	Up to the Challenge Normal Impact: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+================================END================================
+
+No. 192 Arc Suit Grusha & Cetitan (Male♂️)
+
+Cell 1 | 🎯 Cord (1,0,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 2 | 🎯 Cord (1,-1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 3 | 🎯 Cord (0,-1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 4 | 🎯 Cord (-1,0,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 5 | 🎯 Cord (-1,1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 6 | 🎯 Cord (0,1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 7 | 🎯 Cord (0,2,-2) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 40
+	HP 40
+	Color Grid: 🧈 Divine Upgrades (Stat)
+
+
+Cell 8 | 🎯 Cord (0,3,-3) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Weather It All Divine Avalanche: Power 50
+	Weather It All Divine Avalanche: Power ↑ 50
+	Color Grid: 🧈 Divine Upgrades (Sync Move)
+
+
+Cell 9 | 🎯 Cord (0,4,-4) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Almighty Ice Beam: 1st Move: Restore MP 1
+	Move: Almighty Ice Beam
+	Restores one MP of the user’s move the first time that move is successful each battle.
+	Color Grid: 🧈 Divine Upgrades (Move Effect)
+
+
+Cell 10 | 🎯 Cord (0,5,-5) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	1st S-Move: Sync CD ↓3 & Ice Zone
+	Reduces the user’s sync move countdown by three the first time its sync move is used each battle. Turns the field of play’s zone into an Ice Zone the first time the user’s sync move is used each battle. (An Ice Zone powers up Ice-type attacks.)
+	Color Grid: 🧈 Divine Upgrades (Passive)
+
+
+Cell 11 | 🎯 Cord (1,1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 12 | 🎯 Cord (2,0,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 13 | 🎯 Cord (3,-1,-2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Unflappable
+	Prevents the user from flinching.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 14 | 🎯 Cord (2,1,-3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Beam: Power 4
+	Almighty Ice Beam: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 15 | 🎯 Cord (3,0,-3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Beam: Power 4
+	Almighty Ice Beam: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 16 | 🎯 Cord (2,2,-4) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Catalyst
+	Applies the Move Gauge Acceleration effect to the allied field of play the first time the user’s sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 17 | 🎯 Cord (3,1,-4) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Hasty Hail 2
+	Quickly charges the move gauge during a hailstorm.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 18 | 🎯 Cord (3,2,-5) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sharp Teamwork 9
+	Raises the critical-hit rate of all allied sync pairs by one stat rank when the user’s attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 19 | 🎯 Cord (1,3,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Vigilance
+	Protects the user against critical hits.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 20 | 🎯 Cord (2,3,-5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	1st S-Move: Take Next “All” Move
+	Applies the Take Next "All" Move effect to the user the first time its sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 21 | 🎯 Cord (-2,0,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 22 | 🎯 Cord (-1,-1,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 23 | 🎯 Cord (-2,-1,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Fang: Power 4
+	Almighty Ice Fang: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 24 | 🎯 Cord (-1,-2,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Fang: Power 4
+	Almighty Ice Fang: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 25 | 🎯 Cord (-1,-3,4) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 26 | 🎯 Cord (-3,0,3) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Hit: Team Attack ↑ 9
+	Raises the Attack of all allied sync pairs by one stat rank when the user’s attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 27 | 🎯 Cord (-3,-1,4) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Hit: Team Sp. Atk ↑ 9
+	Raises the Sp. Atk of all allied sync pairs by one stat rank when the user’s attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 28 | 🎯 Cord (-2,-2,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Ice Fang: Move Gauge Refresh 3
+	Move: Almighty Ice Fang
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 29 | 🎯 Cord (-3,-2,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Debut: Team Sync Move Boost 5
+	Increases the Sync Move ↑ Next effect of all allied sync pairs by five ranks the first time the user enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 30 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Almighty Ice Fang: Super Interference 2
+	Move: Almighty Ice Fang
+	Raises the chance of inflicting status conditions—as well as inflicting the flinching, confused, or trapped condition—with the additional effects of the user’s moves.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 31 | 🎯 Cord (2,-2,0) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 32 | 🎯 Cord (1,-2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 33 | 🎯 Cord (2,-3,1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Beam: Power 4
+	Almighty Ice Beam: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 34 | 🎯 Cord (1,-3,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Beam: Power 4
+	Almighty Ice Beam: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 35 | 🎯 Cord (1,-4,3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 36 | 🎯 Cord (3,-3,0) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Ice Beam: Power 4
+	Almighty Ice Beam: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 37 | 🎯 Cord (3,-4,1) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Quick Cure
+	Removes the confused, flinching, and trapped conditions from the user the first time they are inflicted each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 38 | 🎯 Cord (2,-4,2) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Ice Beam: Move Gauge Refresh 3
+	Move: Almighty Ice Beam
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 39 | 🎯 Cord (3,-5,2) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Overwhelm 9
+	Lowers the target’s Attack by one stat rank when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 40 | 🎯 Cord (2,-5,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Satisfied Snicker 9
+	Lowers the target’s Sp. Atk by one stat rank when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 41 | 🎯 Cord (-2,2,0) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Fang: Power 4
+	Almighty Ice Fang: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 42 | 🎯 Cord (-1,2,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 43 | 🎯 Cord (-3,2,1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Antifreeze
+	Prevents the user from becoming frozen.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 44 | 🎯 Cord (-3,3,0) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Fang: Power 4
+	Almighty Ice Fang: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 45 | 🎯 Cord (-2,3,-1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Ice Fang: Power 4
+	Almighty Ice Fang: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 46 | 🎯 Cord (-3,4,-1) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Healing Hail 1
+	Restores the user’s HP whenever its Pokémon takes an action during a hailstorm.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 47 | 🎯 Cord (-2,4,-2) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	First Aid 2
+	Restores the user’s HP by approximately 20% of its maximum HP the first time it is in a pinch each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 48 | 🎯 Cord (-3,5,-2) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Ice Zone: Attack Move DR 2
+	Reduces damage when the user is hit by an attack move while the zone is an Ice Zone.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 49 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Ice Zone: Team Status Immunity
+	Status conditions cannot be inflicted on any allied sync pairs when the zone is an Ice Zone.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 50 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Freeze and Snow!: 1st Move: Restore MP 1
+	Move: Freeze and Snow!
+	Restores one MP of the user’s move the first time that move is successful each battle.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 51 | 🎯 Cord (3,-2,-1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Weather It All Divine Avalanche: Power 25
+	Weather It All Divine Avalanche: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 52 | 🎯 Cord (-3,1,2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Weather It All Divine Avalanche: Power 25
+	Weather It All Divine Avalanche: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+================================END================================
+
+No. 204 Poppy (New Year's 2025) & Steelix ✨(Female♀️)
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 20
+	Attack 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Entry: Team Physical Boost 2
+	Increases the Physical Moves ↑ Next effect of all allied sync pairs by two ranks when the user enters a battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (0,-5,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	1st “Berry” MP 0: Sync CD ↓ 2
+	Reduces the user’s sync move countdown by two the first time the remaining MP for its moves that have the Berry effect tag is zero each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 55 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Speed 20
+	Speed 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 56 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	1st Hit: Steel Zone
+	Turns the field of play’s zone into a Steel Zone the first time the user’s attack move is successful each battle. (A Steel Zone powers up Steel-type attacks.)
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 57 | 🎯 Cord (1,3,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Defense Destroyer 9
+	Lowers the target’s Defense by two stat ranks when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 234 Arc Suit Kieran & Hydrapple (Male♂️)
+
+Cell 1 | 🎯 Cord (1,0,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 2 | 🎯 Cord (1,-1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 3 | 🎯 Cord (0,-1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 4 | 🎯 Cord (-1,0,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 5 | 🎯 Cord (-1,1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 6 | 🎯 Cord (0,1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 7 | 🎯 Cord (0,2,-2) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Atk 20
+	Sp. Atk 20
+	Color Grid: 🧈 Divine Upgrades (Stat)
+
+
+Cell 8 | 🎯 Cord (0,3,-3) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Nature All Around Divine Syrup Bomb: Power 50
+	Nature All Around Divine Syrup Bomb: Power ↑ 50
+	Color Grid: 🧈 Divine Upgrades (Sync Move)
+
+
+Cell 9 | 🎯 Cord (0,4,-4) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Almighty Syrup Bomb: 1st Move: Restore MP 1
+	Move: Almighty Syrup Bomb
+	Restores one MP of the user’s move the first time that move is successful each battle.
+	Color Grid: 🧈 Divine Upgrades (Move Effect)
+
+
+Cell 10 | 🎯 Cord (0,5,-5) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	1st S-Move: Sync CD ↓3 & Paldea C (Spec) on Field
+	Reduces the user’s sync move countdown by three the first time its sync move is used each battle. Applies Paldea Circle (Special) to the allied field of play the first time the user’s sync move is used each battle.
+	Color Grid: 🧈 Divine Upgrades (Passive)
+
+
+Cell 11 | 🎯 Cord (1,1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 12 | 🎯 Cord (2,0,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 13 | 🎯 Cord (3,-1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 14 | 🎯 Cord (2,1,-3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Energy Ball: Power 4
+	Almighty Energy Ball: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 15 | 🎯 Cord (3,0,-3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Dauntless
+	Sp. Atk cannot be lowered.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 16 | 🎯 Cord (2,2,-4) | Cost: ⚡ 9 Energy | 🔮 108 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Turbo Turf 2
+	Quickly charges the move gauge when the terrain is Grassy Terrain.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 17 | 🎯 Cord (3,1,-4) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Energy Ball: Power 4
+	Almighty Energy Ball: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 18 | 🎯 Cord (3,2,-5) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Verdant Recovery 1
+	Restores the user’s HP whenever its Pokémon takes an action when the terrain is Grassy Terrain.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 19 | 🎯 Cord (1,3,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Grassy Terrain: P-Moves & S-Moves ↑ 3
+	Powers up the user’s moves and sync move when the terrain is Grassy Terrain.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 20 | 🎯 Cord (2,3,-5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Grassy Terrain Extension 5
+	Extends the duration of Grassy Terrain when the terrain turns into Grassy Terrain while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 21 | 🎯 Cord (-2,0,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 22 | 🎯 Cord (-1,-1,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 23 | 🎯 Cord (-2,-1,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Syrup Bomb: Power 3
+	Almighty Syrup Bomb: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 24 | 🎯 Cord (-1,-2,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Syrup Bomb: Power 3
+	Almighty Syrup Bomb: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 25 | 🎯 Cord (-1,-3,4) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Syrup Bomb: Power 3
+	Almighty Syrup Bomb: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 26 | 🎯 Cord (-3,0,3) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Atk 10
+	Sp. Atk 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 27 | 🎯 Cord (-3,-1,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Natural Remedy
+	Removes all status conditions from the user the first time it is inflicted by any status condition each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 28 | 🎯 Cord (-2,-2,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Syrup Bomb: Move Gauge Refresh 3
+	Move: Almighty Syrup Bomb
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 29 | 🎯 Cord (-3,-2,5) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	A Lotta Fun!: Move: Special Boost ↑2 9
+	Move: A Lotta Fun!
+	Increases the user’s Special Moves ↑ Next effect by two ranks when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 30 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	A Lotta Fun!: T-Move: Sync Move Boost ↑5 9
+	Move: A Lotta Fun!
+	Increases the user’s Sync Move ↑ Next effect by five ranks when its Trainer uses a move.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 31 | 🎯 Cord (2,-2,0) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 32 | 🎯 Cord (1,-2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 33 | 🎯 Cord (2,-3,1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Energy Ball: Power 4
+	Almighty Energy Ball: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 34 | 🎯 Cord (1,-3,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Energy Ball: Power 4
+	Almighty Energy Ball: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 35 | 🎯 Cord (1,-4,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Energy Ball: Power 4
+	Almighty Energy Ball: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 36 | 🎯 Cord (3,-3,0) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 20
+	HP 20
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 37 | 🎯 Cord (3,-4,1) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Hit: Sync Move Boost ↑1 9
+	Increases the user’s Sync Move ↑ Next effect by one rank when its attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 38 | 🎯 Cord (2,-4,2) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Energy Ball: Move Gauge Refresh 3
+	Move: Almighty Energy Ball
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 39 | 🎯 Cord (3,-5,2) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Brainpower
+	The more the user’s Sp. Atk is raised, the more it powers up its sync move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 40 | 🎯 Cord (2,-5,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Discombobulate 9
+	Lowers the target’s accuracy by one stat rank when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 41 | 🎯 Cord (-2,2,0) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 42 | 🎯 Cord (-1,2,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 43 | 🎯 Cord (-3,2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 44 | 🎯 Cord (-3,3,0) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Flameproof
+	Prevents the user from getting burned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 45 | 🎯 Cord (-2,3,-1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Almighty Syrup Bomb: Power 3
+	Almighty Syrup Bomb: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 46 | 🎯 Cord (-3,4,-1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Syrup Bomb: Power 3
+	Almighty Syrup Bomb: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 47 | 🎯 Cord (-2,4,-2) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Almighty Energy Ball: Gobsmack 4
+	Move: Almighty Energy Ball
+	Has a chance (50%) of leaving the target confused when the user’s attack move against it is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 48 | 🎯 Cord (-3,5,-2) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Grassy Cushion 2
+	Reduces damage when the user is hit by an attack move while the terrain is Grassy Terrain.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 49 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Team S-Move: Special Boost ↑2 9
+	Increases the user’s Special Moves ↑ Next effect by two ranks after your team’s sync pair uses their sync move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 50 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Almighty Syrup Bomb: Power 250
+	Almighty Syrup Bomb: Power ↑ 250
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 51 | 🎯 Cord (3,-2,-1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Nature All Around Divine Syrup Bomb: Power 25
+	Nature All Around Divine Syrup Bomb: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 52 | 🎯 Cord (-3,1,2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Nature All Around Divine Syrup Bomb: Power 25
+	Nature All Around Divine Syrup Bomb: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+================================END================================
+
+No. 259 Corbeau & Garbodor (Male♂️)
+
+Cell 1 | 🎯 Cord (1,0,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 2 | 🎯 Cord (1,-1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 3 | 🎯 Cord (0,-1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 4 | 🎯 Cord (-1,0,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 5 | 🎯 Cord (-1,1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 6 | 🎯 Cord (0,1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 7 | 🎯 Cord (1,1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 8 | 🎯 Cord (2,1,-3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 9 | 🎯 Cord (1,2,-3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 10 | 🎯 Cord (3,1,-4) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 11 | 🎯 Cord (2,2,-4) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Gunk Shot: Power 2
+	Gunk Shot: Power ↑ 2
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 12 | 🎯 Cord (1,3,-4) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Gunk Shot: Power 2
+	Gunk Shot: Power ↑ 2
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 13 | 🎯 Cord (3,2,-5) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Gunk Shot: Power 2
+	Gunk Shot: Power ↑ 2
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 14 | 🎯 Cord (2,3,-5) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Potent Toxin 2
+	Increases the amount of damage an opponent takes from being poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 15 | 🎯 Cord (1,4,-5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Virulent Toxin 9
+	Powers up the user’s sync move when the target is poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 16 | 🎯 Cord (3,3,-6) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Debut: Sync Move Boost 2
+	Increases the user’s Sync Move ↑ Next effect by two ranks the first time it enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 17 | 🎯 Cord (2,4,-6) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Debut: Attack ↑ 2
+	Raises the user’s Attack by two stat ranks the first time it enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 18 | 🎯 Cord (-2,1,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 19 | 🎯 Cord (-3,1,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 20 | 🎯 Cord (-2,0,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Gunk Shot: Power 2
+	Gunk Shot: Power ↑ 2
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 21 | 🎯 Cord (-3,0,3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Gunk Shot: Accuracy 10
+	Gunk Shot: Accuracy ↑ 10
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 22 | 🎯 Cord (-1,-1,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Gunk Shot: Power 2
+	Gunk Shot: Power ↑ 2
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 23 | 🎯 Cord (-2,-1,3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Gunk Shot: Move Gauge Refresh 3
+	Move: Gunk Shot
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 24 | 🎯 Cord (-3,-1,4) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 10
+	Attack 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 25 | 🎯 Cord (-1,-2,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Gunk Shot: Move Gauge Refresh 9
+	Move: Gunk Shot
+	Charges the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 26 | 🎯 Cord (-2,-2,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Toxic Power 3
+	Powers up the user’s moves when the target is poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 27 | 🎯 Cord (2,-1,-1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Antitoxin
+	Prevents the user from getting poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 28 | 🎯 Cord (3,-2,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 29 | 🎯 Cord (2,-2,0) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 30 | 🎯 Cord (1,-2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 31 | 🎯 Cord (3,-3,0) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Natural Remedy
+	Removes all status conditions from the user the first time it is inflicted by any status condition each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 32 | 🎯 Cord (2,-3,1) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	X Speed: MP Refresh 2
+	Move: X Speed
+	Has a chance (30%) of restoring one MP of the user’s move when that move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 33 | 🎯 Cord (1,-3,2) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Defense Crush 9
+	Lowers the target’s Defense by one stat rank when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 34 | 🎯 Cord (3,-4,1) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Protect: Hit and Heal 9
+	Move: Protect
+	Applies the Gradual Healing effect to the user when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 35 | 🎯 Cord (2,-4,2) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	X Speed: Pep Rally 1
+	Move: X Speed
+	Raises the Speed of all allied sync pairs by one stat rank when the user’s move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 36 | 🎯 Cord (-1,2,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 37 | 🎯 Cord (-2,3,-1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Haste
+	Speed cannot be lowered.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 38 | 🎯 Cord (-1,3,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 39 | 🎯 Cord (-3,4,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 40 | 🎯 Cord (-2,4,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 41 | 🎯 Cord (-3,5,-2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Gunk Shot: Accuracy 10
+	Gunk Shot: Accuracy ↑ 10
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 42 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Quick Cure
+	Removes the confused, flinching, and trapped conditions from the user the first time they are inflicted each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 43 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Protect: Move Gauge Refresh 3
+	Move: Protect
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 44 | 🎯 Cord (-3,6,-3) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 20
+	HP 20
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 45 | 🎯 Cord (-1,5,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Faint: Sync CD ↓ 1
+	Reduces the user’s sync move countdown by one just before it faints. When used in a co-op battle, reduces the sync move countdown of a player other than the user by one instead.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 46 | 🎯 Cord (-2,6,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	1st S-Move: Physical Boost 2
+	Increases the user’s Physical Moves ↑ Next effect by two ranks the first time its sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 47 | 🎯 Cord (0,3,-3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Get Your Hands Dirty Poison Impact: Power 25
+	Get Your Hands Dirty Poison Impact: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 48 | 🎯 Cord (0,-3,3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Get Your Hands Dirty Poison Impact: Power 25
+	Get Your Hands Dirty Poison Impact: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+================================END================================
+
+No. 259 Corbeau & Scolipede (Male♂️)
+
+Cell 1 | 🎯 Cord (1,0,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 2 | 🎯 Cord (1,-1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 3 | 🎯 Cord (0,-1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 4 | 🎯 Cord (-1,0,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 5 | 🎯 Cord (-1,1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 6 | 🎯 Cord (0,1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 7 | 🎯 Cord (0,-2,2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Headstrong
+	Attack cannot be lowered.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 8 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Ruthless Toxin 9
+	Lowers one of the target’s following stats by two stat ranks at random when the user’s attack move is successful against a poisoned or badly poisoned opponent: Attack, Defense, Sp. Atk, Sp. Def, Speed, accuracy, or evasiveness.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 9 | 🎯 Cord (0,-5,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Trainer Sync Redemption 1
+	Restores one MP for the user’s Trainer the first time its sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 10 | 🎯 Cord (0,2,-2) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Natural Remedy
+	Removes all status conditions from the user the first time it is inflicted by any status condition each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 11 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Ally Sets Circle: Team Physical Boost ↑1 9
+	Increases the Physical Moves ↑ Next effect of all allied sync pairs by one rank when an ally applies a circle to the allied field of play.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 12 | 🎯 Cord (1,3,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	1st S-Move: Restore B-Move MP 1
+	Restores one MP of the user’s buddy move the first time its sync move is used each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 13 | 🎯 Cord (-4,2,2) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Rust Syndicate Lumiose Protector Gunk Shot: Power 30
+	Rust Syndicate Lumiose Protector Gunk Shot: Power ↑ 30
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 14 | 🎯 Cord (-4,1,3) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Rust Syndicate Lumiose Protector Gunk Shot: Power 30
+	Rust Syndicate Lumiose Protector Gunk Shot: Power ↑ 30
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 15 | 🎯 Cord (-4,0,4) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Rust Syndicate Lumiose Protector Gunk Shot: Power 30
+	Rust Syndicate Lumiose Protector Gunk Shot: Power ↑ 30
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 16 | 🎯 Cord (2,-1,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 17 | 🎯 Cord (3,-1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 18 | 🎯 Cord (2,0,-2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Poison Jab: Power 3
+	Poison Jab: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 19 | 🎯 Cord (1,1,-2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Poison Jab: Power 3
+	Poison Jab: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 20 | 🎯 Cord (1,2,-3) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Circle: HP Recovery 1
+	Restores the user’s HP whenever its Pokémon takes an action when a circle applies to the allied field of play.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 21 | 🎯 Cord (2,1,-3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Poison Jab: Move Gauge Refresh 3
+	Move: Poison Jab
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 22 | 🎯 Cord (3,0,-3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Poison Jab: Power 3
+	Poison Jab: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 23 | 🎯 Cord (2,2,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Poison Zone: Moves ↑ 3
+	Powers up the user’s moves when the zone is a Poison Zone.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 24 | 🎯 Cord (3,1,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	I’ll Lend a Hand!: Mighty Friend 9
+	Move: I’ll Lend a Hand!
+	When the user’s move targeting an allied sync pair (excluding field effects) is successful, increases the Physical Moves ↑ Next effect of the allied sync pair affected by the move by one rank.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 25 | 🎯 Cord (-1,-1,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 26 | 🎯 Cord (-2,-1,3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Attack 5
+	Attack 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 27 | 🎯 Cord (-1,-2,3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 28 | 🎯 Cord (-3,-1,4) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 29 | 🎯 Cord (-2,-2,4) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Pernicious Poison Gunk Shot: Power 4
+	Pernicious Poison Gunk Shot: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 30 | 🎯 Cord (-1,-3,4) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Pernicious Poison Gunk Shot: Power 4
+	Pernicious Poison Gunk Shot: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 31 | 🎯 Cord (-3,-2,5) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Pernicious Poison Gunk Shot: Power 4
+	Pernicious Poison Gunk Shot: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 32 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Pernicious Poison Gunk Shot: Move Gauge Refresh 3
+	Move: Pernicious Poison Gunk Shot
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 33 | 🎯 Cord (-1,-4,5) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Circle: MG → 2
+	Quickly charges the move gauge when a circle applies to the allied field of play.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 34 | 🎯 Cord (-3,-3,6) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Poison Zone Extension 3
+	Extends the duration of the Poison Zone when the zone turns into a Poison Zone while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 35 | 🎯 Cord (-2,-4,6) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Brawn Sync 5
+	Powers up the user’s sync move when its Attack is raised.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 36 | 🎯 Cord (1,-2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 37 | 🎯 Cord (2,-3,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 38 | 🎯 Cord (1,-3,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 39 | 🎯 Cord (3,-4,1) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Antitoxin
+	Prevents the user from getting poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 40 | 🎯 Cord (2,-4,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Poison Jab: Power 3
+	Poison Jab: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 41 | 🎯 Cord (1,-4,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Poison Jab: Power 3
+	Poison Jab: Power ↑ 3
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 42 | 🎯 Cord (3,-5,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 10
+	Attack 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 43 | 🎯 Cord (2,-5,3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Circle: Attack Move DR 2
+	Reduces damage when the user is hit by an attack move while a circle applies to the allied field of play.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 44 | 🎯 Cord (1,-5,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Potent Toxin 2
+	Increases the amount of damage an opponent takes from being poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 45 | 🎯 Cord (3,-6,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Vigilance
+	Protects the user against critical hits.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 46 | 🎯 Cord (2,-6,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Virulent Toxin 9
+	Powers up the user’s sync move when the target is poisoned or badly poisoned.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 47 | 🎯 Cord (-2,1,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 48 | 🎯 Cord (-3,2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 49 | 🎯 Cord (-2,2,0) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Pernicious Poison Gunk Shot: Power 4
+	Pernicious Poison Gunk Shot: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 50 | 🎯 Cord (-1,2,-1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Pernicious Poison Gunk Shot: Power 4
+	Pernicious Poison Gunk Shot: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 51 | 🎯 Cord (-3,3,0) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 20
+	HP 20
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 52 | 🎯 Cord (-2,3,-1) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack Trap 4
+	Has a chance (50%) of leaving the target trapped when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 53 | 🎯 Cord (-1,3,-2) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	I’ll Lend a Hand!: Move on Ally: Sync Move Boost ↑2 9
+	Move: I’ll Lend a Hand!
+	When the user’s move targeting an allied sync pair (excluding field effects) is successful, increases the Sync Move ↑ Next effect of the allied sync pair affected by the move by two ranks.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 54 | 🎯 Cord (-3,4,-1) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Attack 20
+	Attack 20
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 55 | 🎯 Cord (-2,4,-2) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Super Toxic 9
+	Applies the Supereffective ↑ Next effect to the user when the user’s attack move is successful against a poisoned or badly poisoned opponent.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 56 | 🎯 Cord (0,-3,3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Rust Syndicate Lumiose Protector Gunk Shot: Power 25
+	Rust Syndicate Lumiose Protector Gunk Shot: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 57 | 🎯 Cord (0,3,-3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Rust Syndicate Lumiose Protector Gunk Shot: Power 25
+	Rust Syndicate Lumiose Protector Gunk Shot: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+================================END================================
+
+No. 77 Lance (New Year's 2021) & Gyarados (Male♂️)
+
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Atk 20
+	Sp. Atk 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 9 Energy | 🔮 108 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Superior Might!: Move: Attack ↑2 & Sp. Atk ↑2 9
+	Move: Superior Might!
+	Raises the user’s Attack and Sp. Atk by two stat ranks when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Sharp Entry 3
+	Raises the user’s critical-hit rate by three stat ranks when it enters a battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Attack 20
+	Attack 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Superior Might!: Move: Special Boost ↑5 9
+	Move: Superior Might!
+	Increases the user’s Special Moves ↑ Next effect by five ranks when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (1,-4,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Sync Power Flux
+	The fuller the move gauge when the user’s sync move is selected, the more this powers up the sync move.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 85 Sabrina (New Year's 2022) & Chingling (Female♀️)
+
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Def 20
+	Sp. Def 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Take Hit: Team Special Boost ↑1 9
+	Increases the Special Moves ↑ Next effect of all allied sync pairs by one rank when the user is hit by an attack move.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (-2,5,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	1st Hit: Psychic Terrain
+	Turns the field of play’s terrain into Psychic Terrain the first time the user’s attack move is successful each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	HP 40
+	HP 40
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (0,-4,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Hit: Attack ↓ & Sp. Atk ↓ 9
+	Lowers the target’s Attack and Sp. Atk by one stat rank when the user’s attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (-2,-3,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Debut: Team Defense ↑ & Sp. Def ↑ 3
+	Raises the Defense and Sp. Def of all allied sync pairs by three stat ranks the first time the user enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 90 Wallace (New Year's 2024) & Blacephalon (Genderless)
+
+Cell 49 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Atk 20
+	Sp. Atk 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,-4,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Combo Freebie 4
+	Has a chance (50%) of applying the Free Move Next effect to the user when its attack move is successful.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (0,-5,5) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	S-Move: Special Boost ↑5 4
+	Has a chance (50%) of increasing the user’s Special Moves ↑ Next effect by five ranks after using its sync move.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Def 20
+	Sp. Def 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Solar Flare 5
+	Powers up the user’s sync move when the weather is sunny.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (1,3,-4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Drought Alert 5
+	Extends the duration of sunny weather when the weather turns sunny while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
+No. 93 Jasmine & Mareep (Female♀️)
+
+Cell 1 | 🎯 Cord (1,0,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 2 | 🎯 Cord (1,-1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 3 | 🎯 Cord (0,-1,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 4 | 🎯 Cord (-1,0,1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 5 | 🎯 Cord (-1,1,0) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 6 | 🎯 Cord (0,1,-1) | Cost: ⚡ 0 Energy | 🔮 5 Sync Orb(s)
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 7 | 🎯 Cord (1,1,-2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 8 | 🎯 Cord (2,1,-3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Lithe
+	Prevents the user from getting paralyzed.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 9 | 🎯 Cord (1,2,-3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 10 | 🎯 Cord (3,1,-4) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 11 | 🎯 Cord (2,2,-4) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 12 | 🎯 Cord (1,3,-4) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Def 10
+	Sp. Def 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 13 | 🎯 Cord (3,2,-5) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 14 | 🎯 Cord (2,3,-5) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Er...um...: MP Refresh 2
+	Move: Er...um...
+	Has a chance (30%) of restoring one MP of the user’s move when that move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 15 | 🎯 Cord (1,4,-5) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Mini Potion All: MP Refresh 2
+	Move: Mini Potion All
+	Has a chance (30%) of restoring one MP of the user’s move when that move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 16 | 🎯 Cord (3,3,-6) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	First Aid 2
+	Restores the user’s HP by approximately 20% of its maximum HP the first time it is in a pinch each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 17 | 🎯 Cord (2,4,-6) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Mini Potion All: Master Healer 1
+	Move: Mini Potion All
+	Increases the amount of HP restored by the user’s healing moves.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 18 | 🎯 Cord (-2,0,2) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Stalwart
+	Sp. Def cannot be lowered.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 19 | 🎯 Cord (-3,0,3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 20 | 🎯 Cord (-1,-1,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 21 | 🎯 Cord (-2,-1,3) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 22 | 🎯 Cord (-3,-1,4) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Defense 10
+	Defense 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 23 | 🎯 Cord (-1,-2,3) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Catalytic Infliction
+	Applies the Move Gauge Acceleration effect to the allied field of play the first time the user’s Pokémon uses a status move each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 24 | 🎯 Cord (-2,-2,4) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Growl: Move Gauge Refresh 3
+	Move: Growl
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 25 | 🎯 Cord (-3,-2,5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Ferocious Affliction 2
+	Raises the Attack and Sp. Atk of all allied sync pairs by two stat ranks the first time a status move used by the user’s Pokémon is successful each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 26 | 🎯 Cord (-1,-3,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Use Status P-Move: Team Attack ↓ 9
+	Lowers the Attack of all opposing sync pairs by one stat rank when the user’s Pokémon uses a status move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 27 | 🎯 Cord (1,-2,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 28 | 🎯 Cord (2,-3,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Def 5
+	Sp. Def 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 29 | 🎯 Cord (1,-3,2) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 30 | 🎯 Cord (3,-4,1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	HP 10
+	HP 10
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 31 | 🎯 Cord (2,-4,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Thunder Shock: Power 4
+	Thunder Shock: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 32 | 🎯 Cord (1,-4,3) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Thunder Shock: Power 4
+	Thunder Shock: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 33 | 🎯 Cord (3,-5,2) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Thunder Shock: Power 4
+	Thunder Shock: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 34 | 🎯 Cord (2,-5,3) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Natural Remedy
+	Removes all status conditions from the user the first time it is inflicted by any status condition each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 35 | 🎯 Cord (1,-5,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Head Start 1
+	Reduces the user’s sync move countdown by one the first time it enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 36 | 🎯 Cord (3,-6,3) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Speedy Entry 2
+	Raises the user’s Speed by two stat ranks when it enters a battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 37 | 🎯 Cord (2,-6,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	S-Move: Team HP Recovery (M) 1
+	Restores the HP of all allied sync pairs by approximately 20% of their maximum HP after using the user’s sync move.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 38 | 🎯 Cord (-2,2,0) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Defense 5
+	Defense 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 39 | 🎯 Cord (-1,2,-1) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Speed 5
+	Speed 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 40 | 🎯 Cord (-3,3,0) | Cost: ⚡ 2 Energy | 🔮 24 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Sp. Atk 5
+	Sp. Atk 5
+	Color Grid: 🟦 Blue (Stat)
+
+
+Cell 41 | 🎯 Cord (-2,3,-1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Thunder Shock: Power 4
+	Thunder Shock: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 42 | 🎯 Cord (-1,3,-2) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Quick Cure
+	Removes the confused, flinching, and trapped conditions from the user the first time they are inflicted each battle.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 43 | 🎯 Cord (-3,4,-1) | Cost: ⚡ 3 Energy | 🔮 36 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Thunder Shock: Power 4
+	Thunder Shock: Power ↑ 4
+	Color Grid: 🟩 Green (Move Boost)
+
+
+Cell 44 | 🎯 Cord (-2,4,-2) | Cost: ⚡ 7 Energy | 🔮 84 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Thunder Shock: Move Gauge Refresh 3
+	Move: Thunder Shock
+	Has a chance (40%) of charging the user’s move gauge by one when its move is successful.
+	Color Grid: 🟥 Red (Move Effect)
+
+
+Cell 45 | 🎯 Cord (-1,4,-3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Mind Games 9
+	Lowers the target’s Sp. Def by one stat rank when the user’s attack move against it is successful.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 46 | 🎯 Cord (-3,5,-2) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Hostile Environment 9
+	Raises the chance of inflicting status conditions with the additional effects of moves.
+	Color Grid: 🟨 Yellow (Passive)
+
+
+Cell 47 | 🎯 Cord (0,3,-3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Sheepy Shock Electric Beam: Power 25
+	Sheepy Shock Electric Beam: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+Cell 48 | 🎯 Cord (0,-3,3) | Cost: ⚡ 5 Energy | 🔮 60 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 3 or higher
+	Sheepy Shock Electric Beam: Power 25
+	Sheepy Shock Electric Beam: Power ↑ 25
+	Color Grid: 🌈 Rainbow (Sync Move)
+
+
+================================END================================
+
+No. 94 Dawn (New Year's 2023) & Oricorio (Female♀️)
+Form: Sensu Style
+Cell 49 | 🎯 Cord (0,2,-2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Sp. Atk 20
+	Sp. Atk 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 50 | 🎯 Cord (0,4,-4) | Cost: ⚡ 8 Energy | 🔮 96 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	Sharp Entry 1
+	Raises the user’s critical-hit rate by one stat rank when it enters a battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 51 | 🎯 Cord (0,5,-5) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Debut: 7 Stats ↑ 2
+	Raises the user’s Attack, Defense, Sp. Atk, Sp. Def, Speed, accuracy, and evasiveness by two stat ranks the first time it enters a battle each battle.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 52 | 🎯 Cord (0,-2,2) | Cost: ⚡ 4 Energy | 🔮 48 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 2 or higher
+	Speed 20
+	Speed 20
+	Color Grid: 🟦 Blue (Stat)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 53 | 🎯 Cord (-1,-3,4) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 4 or higher
+	1st Hit: Ghost Zone
+	Turns the field of play’s zone into a Ghost Zone the first time the user’s attack move is successful each battle. (A Ghost Zone powers up Ghost-type attacks.)
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+Cell 54 | 🎯 Cord (1,-4,3) | Cost: ⚡ 10 Energy | 🔮 120 Sync Orb(s)
+	Requirements: 1 or more adjacent tiles must be activated
+	Requirements: Move level must be 5 or higher
+	Ghost Zone Extension 3
+	Extends the duration of the Ghost Zone when the zone turns into a Ghost Zone while the user is on the field.
+	Color Grid: 🟨 Yellow (Passive)
+	Grid Expand Unlock: 8/1/2027 06:00:00
+
+
+================================END================================
+
