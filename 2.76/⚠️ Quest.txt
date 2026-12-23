@@ -1,0 +1,5011 @@
+=========================================
+1. ✨👑 Arceus Arc Celebration Special Battle Event 800 gems
+2. ✨👑 🏹 Arceus Arc - Chapter 12 50 gems
+3. Five Consecutive Weeks Roll Cake Challenge 100 gems
+4. Five Consecutive Weeks Roll Cake Challenge 100 gems
+5. Five Consecutive Weeks Roll Cake Challenge 100 gems
+6. Five Consecutive Weeks Roll Cake Challenge 100 gems
+7. Five Consecutive Weeks Roll Cake Challenge 100 gems
+8. 🎉 Special Monthly Event Pokémon Masters Day 500 gems
+9. 🎊 Daily Challenge New Year’s Battle 100 gems
+10. 🎊 🤝 A day with Hop (New Year’s 2027) 40 gems
+11. 🎯💯🏅 High Score Event Poison and Rock Conqueror 500 gems
+12. 🏚️ Friendship Stories Corbeau 0 gems
+13. 💥🎯 Ranked Damage Event Super Sparring 900 gems
+14. 🕮 Story Event Festival Organizer Hop 900 gems
+15. 🕮 Story Event Fishing Up a Golden New Year 950 gems
+16. 🕮 Story Event Rust Syndicate Boss Corbeau 900 gems
+17. 🕮 Story Event Sub-zero—My Past, My Future 390 gems
+18. 🤝 A day with Arc Suit Grusha 10 gems
+19. 🤝 A day with Arc Suit Kieran 10 gems
+20. 🤝 A day with Corbeau 10 gems
+=========================================
+
+Arceus Arc Celebration Special Battle Event
+
+Total First-Time Reward
+
+💎 Gems x800 
+🍬 3★ Support Move Candy x1 
+🍬 4★ Tech Move Candy x1 
+---------------------
+Featured Quest
+Challenge Carmine: Part 1 (Normal)
+Challenge Carmine: Part 2 (Hard)
+Challenge Carmine: Part 3 (Very Hard)
+Challenge Carmine: Part 4 (Super Hard)
+Daily Extreme Battle 1 (Ultra Hard)
+
+Items Target
+Event Point
+
+Featured Sync Pair 
+Arc Suit Kieran & Hydrapple (Male♂️) x1.6
+Arc Suit Grusha & Cetitan (Male♂️) x1.6
+Volo (Alt.) & Giratina (Genderless) x1.4
+
+Applicable Theme Skills
+Paldea x1.2
+
+Detail Quest
+---
+Challenge Carmine: Part 1 (Normal)
+Rec.Lv: Lv 10
+Required Stamina: 10
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Challenge Carmine: Part 2 (Hard)
+Difficulty: Normal Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ice Grass
+Enemy will use Attack: Grass, Ghost, Trainer Moves, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  160 XP - 200 Coins
+	[50%] 1~2 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+  NPC Center 1-1: Carmine - Sinistcha
+ 	Weakness: Ice
+		945 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		16 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Sync Move: Relentlessly Stir Things Up Tera Blast
+  🛡️ Base Passive Sets
+	Passive 1: Debut: Grass S-Tera
+  🌀 Sinistcha (Unremarkable Form) Tera Type: Grass
+ 	Weakness: Ice
+		945 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		16 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+
+  NPC Right 2-1: Ace Trainer - Dondozo
+ 	Weakness: Grass
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Aqua Tail (Unlimited)
+
+  NPC Left 3-1: Ace Trainer - Quaquaval
+ 	Weakness: Grass
+		189 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+
+
+---
+Challenge Carmine: Part 2 (Hard)
+Rec.Lv: Lv 50
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x18)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Challenge Carmine: Part 3 (Very Hard)
+Difficulty: Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ice Grass
+Enemy will use Attack: Grass, Ghost, Trainer Moves, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  750 XP - 400 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+  NPC Center 1-1: Carmine - Sinistcha
+ 	Weakness: Ice
+		3000 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		78 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Sync Move: Relentlessly Stir Things Up Tera Blast
+  🛡️ Base Passive Sets
+	Passive 1: Debut: Grass S-Tera
+  🌀 Sinistcha (Unremarkable Form) Tera Type: Grass
+ 	Weakness: Ice
+		3000 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		78 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+
+  NPC Right 2-1: Ace Trainer - Dondozo
+ 	Weakness: Grass
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Aqua Tail (Unlimited)
+
+  NPC Left 3-1: Ace Trainer - Quaquaval
+ 	Weakness: Grass
+		600 HP
+		84 Attack
+		35 Defense
+		84 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+
+
+---
+Challenge Carmine: Part 3 (Very Hard)
+Rec.Lv: Lv 80
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x22)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Challenge Carmine: Part 4 (Super Hard)
+	- New Quest: 🚩 Daily Extreme Battle 1 (Ultra Hard)
+	- New Quest: 🚩 Battle Challenge! Round 1 (Super Hard)
+	- New Quest: 🚩 Challenge Those Blessed by a Deity (Ultra Hard)
+Difficulty: Very Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ice Grass
+Enemy will use Attack: Grass, Ghost, Trainer Moves, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  1200 XP - 600 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+  NPC Center 1-1: Carmine - Sinistcha
+ 	Weakness: Ice
+		4125 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		135 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Sync Move: Relentlessly Stir Things Up Tera Blast
+  🛡️ Base Passive Sets
+	Passive 1: Debut: Grass S-Tera
+  🌀 Sinistcha (Unremarkable Form) Tera Type: Grass
+ 	Weakness: Ice
+		4125 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		135 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+
+  NPC Right 2-1: Ace Trainer - Dondozo
+ 	Weakness: Grass
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Aqua Tail (Unlimited)
+
+  NPC Left 3-1: Ace Trainer - Quaquaval
+ 	Weakness: Grass
+		825 HP
+		248 Attack
+		55 Defense
+		248 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+
+
+---
+Challenge Carmine: Part 4 (Super Hard)
+Rec.Lv: Lv 100
+Required Stamina: 20
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x32)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+Difficulty: Super Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ice Grass
+Enemy will use Attack: Grass, Ghost, Trainer Moves, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  2500 XP - 1500 Coins
+	[50%] 1~4 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+  NPC Center 1-1: Carmine - Sinistcha
+ 	Weakness: Ice
+		4875 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		141 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Sync Move: Relentlessly Stir Things Up Tera Blast
+  🛡️ Base Passive Sets
+	Passive 1: Debut: Grass S-Tera
+  🌀 Sinistcha (Unremarkable Form) Tera Type: Grass
+ 	Weakness: Ice
+		4875 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		141 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+
+  NPC Right 2-1: Ace Trainer - Dondozo
+ 	Weakness: Grass
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Aqua Tail (Unlimited)
+
+  NPC Left 3-1: Ace Trainer - Quaquaval
+ 	Weakness: Grass
+		975 HP
+		460 Attack
+		71 Defense
+		460 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+
+
+---
+Daily Extreme Battle 1 (Ultra Hard)
+Rec.Lv: Lv 140
+Number of times played: 1
+Required Stamina: 30
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x200)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Ultra Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ice Grass
+Enemy will use Attack: Grass, Ghost, Trainer Moves, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  3000 XP - 2000 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 3
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+  NPC Center 1-1: Carmine - Sinistcha
+ 	Weakness: Ice
+		5775 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		153 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Sync Move: Relentlessly Stir Things Up Tera Blast
+  🛡️ Base Passive Sets
+	Passive 1: Debut: Grass S-Tera
+  🌀 Sinistcha (Unremarkable Form) Tera Type: Grass
+ 	Weakness: Ice
+		5775 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		153 Speed
+  ⚔️ Base Move Sets
+	Move 1: Shadow Ball (Unlimited)
+	Move 2: Hex (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+
+  NPC Right 2-1: Ace Trainer - Dondozo
+ 	Weakness: Grass
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Aqua Tail (Unlimited)
+
+  NPC Left 3-1: Ace Trainer - Quaquaval
+ 	Weakness: Grass
+		1155 HP
+		768 Attack
+		83 Defense
+		768 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+
+
+---
+Battle Challenge! Round 1 (Super Hard)
+Rec.Lv: Lv 110
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Battle Challenge! Round 2 (Ultra Hard)
+	- Item 3: 🍬 3★ Support Move Candy (x1)
+Difficulty: Super Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Rock Grass Ghost
+Enemy will use Attack: Bug, Fire, Trainer Moves, Psychic, Normal, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Sp. Def Up
+  NPC Center 1-1: Arc Suit Alder - Volcarona
+ 	Weakness: Rock
+		29250 HP
+		1035 Attack
+		71 Defense
+		1035 Sp. Atk
+		71 Sp. Def
+		62 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+	Focus 2: Grass Type Rebuff ↓
+  ⚔️ Base Move Sets
+	Move 1: Heat Wave (Unlimited)
+	Move 2: Struggle Bug (Unlimited)
+	Move 3: Flare Blitz (Unlimited)
+	Move 4: X Defense All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Unmatched Talent Divine Bug Buzz
+  🛡️ Base Passive Sets
+	Passive 1: Unaffected by Field Effect: Defense & Sp. Def ×2
+	Passive 2: No Negative Status Change: Defense & Sp. Def ×2
+	Passive 3: Sp. Def ↑: Moves ↑ 3
+	Passive 4: Team Brain Buff 2
+	Passive 5: Trained Mind 3
+	Passive 6: Move Gauge Refresh 9
+	Passive 7: Standfast 9
+	Passive 8: Pinpoint Entry 1
+	Passive 9: Team Wise Entry 2
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Trained Mind (Remove)
+
+  NPC Right 2-1: Arc Suit Sabrina - Alakazam
+ 	Weakness: Ghost
+		16250 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Ice Zone
+	Focus 2: Ice Type Rebuff ↓
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Psycho Cut (Uses 1)
+	Move 3: X Speed All (Uses 1)
+	Move 4: Psychic (Unlimited)
+	Move 5: Hyper Beam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Unaffected by Field Effect: Defense & Sp. Def ×2
+	Passive 2: No Negative Status Change: Defense & Sp. Def ×2
+	Passive 3: Sp. Def ↑: Moves ↑ 3
+	Passive 4: Trained Mind 3
+	Passive 5: Move Gauge Refresh 9
+	Passive 6: Barricade Buddies 1
+	Passive 7: Pinpoint Entry 1
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Trained Mind (Remove)
+
+  NPC Left 3-1: Beauty - Veluza
+ 	Weakness: Grass
+		13000 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+	Move 3: X Sp. Atk All (Uses 1)
+	Move 4: Liquidation (Unlimited)
+	Move 5: Surf (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: No Negative Status Change: Defense & Sp. Def ×2
+	Passive 2: Sp. Def ↑: Moves ↑ 3
+	Passive 3: Trained Mind 3
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Trained Mind (Remove)
+
+
+---
+Battle Challenge! Round 2 (Ultra Hard)
+Rec.Lv: Lv 140
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 🍬 4★ Tech Move Candy (x1)
+Difficulty: Ultra Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Rock Grass Ghost
+Enemy will use Attack: Bug, Fire, Trainer Moves, Psychic, Normal, Water
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Sp. Def Up
+  NPC Center 1-1: Arc Suit Alder - Volcarona
+ 	Weakness: Rock
+		34650 HP
+		1728 Attack
+		83 Defense
+		1728 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+	Focus 2: Grass Type Rebuff ↓
+  ⚔️ Base Move Sets
+	Move 1: Heat Wave (Unlimited)
+	Move 2: Struggle Bug (Unlimited)
+	Move 3: Flare Blitz (Unlimited)
+	Move 4: X Defense All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Unmatched Talent Divine Bug Buzz
+  🛡️ Base Passive Sets
+	Passive 1: Unaffected by Field Effect: Defense & Sp. Def ×2
+	Passive 2: No Negative Status Change: Defense & Sp. Def ×2
+	Passive 3: Sp. Def ↑: Moves ↑ 3
+	Passive 4: Team Brain Buff 2
+	Passive 5: Trained Mind 3
+	Passive 6: Move Gauge Refresh 9
+	Passive 7: Standfast 9
+	Passive 8: Pinpoint Entry 1
+	Passive 9: Team Wise Entry 2
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Trained Mind (Remove)
+
+  NPC Right 2-1: Arc Suit Sabrina - Alakazam
+ 	Weakness: Ghost
+		19250 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Ice Zone
+	Focus 2: Ice Type Rebuff ↓
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Psycho Cut (Uses 1)
+	Move 3: X Speed All (Uses 1)
+	Move 4: Psychic (Unlimited)
+	Move 5: Hyper Beam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Unaffected by Field Effect: Defense & Sp. Def ×2
+	Passive 2: No Negative Status Change: Defense & Sp. Def ×2
+	Passive 3: Sp. Def ↑: Moves ↑ 3
+	Passive 4: Trained Mind 3
+	Passive 5: Move Gauge Refresh 9
+	Passive 6: Barricade Buddies 1
+	Passive 7: Pinpoint Entry 1
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Trained Mind (Remove)
+
+  NPC Left 3-1: Beauty - Veluza
+ 	Weakness: Grass
+		15400 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Surf (Uses 1)
+	Move 3: X Sp. Atk All (Uses 1)
+	Move 4: Liquidation (Unlimited)
+	Move 5: Surf (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: No Negative Status Change: Defense & Sp. Def ×2
+	Passive 2: Sp. Def ↑: Moves ↑ 3
+	Passive 3: Trained Mind 3
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Trained Mind (Remove)
+
+
+---
+Challenge Those Blessed by a Deity (Ultra Hard)
+Rec.Lv: Lv 140
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+Difficulty: Ultra Hard Single
+Start: 15/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ice Fighting Steel
+Enemy will use Attack: Grass, Dragon, Ground, Trainer Moves, Ice, Steel, Rock
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Defense Up
+  NPC Center 1-1: Arc Suit Kieran - Hydrapple
+ 	Weakness: Ice
+		577500 HP
+		2880 Attack
+		83 Defense
+		2880 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  📢🎯 Focus on these!
+	Focus 1: Normal Type Rebuff ↓
+	Focus 2: Alola Circle (Physical)
+  ⚔️ Base Move Sets
+	Move 1: Syrup Bomb (Uses 1)
+	Move 2: Dragon Pulse (Unlimited)
+	Move 3: Earthquake (Unlimited)
+	Move 4: Leaf Storm (Unlimited)
+	Move 5: X Sp. Atk All (Uses 1)
+	Move 6: A Lotta Fun! (Uses 1)
+	Sync Move: Nature All Around Divine Syrup Bomb
+  🛡️ Base Passive Sets
+	Passive 1: Lessen Poison 10
+	Passive 2: Resilience
+	Passive 3: No Negative Status Change: Defense ×3 & Sp. Def ×3
+	Passive 4: Defense ↑: P-Moves ↑ & S-Moves ↑ 5
+	Passive 5: Opp Unaffected by Allied Field Effect: P- & S-Moves ↑ 5
+	Passive 6: Quick Cure
+	Passive 7: Trained Body 3
+	Passive 8: Piercing Gaze
+	Passive 9: Shielded 1
+	Passive 10: S-Move: Team Phys & Spec Boost ↑2 9
+	Passive 11: Dauntless
+	Passive 12: Move Gauge Refresh 9
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Trained Body (Remove)
+	● Steady Resolve (Remove)
+
+  NPC Right 2-1: Arc Suit Grusha - Cetitan
+ 	Weakness: Steel
+		539000 HP
+		2880 Attack
+		83 Defense
+		2880 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Normal Type Rebuff ↓
+	Focus 2: Alola Circle (Physical)
+  ⚔️ Base Move Sets
+	Move 1: Earthquake (Unlimited)
+	Move 2: X Attack All (Uses 1)
+	Move 3: Blizzard (Unlimited)
+	Move 4: Earthquake (Unlimited)
+	Move 5: Blizzard (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Lessen Poison 10
+	Passive 2: Resilience
+	Passive 3: No Negative Status Change: Defense ×3 & Sp. Def ×3
+	Passive 4: Defense ↑: P-Moves ↑ & S-Moves ↑ 5
+	Passive 5: Opp Unaffected by Allied Field Effect: P- & S-Moves ↑ 5
+	Passive 6: Quick Cure
+	Passive 7: Trained Body 3
+	Passive 8: Piercing Gaze
+	Passive 9: Move Gauge Refresh 9
+	Passive 10: Shielded 1
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Trained Body (Remove)
+
+  NPC Left 3-1: Ace Trainer - Archaludon
+ 	Weakness: Fighting
+		269500 HP
+		2304 Attack
+		83 Defense
+		2304 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Normal Type Rebuff ↓
+  ⚔️ Base Move Sets
+	Move 1: Earthquake (Unlimited)
+	Move 2: Steel Beam (Unlimited)
+	Move 3: X Sp. Atk All (Uses 1)
+	Move 4: Steel Beam (Unlimited)
+	Move 5: Rock Slide (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Lessen Poison 10
+	Passive 2: Resilience
+	Passive 3: No Negative Status Change: Defense ×3 & Sp. Def ×3
+	Passive 4: Defense ↑: P-Moves ↑ & S-Moves ↑ 5
+	Passive 5: Quick Cure
+	Passive 6: Trained Body 3
+	Passive 7: Piercing Gaze
+	Passive 8: Recoil Removal 9
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Trained Body (Remove)
+
+
+
+=======================END=======================
+
+
+🏹 Arceus Arc - Chapter 12
+
+Total First-Time Reward
+
+💎 Gems x50 
+---------------------
+Detail Quest
+---
+Sentiments of the Unchosen (Normal)
+No Stamina Required
+Type Story: Main Story 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Volo’s Provocation (Normal)
+Difficulty: Normal 
+Start: 15/1/2027 06:00:00
+End: 1/1/3000 00:00:00
+
+---
+Volo’s Provocation (Normal)
+No Stamina Required
+Type Story: Main Story 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Kieran and Grusha’s Doubts (Normal)
+Difficulty: Normal 
+Start: 15/1/2027 06:00:00
+End: 1/1/3000 00:00:00
+
+---
+Kieran and Grusha’s Doubts (Normal)
+No Stamina Required
+Type Story: Main Story 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Once More at the Arceus Cup (Normal)
+Difficulty: Normal 
+Start: 15/1/2027 06:00:00
+End: 1/1/3000 00:00:00
+
+---
+Once More at the Arceus Cup (Normal)
+No Stamina Required
+Type Story: Main Story 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Light and Shadow (Normal)
+Difficulty: Normal 
+Start: 15/1/2027 06:00:00
+End: 1/1/3000 00:00:00
+
+---
+Light and Shadow (Normal)
+No Stamina Required
+Type Story: Main Story 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+Difficulty: Normal 
+Start: 15/1/2027 06:00:00
+End: 1/1/3000 00:00:00
+
+
+=======================END=======================
+
+
+Five Consecutive Weeks Roll Cake Challenge
+
+Total First-Time Reward
+
+💎 Gems x100 
+---------------------
+Detail Quest
+---
+Daily Battle (Normal)
+Rec.Lv: Lv 10
+Number of times played: 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 📚 4★ Level-Up Manual (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Normal Single
+Start: 1/1/2027 06:00:00
+End: 8/1/2027 06:00:00
+Weakness: Steel
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 9
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Brianna
+  NPC Center 1-1: Lass - Alcremie
+ 	Weakness: Steel
+		126 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: X Sp. Atk (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Sp. Atk (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Tri Attack (Unlimited)
+	Move 2: Light Screen (Uses 1)
+	Move 3: X Speed (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+Five Consecutive Weeks Roll Cake Challenge
+
+Total First-Time Reward
+
+💎 Gems x100 
+---------------------
+Detail Quest
+---
+Daily Battle (Normal)
+Rec.Lv: Lv 10
+Number of times played: 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 📚 4★ Level-Up Manual (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Normal Single
+Start: 8/1/2027 06:00:00
+End: 15/1/2027 06:00:00
+Weakness: Steel
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 9
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Brianna
+  NPC Center 1-1: Lass - Alcremie
+ 	Weakness: Steel
+		126 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: X Sp. Atk (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Sp. Atk (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Tri Attack (Unlimited)
+	Move 2: Light Screen (Uses 1)
+	Move 3: X Speed (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+Five Consecutive Weeks Roll Cake Challenge
+
+Total First-Time Reward
+
+💎 Gems x100 
+---------------------
+Detail Quest
+---
+Daily Battle (Normal)
+Rec.Lv: Lv 10
+Number of times played: 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 📚 4★ Level-Up Manual (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Normal Single
+Start: 15/1/2027 06:00:00
+End: 22/1/2027 06:00:00
+Weakness: Steel
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 9
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Brianna
+  NPC Center 1-1: Lass - Alcremie
+ 	Weakness: Steel
+		126 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: X Sp. Atk (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Sp. Atk (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Tri Attack (Unlimited)
+	Move 2: Light Screen (Uses 1)
+	Move 3: X Speed (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+Five Consecutive Weeks Roll Cake Challenge
+
+Total First-Time Reward
+
+💎 Gems x100 
+---------------------
+Detail Quest
+---
+Daily Battle (Normal)
+Rec.Lv: Lv 10
+Number of times played: 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 📚 4★ Level-Up Manual (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Normal Single
+Start: 22/1/2027 06:00:00
+End: 29/1/2027 06:00:00
+Weakness: Steel
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 9
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Brianna
+  NPC Center 1-1: Lass - Alcremie
+ 	Weakness: Steel
+		126 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: X Sp. Atk (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Sp. Atk (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Tri Attack (Unlimited)
+	Move 2: Light Screen (Uses 1)
+	Move 3: X Speed (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+Five Consecutive Weeks Roll Cake Challenge
+
+Total First-Time Reward
+
+💎 Gems x100 
+---------------------
+Detail Quest
+---
+Daily Battle (Normal)
+Rec.Lv: Lv 10
+Number of times played: 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 📚 4★ Level-Up Manual (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Normal Single
+Start: 29/1/2027 06:00:00
+End: 5/2/2027 06:00:00
+Weakness: Steel
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 9
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Brianna
+  NPC Center 1-1: Lass - Alcremie
+ 	Weakness: Steel
+		126 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: X Sp. Atk (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Sp. Atk (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Alcremie
+ 	Weakness: Steel
+		63 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Tri Attack (Unlimited)
+	Move 2: Light Screen (Uses 1)
+	Move 3: X Speed (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+Special Monthly Event Pokémon Masters Day
+
+Total First-Time Reward
+
+💎 Gems x500 
+⚡ 5★ Power-Up x1 
+🪙🍬 Move Candy Coin x1 
+🪙🍬 Strike Move Candy Coin x1 
+🪙🍬 Support Move Candy Coin x1 
+🪙🍬 Tech Move Candy Coin x1 
+🪙🍬 Sprint Move Candy Coin x1 
+🪙🍬 Field Move Candy Coin x1 
+---------------------
+Detail Quest
+---
+Pika-Presents for Everyone! (Normal)
+Rec.Lv: Lv 10
+Required Stamina: 10
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Pikachu Sticker (x100)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x500)
+	- Item 2: ⚡ 5★ Power-Up (x1)
+	- Item 3: 🪙🍬 Move Candy Coin (x1)
+	- Item 4: 🪙🍬 Strike Move Candy Coin (x1)
+	- Item 5: 🪙🍬 Support Move Candy Coin (x1)
+	- Item 6: 🪙🍬 Tech Move Candy Coin (x1)
+	- Item 7: 🪙🍬 Sprint Move Candy Coin (x1)
+	- Item 8: 🪙🍬 Field Move Candy Coin (x1)
+Difficulty: Normal Single
+Start: 25/1/2027 06:00:00
+End: 26/1/2027 06:00:00
+Weakness: Ground
+Enemy will use Attack: Electric, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  160 XP - 200 Coins
+	[50%] 1 📦 Codex Set, Vol. 1 (x1)
+	[50%] 1 📚 4★ Level-Up Manual (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Annabelle
+  NPC Center 1-1: Lass - Pikachu
+ 	Weakness: Ground
+		378 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Thunder (Unlimited)
+	Move 2: Thunderbolt (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Accuracy All (Uses 1)
+	Sync Move: Electric Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Lass - Pikachu
+ 	Weakness: Ground
+		94 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Thunderbolt (Unlimited)
+	Move 2: Headbutt (Unlimited)
+	Move 3: X Sp. Def (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Pikachu
+ 	Weakness: Ground
+		94 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Thunderbolt (Unlimited)
+	Move 2: Headbutt (Unlimited)
+	Move 3: X Sp. Def (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+Daily Challenge New Year’s Battle
+
+Total First-Time Reward
+
+💎 Gems x100 
+---------------------
+Detail Quest
+---
+Daily New Year’s Battle (Normal)
+Rec.Lv: Lv 10
+Number of times played: 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 📚 4★ Level-Up Manual (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Normal Single
+Start: 31/12/2026 15:00:00
+End: 9/1/2027 06:00:00
+Weakness: Ground
+Enemy will use Attack: Electric, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 1
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Lass Annabelle
+  NPC Center 1-1: Jasmine - Mareep
+ 	Weakness: Ground
+		378 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Thunder (Unlimited)
+	Move 2: Thunderbolt (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Accuracy All (Uses 1)
+	Sync Move: Electric Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Preschooler - Mareep
+ 	Weakness: Ground
+		94 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Thunderbolt (Unlimited)
+	Move 2: Headbutt (Unlimited)
+	Move 3: X Sp. Def (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Mareep
+ 	Weakness: Ground
+		94 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		11 Speed
+  ⚔️ Base Move Sets
+	Move 1: Thunderbolt (Unlimited)
+	Move 2: Headbutt (Unlimited)
+	Move 3: X Sp. Def (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+
+=======================END=======================
+
+
+🤝 A day with Hop (New Year’s 2027)
+
+Total First-Time Reward
+
+💎 Gems x40 
+---------------------
+Detail Quest
+---
+One Mareep, Two Mareep...
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 A Huge Flock of Mareep?!
+
+---
+A Huge Flock of Mareep?!
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Herd the Mareep!
+
+---
+Herd the Mareep!
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Join Forces to Restore Power!
+
+---
+Join Forces to Restore Power!
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+
+
+=======================END=======================
+
+
+High Score Event Poison and Rock Conqueror
+
+Total First-Time Reward
+
+💎 Gems x500 
+📓 Poison Tome, Vol. 1 x300 
+📓 Poison Codex, Vol. 1 x300 
+📓 Rock Tome, Vol. 1 x300 
+📓 Rock Codex, Vol. 1 x300 
+---------------------
+Detail Quest
+---
+Challenge Geeta (Hard)
+Rec.Lv: Lv 130
+No Stamina Required
+Type Story: Events 
+No special rules.
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 📓 Poison Tome, Vol. 1 (x60)
+	- Item 3: 📓 Poison Codex, Vol. 1 (x60)
+	- Item 4: 📓 Rock Tome, Vol. 1 (x60)
+	- Item 5: 📓 Rock Codex, Vol. 1 (x60)
+Difficulty: Hard Single
+Start: 3/1/2027 06:00:00
+End: 12/1/2027 06:00:00
+Weakness: Ground Fire Ice
+Enemy will use Attack: Poison, Rock, Trainer Moves
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Physical Moves
+	Focus 2: Special Moves
+  NPC Center 1-1: Geeta - Glimmora
+ 	Weakness: Ground
+		5792 HP
+		488 Attack
+		58 Defense
+		488 Sp. Atk
+		58 Sp. Def
+		49 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Stone Edge (Unlimited)
+	Move 2: Venoshock (Unlimited)
+	Move 3: Sludge Wave (Uses 3)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: X Sp. Atk All (Uses 1)
+	Sync Move: Top Champion’s Guidance Mortal Spin
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 9
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Stout Heart 3
+	Passive 7: Steady Resolve 3
+	Passive 8: Team Fierce Entry 1
+	Passive 9: Team Grand Entry 1
+	Passive 10: Pinpoint Entry 2
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Lessen Burn (Remove)
+	● Lessen Trap (Remove)
+	● Stout Heart (Remove)
+	● Steady Resolve (Remove)
+
+  NPC Right 2-1: Beauty - Clodsire
+ 	Weakness: Ice
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Poison Tail (Unlimited)
+	Move 2: Venoshock (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Poison Tail (Unlimited)
+	Move 5: Rock Slide (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 9
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+
+  NPC Left 3-1: Collector - Revavroom
+ 	Weakness: Fire
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Poison Jab (Unlimited)
+	Move 2: Sludge Wave (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Sludge Wave (Unlimited)
+	Move 5: Sludge Wave (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 9
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+
+
+---
+Challenge Roxie (Hard)
+Rec.Lv: Lv 130
+No Stamina Required
+Type Story: Events 
+🚨 Special Rule: Ally move gauge maximum –2
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 📓 Poison Tome, Vol. 1 (x60)
+	- Item 3: 📓 Poison Codex, Vol. 1 (x60)
+	- Item 4: 📓 Rock Tome, Vol. 1 (x60)
+	- Item 5: 📓 Rock Codex, Vol. 1 (x60)
+Difficulty: Hard Single
+Start: 3/1/2027 06:00:00
+End: 12/1/2027 06:00:00
+Weakness: Rock Flying Psychic
+Enemy will use Attack: Bug, Steel, Rock, Trainer Moves, Dark, Grass, Normal, Fighting
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Defense Up
+	Focus 2: Physical Moves
+  NPC Center 1-1: Roxie - Scolipede
+ 	Weakness: Rock
+		5792 HP
+		488 Attack
+		58 Defense
+		488 Sp. Atk
+		58 Sp. Def
+		49 Speed
+  📢🎯 Focus on these!
+	Focus 1: Defense Down
+  ⚔️ Base Move Sets
+	Move 1: Iron Tail (Unlimited)
+	Move 2: X-Scissor (Unlimited)
+	Move 3: Rock Slide (Uses 3)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Defense All (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Bug Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Tough Cookie
+	Passive 7: Trained Body 3
+	Passive 8: Team Sentry Entry 1
+	Passive 9: Pinpoint Entry 2
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Lessen Burn (Remove)
+	● Lessen Trap (Remove)
+	● Trained Body (Remove)
+
+  NPC Right 2-1: Punk Girl - Amoonguss
+ 	Weakness: Flying
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Defense Down
+  ⚔️ Base Move Sets
+	Move 1: Feint Attack (Unlimited)
+	Move 2: Bullet Seed (Uses 1)
+	Move 3: Move Gauge Boost (Uses 1)
+	Move 4: Feint Attack (Unlimited)
+	Move 5: Giga Impact (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Tough Cookie
+
+  NPC Left 3-1: Street Thug - Garbodor
+ 	Weakness: Psychic
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Defense Down
+  ⚔️ Base Move Sets
+	Move 1: Seed Bomb (Unlimited)
+	Move 2: Drain Punch (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Seed Bomb (Unlimited)
+	Move 5: Brutal Swing (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Tough Cookie
+
+
+---
+Challenge Brock (Hard)
+Rec.Lv: Lv 130
+No Stamina Required
+Type Story: Events 
+🚨 Special Rule: Ally physical attack damage significantly reduced
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 📓 Poison Tome, Vol. 1 (x60)
+	- Item 3: 📓 Poison Codex, Vol. 1 (x60)
+	- Item 4: 📓 Rock Tome, Vol. 1 (x60)
+	- Item 5: 📓 Rock Codex, Vol. 1 (x60)
+Difficulty: Hard Single
+Start: 3/1/2027 06:00:00
+End: 12/1/2027 06:00:00
+Weakness: Grass Water Bug
+Enemy will use Attack: Water, Trainer Moves, Psychic, Fire, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Special Moves
+	Focus 2: Sp. Def Down
+  NPC Center 1-1: Brock - Omastar
+ 	Weakness: Grass
+		5792 HP
+		488 Attack
+		58 Defense
+		488 Sp. Atk
+		58 Sp. Def
+		49 Speed
+  ⚔️ Base Move Sets
+	Move 1: Hydro Pump (Unlimited)
+	Move 2: Water Pulse (Unlimited)
+	Move 3: Bubble Beam (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Sp. Atk All (Uses 1)
+	Move 6: Surf (Uses 1)
+	Sync Move: Water Sync Beam
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Team Pinpoint Entry 2
+	Passive 7: Befuddle 1
+	Passive 8: Brainteaser
+	Passive 9: Smarty-Pants
+	Passive 10: Mind Games 9
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Lessen Burn (Remove)
+	● Lessen Trap (Remove)
+
+  NPC Right 2-1: Collector - Solrock
+ 	Weakness: Bug
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Heat Wave (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Psychic (Unlimited)
+	Move 5: Heat Wave (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Brainteaser
+
+  NPC Left 3-1: Beauty - Lunatone
+ 	Weakness: Water
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Blizzard (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Psychic (Unlimited)
+	Move 5: Blizzard (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Brainteaser
+
+
+---
+Challenge Roxanne (Hard)
+Rec.Lv: Lv 130
+No Stamina Required
+Type Story: Events 
+🚨 Special Rule: Allies can’t be healed
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 📓 Poison Tome, Vol. 1 (x60)
+	- Item 3: 📓 Poison Codex, Vol. 1 (x60)
+	- Item 4: 📓 Rock Tome, Vol. 1 (x60)
+	- Item 5: 📓 Rock Codex, Vol. 1 (x60)
+Difficulty: Hard Single
+Start: 3/1/2027 06:00:00
+End: 12/1/2027 06:00:00
+Weakness: Ice Rock Steel
+Enemy will use Attack: Rock, Trainer Moves, Dark, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Speed Up
+  NPC Center 1-1: Roxanne - Cradily
+ 	Weakness: Ice
+		5792 HP
+		488 Attack
+		58 Defense
+		488 Sp. Atk
+		58 Sp. Def
+		49 Speed
+  📢🎯 Focus on these!
+	Focus 1: Speed Down
+	Focus 2: Rock Damage Field
+  ⚔️ Base Move Sets
+	Move 1: Stone Edge (Unlimited)
+	Move 2: Ancient Power (Unlimited)
+	Move 3: Rock Tomb (Unlimited)
+	Move 4: X Sp. Def All (Uses 1)
+	Move 5: X Speed All (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Rock Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Sudden Sprint 3
+	Passive 7: Rock DF Resistance 7
+	Passive 8: Ramming Speed
+	Passive 9: Speedster’s Sync 3
+	Passive 10: Pinpoint Entry 1
+	Passive 11: Speedy Entry 1
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Lessen Burn (Remove)
+	● Lessen Trap (Remove)
+	● Sudden Sprint (Remove)
+	● Rock DF Resistance (Remove)
+
+  NPC Right 2-1: Pokémon Ranger - Aerodactyl
+ 	Weakness: Rock
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Speed Down
+	Focus 2: Rock Damage Field
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Brutal Swing (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Brutal Swing (Unlimited)
+	Move 5: Hyper Beam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Ramming Speed
+
+  NPC Left 3-1: Rising Star - Armaldo
+ 	Weakness: Steel
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Speed Down
+	Focus 2: Rock Damage Field
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Ancient Power (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Rock Tomb (Unlimited)
+	Move 5: Rock Slide (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Ramming Speed
+
+
+---
+Challenge Roark (Hard)
+Rec.Lv: Lv 130
+No Stamina Required
+Type Story: Events 
+🚨 Special Rule: Ally special attack damage significantly reduced
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 📓 Poison Tome, Vol. 1 (x60)
+	- Item 3: 📓 Poison Codex, Vol. 1 (x60)
+	- Item 4: 📓 Rock Tome, Vol. 1 (x60)
+	- Item 5: 📓 Rock Codex, Vol. 1 (x60)
+Difficulty: Hard Single
+Start: 3/1/2027 06:00:00
+End: 12/1/2027 06:00:00
+Weakness: Steel Fighting Ground
+Enemy will use Attack: Rock, Dark, Ground, Trainer Moves, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Physical Moves
+	Focus 2: Defense Up
+  NPC Center 1-1: Roark - Rampardos
+ 	Weakness: Steel
+		5792 HP
+		488 Attack
+		58 Defense
+		488 Sp. Atk
+		58 Sp. Def
+		49 Speed
+  📢🎯 Focus on these!
+	Focus 1: Defense Down
+  ⚔️ Base Move Sets
+	Move 1: Crunch (Unlimited)
+	Move 2: Rock Tomb (Unlimited)
+	Move 3: Earthquake (Uses 3)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Defense All (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Rock Head Smash
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Trained Body 3
+	Passive 7: Tough Cookie
+	Passive 8: Tough Sync 3
+	Passive 9: Team Sentry Entry 1
+	Passive 10: Team Pinpoint Entry 1
+	Passive 11: Quick Tempo
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+	● Lessen Burn (Remove)
+	● Lessen Trap (Remove)
+	● Trained Body (Remove)
+
+  NPC Right 2-1: Street Thug - Tyranitar
+ 	Weakness: Fighting
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Defense Down
+  ⚔️ Base Move Sets
+	Move 1: High Horsepower (Unlimited)
+	Move 2: Stone Edge (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: High Horsepower (Unlimited)
+	Move 5: Blizzard (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Tough Cookie
+	Passive 7: Pinpoint Entry 1
+
+  NPC Left 3-1: Hiker - Golem
+ 	Weakness: Ground
+		2172 HP
+		406 Attack
+		58 Defense
+		406 Sp. Atk
+		58 Sp. Def
+		148 Speed
+  📢🎯 Focus on these!
+	Focus 1: Defense Down
+  ⚔️ Base Move Sets
+	Move 1: High Horsepower (Unlimited)
+	Move 2: Bulldoze (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: High Horsepower (Unlimited)
+	Move 5: Rock Slide (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Resilience
+	Passive 2: Lessen Poison 10
+	Passive 3: Lessen Burn 10
+	Passive 4: Lessen Trap 10
+	Passive 5: One-Hit KO Nullification
+	Passive 6: Tough Cookie
+
+
+
+=======================END=======================
+
+
+🏚️ Friendship Stories: Corbeau 
+
+Detail Quest
+---
+A Special Day with Corbeau: Part 1
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+
+---
+A Special Day with Corbeau: Part 2
+No Stamina Required
+Type Story: Events 
+Completion Rewards:
+
+
+=======================END=======================
+
+
+Ranked Damage Event Super Sparring
+
+Total First-Time Reward
+
+💎 Gems x900 
+---------------------
+Detail Quest
+---
+Challenge Nemona (Very Hard)
+Rec.Lv: Lv 120
+No Stamina Required
+🚨 Rule Challange: No rules
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x300)
+Difficulty: Very Hard Single
+Start: 22/1/2027 06:00:00
+End: 29/1/2027 06:00:00
+Weakness: Grass
+Enemy will use Attack: Rock, Fairy, Trainer Moves, Normal
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+  NPC Center 1-1: Nemona - Lycanroc (Midday Form)
+ 	Weakness: Grass
+		100100 HP
+		384 Attack
+		83 Defense
+		384 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Hyper Voice (Unlimited)
+	Sync Move: Rock Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+
+---
+Challenge Bede (Very Hard)
+Rec.Lv: Lv 120
+No Stamina Required
+🚨 Rule Challange: Ally special attack damage significantly reduced
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x300)
+Difficulty: Very Hard Single
+Start: 22/1/2027 06:00:00
+End: 29/1/2027 06:00:00
+Weakness: Poison
+Enemy will use Attack: Fairy, Trainer Moves, Grass
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+  NPC Center 1-1: Bede - Rapidash (Galarian Form)
+ 	Weakness: Poison
+		100100 HP
+		384 Attack
+		83 Defense
+		384 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Dazzling Gleam (Unlimited)
+	Sync Move: Fairy Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+  NPC Right 2-1: Collector - Hatterene
+ 	Weakness: Poison
+		100100 HP
+		288 Attack
+		83 Defense
+		288 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+  NPC Left 3-1: Poké Fan - Eldegoss
+ 	Weakness: Poison
+		100100 HP
+		288 Attack
+		83 Defense
+		288 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Energy Ball (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+
+---
+Challenge Gladion (Very Hard)
+Rec.Lv: Lv 120
+No Stamina Required
+🚨 Rule Challange: Ally physical attack damage significantly reduced
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x300)
+Difficulty: Very Hard Single
+Start: 22/1/2027 06:00:00
+End: 29/1/2027 06:00:00
+Weakness: Rock
+Enemy will use Attack: Dark, Water, Trainer Moves, Bug, Fairy
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+  NPC Center 1-1: Gladion - Weavile
+ 	Weakness: Rock
+		100100 HP
+		384 Attack
+		83 Defense
+		384 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  ⚔️ Base Move Sets
+	Move 1: Surf (Unlimited)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Night Slash (Unlimited)
+	Sync Move: Dark Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+  NPC Right 2-1: Rising Star - Araquanid
+ 	Weakness: Rock
+		100100 HP
+		288 Attack
+		83 Defense
+		288 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: X-Scissor (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+  NPC Left 3-1: Preschooler - Ribombee
+ 	Weakness: Rock
+		100100 HP
+		288 Attack
+		83 Defense
+		288 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: One-Hit KO Nullification
+	Passive 2: Not Super Effective: Zero Damage
+
+
+
+=======================END=======================
+
+
+Story Event Festival Organizer Hop
+
+Total First-Time Reward
+
+💎 Gems x900 
+🍬 3★ Support Move Candy x1 
+🍬 4★ Strike Move Candy x1 
+---------------------
+Featured Quest
+Challenge Akari: Part 1 (Normal)
+Challenge Akari: Part 2 (Hard)
+Challenge Akari: Part 3 (Very Hard)
+Challenge Akari: Part 4 (Super Hard)
+Daily Extreme Battle 1 (Ultra Hard)
+
+Items Target
+Event Point
+
+Featured Sync Pair 
+Hop (New Year's 2027) & Dubwool (Male♂️) x1.6
+Akari & Samurott (Male♂️) x1.4
+Rei & Decidueye (Male♂️) x1.4
+Lear & Hoopa (Genderless) x1.4
+Sygna Suit Ball Guy & Electrode (Genderless) x1.4
+Lana (New Year’s 2026) & Dondozo (Female♀️) x1.4
+Raihan (New Year's 2025) & Sandaconda (Male♂️) x1.4
+Poppy (New Year's 2025) & Steelix (Female♀️) x1.4
+Clair (New Year's 2024) & Drampa (Female♀️) x1.4
+Wallace (New Year's 2024) & Blacephalon (Genderless) x1.4
+Lisia (New Year's 2023) & Rapidash (Male♂️) x1.4
+Dawn (New Year's 2023) & Oricorio (Female♀️) x1.4
+Volkner (New Year's 2022) & Electivire (Male♂️) x1.4
+Sabrina (New Year's 2022) & Chingling (Female♀️) x1.4
+Lance (New Year's 2021) & Gyarados (Male♂️) x1.4
+Lillie (New Year's 2021) & Ribombee (Female♀️) x1.4
+
+Applicable Theme Skills
+Galar x1.2
+
+Detail Quest
+---
+One Mareep, Two Mareep...
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Akari: Part 1 (Normal)
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+A Huge Flock of Mareep?!
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Akari: Part 2 (Hard)
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Herd the Mareep!
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Akari: Part 3 (Very Hard)
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Join Forces to Restore Power!
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Akari: Part 4 (Super Hard)
+	- New Quest: 🚩 Daily Extreme Battle 1 (Ultra Hard)
+	- New Quest: 🚩 Battle Challenge! Round 1 (Super Hard)
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Challenge Akari: Part 1 (Normal)
+Rec.Lv: Lv 10
+Required Stamina: 10
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 A Huge Flock of Mareep?!
+Difficulty: Normal Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Fairy Rock Steel
+Enemy will use Attack: Dark, Flying, Trainer Moves, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  160 XP - 200 Coins
+	[50%] 1~2 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Masked Man
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Akari - Samurott (Hisuian Form)
+ 	Weakness: Fairy
+		945 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		16 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dark Pulse (Unlimited)
+	Move 2: Air Slash (Uses 2)
+	Move 3: X Defense All (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Sync Move: Dark Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Pokémon Ranger - Togekiss
+ 	Weakness: Steel
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Ice Punch (Unlimited)
+	Move 2: Ice Beam (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Camper - Abomasnow
+ 	Weakness: Rock
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Air Cutter (Uses 1)
+	Move 2: Air Slash (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Akari: Part 2 (Hard)
+Rec.Lv: Lv 50
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x18)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Herd the Mareep!
+Difficulty: Hard Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Fairy Rock Steel
+Enemy will use Attack: Dark, Flying, Trainer Moves, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  750 XP - 400 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Masked Man
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Akari - Samurott (Hisuian Form)
+ 	Weakness: Fairy
+		3000 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		78 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dark Pulse (Unlimited)
+	Move 2: Air Slash (Uses 2)
+	Move 3: X Defense All (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Sync Move: Dark Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Pokémon Ranger - Togekiss
+ 	Weakness: Steel
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Ice Punch (Unlimited)
+	Move 2: Ice Beam (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Camper - Abomasnow
+ 	Weakness: Rock
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Air Cutter (Uses 1)
+	Move 2: Air Slash (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Akari: Part 3 (Very Hard)
+Rec.Lv: Lv 80
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x22)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Join Forces to Restore Power!
+Difficulty: Very Hard Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Fairy Rock Steel
+Enemy will use Attack: Dark, Flying, Trainer Moves, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  1200 XP - 600 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Masked Man
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Akari - Samurott (Hisuian Form)
+ 	Weakness: Fairy
+		4125 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		135 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dark Pulse (Unlimited)
+	Move 2: Air Slash (Uses 2)
+	Move 3: X Defense All (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Sync Move: Dark Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Pokémon Ranger - Togekiss
+ 	Weakness: Steel
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Ice Punch (Unlimited)
+	Move 2: Ice Beam (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Camper - Abomasnow
+ 	Weakness: Rock
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Air Cutter (Uses 1)
+	Move 2: Air Slash (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Akari: Part 4 (Super Hard)
+Rec.Lv: Lv 100
+Required Stamina: 20
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x32)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+Difficulty: Super Hard Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Fairy Rock Steel
+Enemy will use Attack: Dark, Flying, Trainer Moves, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  2500 XP - 1500 Coins
+	[50%] 1~4 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Masked Man
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Akari - Samurott (Hisuian Form)
+ 	Weakness: Fairy
+		4875 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		141 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dark Pulse (Unlimited)
+	Move 2: Air Slash (Uses 2)
+	Move 3: X Defense All (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Sync Move: Dark Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Pokémon Ranger - Togekiss
+ 	Weakness: Steel
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Ice Punch (Unlimited)
+	Move 2: Ice Beam (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Camper - Abomasnow
+ 	Weakness: Rock
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Air Cutter (Uses 1)
+	Move 2: Air Slash (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Daily Extreme Battle 1 (Ultra Hard)
+Rec.Lv: Lv 140
+Number of times played: 1
+Required Stamina: 30
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x200)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Ultra Hard Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Fairy Rock Steel
+Enemy will use Attack: Dark, Flying, Trainer Moves, Ice
+
+Battle 1
+🎁 Rate Drop Rewards
+  3000 XP - 2000 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 3
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Masked Man
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Akari - Samurott (Hisuian Form)
+ 	Weakness: Fairy
+		5775 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		153 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dark Pulse (Unlimited)
+	Move 2: Air Slash (Uses 2)
+	Move 3: X Defense All (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Sync Move: Dark Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Pokémon Ranger - Togekiss
+ 	Weakness: Steel
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Ice Punch (Unlimited)
+	Move 2: Ice Beam (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Camper - Abomasnow
+ 	Weakness: Rock
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Air Cutter (Uses 1)
+	Move 2: Air Slash (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Battle Challenge! Round 1 (Super Hard)
+Rec.Lv: Lv 110
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Battle Challenge! Round 2 (Ultra Hard)
+	- Item 3: 🍬 3★ Support Move Candy (x1)
+Difficulty: Super Hard Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ground Flying
+Enemy will use Attack: Electric, Normal, Trainer Moves, Grass, Fairy
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Speed Down
+	Focus 2: Critical Hit Next
+  NPC Center 1-1: Sonia - Yamper
+ 	Weakness: Ground
+		32500 HP
+		897 Attack
+		71 Defense
+		897 Sp. Atk
+		71 Sp. Def
+		62 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Discharge (Unlimited)
+	Move 2: Facade (Unlimited)
+	Move 3: Discharge (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: Sure Crit All (Uses 1)
+	Sync Move: Goodest Boy Wild Charge
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Trip Up 9
+	Passive 3: S-Move: Team Sp. Atk ↑ 2
+	Passive 4: Sync Freebie
+
+  NPC Right 2-1: Beauty - Whimsicott
+ 	Weakness: Flying
+		6500 HP
+		897 Attack
+		71 Defense
+		897 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Razor Leaf (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Razor Leaf (Unlimited)
+	Move 5: Giga Impact (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+
+  NPC Left 3-1: Street Thug - Mareep
+ 	Weakness: Ground
+		6500 HP
+		897 Attack
+		71 Defense
+		897 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Electroweb (Unlimited)
+	Move 2: Electroweb (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Electroweb (Unlimited)
+	Move 5: Discharge (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+
+
+---
+Battle Challenge! Round 2 (Ultra Hard)
+Rec.Lv: Lv 140
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 🍬 4★ Strike Move Candy (x1)
+Difficulty: Ultra Hard Single
+Start: 8/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Ground Flying
+Enemy will use Attack: Electric, Normal, Trainer Moves, Grass, Fairy
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Speed Down
+	Focus 2: Critical Hit Next
+  NPC Center 1-1: Sonia - Yamper
+ 	Weakness: Ground
+		38500 HP
+		1497 Attack
+		83 Defense
+		1497 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Discharge (Unlimited)
+	Move 2: Facade (Unlimited)
+	Move 3: Discharge (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: Sure Crit All (Uses 1)
+	Sync Move: Goodest Boy Wild Charge
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Trip Up 9
+	Passive 3: S-Move: Team Sp. Atk ↑ 2
+	Passive 4: Sync Freebie
+
+  NPC Right 2-1: Beauty - Whimsicott
+ 	Weakness: Flying
+		7700 HP
+		1497 Attack
+		83 Defense
+		1497 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Razor Leaf (Unlimited)
+	Move 2: Dazzling Gleam (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Razor Leaf (Unlimited)
+	Move 5: Giga Impact (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+
+  NPC Left 3-1: Street Thug - Mareep
+ 	Weakness: Ground
+		7700 HP
+		1497 Attack
+		83 Defense
+		1497 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Electroweb (Unlimited)
+	Move 2: Electroweb (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Electroweb (Unlimited)
+	Move 5: Discharge (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+
+
+
+=======================END=======================
+
+
+Story Event Fishing Up a Golden New Year
+
+Total First-Time Reward
+
+💎 Gems x950 
+🤝 Linnea (Furisode Girl) & Aromatisse (Female♀️) x1 
+🍬 3★ Strike Move Candy x1 
+🍬 4★ Support Move Candy x1 
+---------------------
+Featured Quest
+Challenge Linnea: Part 1 (Normal)
+Challenge Linnea: Part 2 (Hard)
+Challenge Linnea: Part 3 (Very Hard)
+Challenge Linnea: Part 4 (Super Hard)
+Daily Extreme Battle 1 (Ultra Hard)
+
+Items Target
+Event Point
+
+Featured Sync Pair 
+Sygna Suit Ball Guy & Electrode (Genderless) x1.6
+Lana (New Year’s 2026) & Dondozo (Female♀️) x1.6
+Linnea (Furisode Girl) & Aromatisse (Female♀️) x1.4
+Hop (New Year's 2027) & Dubwool (Male♂️) x1.4
+Raihan (New Year's 2025) & Sandaconda (Male♂️) x1.4
+Poppy (New Year's 2025) & Steelix (Female♀️) x1.4
+Clair (New Year's 2024) & Drampa (Female♀️) x1.4
+Wallace (New Year's 2024) & Blacephalon (Genderless) x1.4
+Lisia (New Year's 2023) & Rapidash (Male♂️) x1.4
+Dawn (New Year's 2023) & Oricorio (Female♀️) x1.4
+Volkner (New Year's 2022) & Electivire (Male♂️) x1.4
+Sabrina (New Year's 2022) & Chingling (Female♀️) x1.4
+Lance (New Year's 2021) & Gyarados (Male♂️) x1.4
+Lillie (New Year's 2021) & Ribombee (Female♀️) x1.4
+
+Applicable Theme Skills
+Galar x1.2
+Alola x1.2
+
+Detail Quest
+---
+Catch Wild Water Pokémon!
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Linnea’s Dream and Concerns
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Linnea’s Dream and Concerns
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Linnea: Part 1 (Normal)
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Lana’s Original Fishing Tips
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Linnea: Part 2 (Hard)
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Nessa’s Big Catch
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Linnea: Part 3 (Very Hard)
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Clothes to Remember Forever
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 🤝 Linnea (Furisode Girl) & Aromatisse (Female♀️) (x1)
+	- Item 2: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Linnea: Part 4 (Super Hard)
+	- New Quest: 🚩 Daily Extreme Battle 1 (Ultra Hard)
+	- New Quest: 🚩 Battle Challenge! Round 1 (Super Hard)
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+
+---
+Challenge Linnea: Part 1 (Normal)
+Rec.Lv: Lv 10
+Required Stamina: 10
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Lana’s Original Fishing Tips
+Difficulty: Normal Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Poison Grass Dragon
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Dark
+
+Battle 1
+🎁 Rate Drop Rewards
+  160 XP - 200 Coins
+	[50%] 1~2 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Beauty Anais
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Linnea (Furisode Girl) - Aromatisse
+ 	Weakness: Poison
+		945 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		16 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Poké Fan - Milotic
+ 	Weakness: Grass
+		189 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: Crunch (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Tyrantrum
+ 	Weakness: Dragon
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Disarming Voice (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Linnea: Part 2 (Hard)
+Rec.Lv: Lv 50
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x18)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Nessa’s Big Catch
+Difficulty: Hard Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Poison Grass Dragon
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Dark
+
+Battle 1
+🎁 Rate Drop Rewards
+  750 XP - 400 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Beauty Anais
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Linnea (Furisode Girl) - Aromatisse
+ 	Weakness: Poison
+		3000 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		78 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Poké Fan - Milotic
+ 	Weakness: Grass
+		600 HP
+		84 Attack
+		35 Defense
+		84 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: Crunch (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Tyrantrum
+ 	Weakness: Dragon
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Disarming Voice (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Linnea: Part 3 (Very Hard)
+Rec.Lv: Lv 80
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x22)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Clothes to Remember Forever
+Difficulty: Very Hard Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Poison Grass Dragon
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Dark
+
+Battle 1
+🎁 Rate Drop Rewards
+  1200 XP - 600 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Beauty Anais
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Linnea (Furisode Girl) - Aromatisse
+ 	Weakness: Poison
+		4125 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		135 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Poké Fan - Milotic
+ 	Weakness: Grass
+		825 HP
+		248 Attack
+		55 Defense
+		248 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: Crunch (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Tyrantrum
+ 	Weakness: Dragon
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Disarming Voice (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Linnea: Part 4 (Super Hard)
+Rec.Lv: Lv 100
+Required Stamina: 20
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x32)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+Difficulty: Super Hard Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Poison Grass Dragon
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Dark
+
+Battle 1
+🎁 Rate Drop Rewards
+  2500 XP - 1500 Coins
+	[50%] 1~4 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Beauty Anais
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Linnea (Furisode Girl) - Aromatisse
+ 	Weakness: Poison
+		4875 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		141 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Poké Fan - Milotic
+ 	Weakness: Grass
+		975 HP
+		460 Attack
+		71 Defense
+		460 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: Crunch (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Tyrantrum
+ 	Weakness: Dragon
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Disarming Voice (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Daily Extreme Battle 1 (Ultra Hard)
+Rec.Lv: Lv 140
+Number of times played: 1
+Required Stamina: 30
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x200)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Ultra Hard Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Poison Grass Dragon
+Enemy will use Attack: Fairy, Psychic, Trainer Moves, Dark
+
+Battle 1
+🎁 Rate Drop Rewards
+  3000 XP - 2000 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 3
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Beauty Anais
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Linnea (Furisode Girl) - Aromatisse
+ 	Weakness: Poison
+		5775 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		153 Speed
+  ⚔️ Base Move Sets
+	Move 1: Psychic (Unlimited)
+	Move 2: Draining Kiss (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Poké Fan - Milotic
+ 	Weakness: Grass
+		1155 HP
+		768 Attack
+		83 Defense
+		768 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Play Rough (Unlimited)
+	Move 2: Crunch (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Lass - Tyrantrum
+ 	Weakness: Dragon
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Draining Kiss (Unlimited)
+	Move 2: Disarming Voice (Uses 1)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Battle Challenge! Round 1 (Super Hard)
+Rec.Lv: Lv 110
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Battle Challenge! Round 2 (Ultra Hard)
+	- Item 3: 🍬 3★ Strike Move Candy (x1)
+Difficulty: Super Hard Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Grass Dragon
+Enemy will use Attack: Water, Trainer Moves, Normal, Psychic
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Speed Down
+  NPC Center 1-1: Nessa - Drednaw
+ 	Weakness: Grass
+		32500 HP
+		1035 Attack
+		71 Defense
+		1035 Sp. Atk
+		71 Sp. Def
+		62 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+	Focus 2: Special Moves
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Water Pulse (Unlimited)
+	Move 3: Surf (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: Giga Impact (Uses 1)
+	Sync Move: Flood the Stadium Liquidation
+  🛡️ Base Passive Sets
+	Passive 1: Clear Advantage 8
+	Passive 2: Sentry Entry ×2
+	Passive 3: Chase Down 5
+	Passive 4: Slo-pponent Sync 5
+	Passive 5: Slo-mo 9
+	Passive 6: S-Move: Team Sp. Atk ↑ 2
+	Passive 7: Sync Freebie
+	Passive 8: Team Pinpoint Entry 2
+
+  NPC Right 2-1: Misty - Starmie
+ 	Weakness: Grass
+		13000 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+	Focus 2: Special Moves
+  ⚔️ Base Move Sets
+	Move 1: Hydro Pump (Unlimited)
+	Move 2: Psychic (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Hydro Pump (Unlimited)
+	Move 5: Surf (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Clear Advantage 8
+	Passive 2: Sentry Entry ×2
+	Passive 3: Chase Down 3
+	Passive 4: Slo-mo 9
+
+  NPC Left 3-1: Swimmer - Kingdra
+ 	Weakness: Dragon
+		13000 HP
+		1035 Attack
+		71 Defense
+		1035 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Dragon Zone
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Body Slam (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Waterfall (Unlimited)
+	Move 5: Giga Impact (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Clear Advantage 8
+	Passive 2: Chase Down 3
+	Passive 3: Slo-mo 9
+
+
+---
+Battle Challenge! Round 2 (Ultra Hard)
+Rec.Lv: Lv 140
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 🍬 4★ Support Move Candy (x1)
+Difficulty: Ultra Hard Single
+Start: 10/1/2027 06:00:00
+End: 27/1/2027 06:00:00
+Weakness: Grass Dragon
+Enemy will use Attack: Water, Trainer Moves, Normal, Psychic
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): All Enemies - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Speed Down
+  NPC Center 1-1: Nessa - Drednaw
+ 	Weakness: Grass
+		38500 HP
+		1728 Attack
+		83 Defense
+		1728 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+	Focus 2: Special Moves
+  ⚔️ Base Move Sets
+	Move 1: Liquidation (Unlimited)
+	Move 2: Water Pulse (Unlimited)
+	Move 3: Surf (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: Giga Impact (Uses 1)
+	Sync Move: Flood the Stadium Liquidation
+  🛡️ Base Passive Sets
+	Passive 1: Clear Advantage 8
+	Passive 2: Sentry Entry ×2
+	Passive 3: Chase Down 5
+	Passive 4: Slo-pponent Sync 5
+	Passive 5: Slo-mo 9
+	Passive 6: S-Move: Team Sp. Atk ↑ 2
+	Passive 7: Sync Freebie
+	Passive 8: Team Pinpoint Entry 2
+
+  NPC Right 2-1: Misty - Starmie
+ 	Weakness: Grass
+		15400 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Grassy Terrain
+	Focus 2: Special Moves
+  ⚔️ Base Move Sets
+	Move 1: Hydro Pump (Unlimited)
+	Move 2: Psychic (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Hydro Pump (Unlimited)
+	Move 5: Surf (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Clear Advantage 8
+	Passive 2: Sentry Entry ×2
+	Passive 3: Chase Down 3
+	Passive 4: Slo-mo 9
+
+  NPC Left 3-1: Swimmer - Kingdra
+ 	Weakness: Dragon
+		15400 HP
+		1728 Attack
+		83 Defense
+		1728 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Dragon Zone
+  ⚔️ Base Move Sets
+	Move 1: Waterfall (Unlimited)
+	Move 2: Body Slam (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Waterfall (Unlimited)
+	Move 5: Giga Impact (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Clear Advantage 8
+	Passive 2: Chase Down 3
+	Passive 3: Slo-mo 9
+
+
+
+=======================END=======================
+
+
+Story Event Rust Syndicate Boss Corbeau
+
+Total First-Time Reward
+
+💎 Gems x900 
+🍬 3★ Tech Move Candy x1 
+🍬 4★ Support Move Candy x1 
+---------------------
+Featured Quest
+Challenge Team Break: Part 1 (Normal)
+Challenge Team Break: Part 2 (Hard)
+Challenge Team Break: Part 3 (Very Hard)
+Challenge Team Break: Part 4 (Super Hard)
+Daily Extreme Battle 1 (Ultra Hard)
+
+Items Target
+Event Point
+
+Featured Sync Pair 
+Corbeau & Scolipede (Male♂️) x1.6
+Paxton & Emboar (Male♂️) x1.4
+Rika & Clodsire (Male♂️) x1.4
+
+Applicable Theme Skills
+Kalos x1.2
+
+Detail Quest
+---
+An Interesting Fellow
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Team Break: Part 1 (Normal)
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+
+---
+The Guy Only Passing By
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Team Break: Part 2 (Hard)
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+
+---
+Who’re You Supposed to Be?
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Team Break: Part 3 (Very Hard)
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+
+---
+I’ll Be Keeping You Company
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x50)
+	- New Quest: 🚩 Challenge Team Break: Part 4 (Super Hard)
+	- New Quest: 🚩 Daily Extreme Battle 1 (Ultra Hard)
+	- New Quest: 🚩 Battle Challenge! Round 1 (Super Hard)
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+
+---
+Challenge Team Break: Part 1 (Normal)
+Rec.Lv: Lv 10
+Required Stamina: 10
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x10)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 The Guy Only Passing By
+Difficulty: Normal Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Poison
+Enemy will use Attack: Fairy, Normal, Trainer Moves, Grass, Flying
+
+Battle 1
+🎁 Rate Drop Rewards
+  160 XP - 200 Coins
+	[50%] 1~2 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Paralysis
+Name NPC: Masked Woman
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Beauty (Team Break) - Sylveon
+ 	Weakness: Poison
+		945 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		16 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Body Slam (Uses 2)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Moonblast (Unlimited)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🛡️ Base Passive Sets
+	Passive 1: Hostile Environment 5
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+  🔁 Move Rotation
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+
+  NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
+ 	Weakness: Poison
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Energy Ball (Unlimited)
+	Move 2: X Sp. Atk All (Uses 1)
+	Move 3: Air Cutter (Uses 1)
+  🔁 Move Rotation
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+
+  NPC Left 3-1: Rising Star (Team Break) - Jumpluff
+ 	Weakness: Poison
+		189 HP
+		6 Attack
+		11 Defense
+		6 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Uses 1)
+	Move 2: Giga Drain (Unlimited)
+  🔁 Move Rotation
+	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+
+
+---
+Challenge Team Break: Part 2 (Hard)
+Rec.Lv: Lv 50
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x18)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Who’re You Supposed to Be?
+Difficulty: Hard Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Poison
+Enemy will use Attack: Fairy, Normal, Trainer Moves, Grass, Flying
+
+Battle 1
+🎁 Rate Drop Rewards
+  750 XP - 400 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Paralysis
+Name NPC: Masked Woman
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Beauty (Team Break) - Sylveon
+ 	Weakness: Poison
+		3000 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		78 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Body Slam (Uses 2)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Moonblast (Unlimited)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🛡️ Base Passive Sets
+	Passive 1: Hostile Environment 5
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+  🔁 Move Rotation
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+
+  NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
+ 	Weakness: Poison
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Energy Ball (Unlimited)
+	Move 2: X Sp. Atk All (Uses 1)
+	Move 3: Air Cutter (Uses 1)
+  🔁 Move Rotation
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+
+  NPC Left 3-1: Rising Star (Team Break) - Jumpluff
+ 	Weakness: Poison
+		600 HP
+		84 Attack
+		35 Defense
+		84 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Uses 1)
+	Move 2: Giga Drain (Unlimited)
+  🔁 Move Rotation
+	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+
+
+---
+Challenge Team Break: Part 3 (Very Hard)
+Rec.Lv: Lv 80
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x22)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 I’ll Be Keeping You Company
+Difficulty: Very Hard Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Poison
+Enemy will use Attack: Fairy, Normal, Trainer Moves, Grass, Flying
+
+Battle 1
+🎁 Rate Drop Rewards
+  1200 XP - 600 Coins
+	[50%] 1~3 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Paralysis
+Name NPC: Masked Woman
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Beauty (Team Break) - Sylveon
+ 	Weakness: Poison
+		4125 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		135 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Body Slam (Uses 2)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Moonblast (Unlimited)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🛡️ Base Passive Sets
+	Passive 1: Hostile Environment 5
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+  🔁 Move Rotation
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+
+  NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
+ 	Weakness: Poison
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Energy Ball (Unlimited)
+	Move 2: X Sp. Atk All (Uses 1)
+	Move 3: Air Cutter (Uses 1)
+  🔁 Move Rotation
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+
+  NPC Left 3-1: Rising Star (Team Break) - Jumpluff
+ 	Weakness: Poison
+		825 HP
+		248 Attack
+		55 Defense
+		248 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Uses 1)
+	Move 2: Giga Drain (Unlimited)
+  🔁 Move Rotation
+	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+
+
+---
+Challenge Team Break: Part 4 (Super Hard)
+Rec.Lv: Lv 100
+Required Stamina: 20
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x32)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+Difficulty: Super Hard Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Poison
+Enemy will use Attack: Fairy, Normal, Trainer Moves, Grass, Flying
+
+Battle 1
+🎁 Rate Drop Rewards
+  2500 XP - 1500 Coins
+	[50%] 1~4 🎟️ Event Point (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Paralysis
+Name NPC: Masked Woman
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Beauty (Team Break) - Sylveon
+ 	Weakness: Poison
+		4875 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		141 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Body Slam (Uses 2)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Moonblast (Unlimited)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🛡️ Base Passive Sets
+	Passive 1: Hostile Environment 5
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+  🔁 Move Rotation
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+
+  NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
+ 	Weakness: Poison
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Energy Ball (Unlimited)
+	Move 2: X Sp. Atk All (Uses 1)
+	Move 3: Air Cutter (Uses 1)
+  🔁 Move Rotation
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+
+  NPC Left 3-1: Rising Star (Team Break) - Jumpluff
+ 	Weakness: Poison
+		975 HP
+		460 Attack
+		71 Defense
+		460 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Uses 1)
+	Move 2: Giga Drain (Unlimited)
+  🔁 Move Rotation
+	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+
+
+---
+Daily Extreme Battle 1 (Ultra Hard)
+Rec.Lv: Lv 140
+Number of times played: 1
+Required Stamina: 30
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Point (x200)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+The quest resets daily until the event concludes
+Difficulty: Ultra Hard Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Poison
+Enemy will use Attack: Fairy, Normal, Trainer Moves, Grass, Flying
+
+Battle 1
+🎁 Rate Drop Rewards
+  3000 XP - 2000 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 3
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Paralysis
+Name NPC: Masked Woman
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Beauty (Team Break) - Sylveon
+ 	Weakness: Poison
+		5775 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		153 Speed
+  📢🎯 Focus on these!
+	Focus 1: Poison
+  ⚔️ Base Move Sets
+	Move 1: Body Slam (Uses 2)
+	Move 2: X Speed All (Uses 1)
+	Move 3: Moonblast (Unlimited)
+	Move 4: X Sp. Atk All (Uses 1)
+	Sync Move: Fairy Sync Beam
+  🛡️ Base Passive Sets
+	Passive 1: Hostile Environment 5
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison 5
+  🔁 Move Rotation
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+
+  NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
+ 	Weakness: Poison
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Energy Ball (Unlimited)
+	Move 2: X Sp. Atk All (Uses 1)
+	Move 3: Air Cutter (Uses 1)
+  🔁 Move Rotation
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+
+  NPC Left 3-1: Rising Star (Team Break) - Jumpluff
+ 	Weakness: Poison
+		1155 HP
+		768 Attack
+		83 Defense
+		768 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Dazzling Gleam (Uses 1)
+	Move 2: Giga Drain (Unlimited)
+  🔁 Move Rotation
+	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+
+
+---
+Battle Challenge! Round 1 (Super Hard)
+Rec.Lv: Lv 110
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Battle Challenge! Round 2 (Ultra Hard)
+	- Item 3: 🍬 3★ Tech Move Candy (x1)
+Difficulty: Super Hard Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Flying Poison
+Enemy will use Attack: Fighting, Trainer Moves, Normal, Rock
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Fighting Zone
+	Focus 2: Physical Moves ↑ Next
+  NPC Center 1-1: Paxton - Emboar
+ 	Weakness: Flying
+		26000 HP
+		897 Attack
+		71 Defense
+		897 Sp. Atk
+		71 Sp. Def
+		62 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+	Focus 2: Poison
+  ⚔️ Base Move Sets
+	Move 1: Drain Punch (Unlimited)
+	Move 2: Brick Break (Unlimited)
+	Move 3: Hammer Arm (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: Giga Impact (Uses 1)
+	Sync Move: Fighting Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Healthy Advantage 4
+	Passive 3: Debut: Fighting Zone
+	Passive 4: Fighting Shift
+	Passive 5: Sync Freebie
+	Passive 6: S-Move: Physical Boost ↑2 9
+	Passive 7: Fighting Zone Extension 5
+	Passive 8: Fighting Zone: Team Moves ↑ 3
+	Passive 9: Fighting Zone: S-Moves ↑ 5
+	Passive 10: Brawling Acceleration 2
+	Passive 11: Lessen Poison 7
+	Passive 12: Pinpoint Entry 3
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+
+  NPC Right 2-1: Lass - Breloom
+ 	Weakness: Poison
+		16250 HP
+		598 Attack
+		71 Defense
+		598 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Drain Punch (Unlimited)
+	Move 2: Close Combat (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Drain Punch (Unlimited)
+	Move 5: Rock Slide (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Fighting Zone Extension 3
+	Passive 3: Pinpoint Entry 1
+
+  NPC Left 3-1: Ace Trainer - Chesnaught
+ 	Weakness: Poison
+		16250 HP
+		598 Attack
+		71 Defense
+		598 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Double-Edge (Unlimited)
+	Move 2: Close Combat (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Double-Edge (Unlimited)
+	Move 5: Hyper Beam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Fighting Shift
+	Passive 3: Standfast 9
+	Passive 4: Fighting Zone Extension 3
+	Passive 5: Pinpoint Entry 1
+
+
+---
+Battle Challenge! Round 2 (Ultra Hard)
+Rec.Lv: Lv 140
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 🍬 4★ Support Move Candy (x1)
+Difficulty: Ultra Hard Single
+Start: 31/12/2026 15:00:00
+End: 22/1/2027 06:00:00
+Weakness: Flying Poison
+Enemy will use Attack: Fighting, Trainer Moves, Normal, Rock
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Fighting Zone
+	Focus 2: Physical Moves ↑ Next
+  NPC Center 1-1: Paxton - Emboar
+ 	Weakness: Flying
+		30800 HP
+		1497 Attack
+		83 Defense
+		1497 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+	Focus 2: Poison
+  ⚔️ Base Move Sets
+	Move 1: Drain Punch (Unlimited)
+	Move 2: Brick Break (Unlimited)
+	Move 3: Hammer Arm (Unlimited)
+	Move 4: X Speed All (Uses 1)
+	Move 5: X Attack All (Uses 1)
+	Move 6: Giga Impact (Uses 1)
+	Sync Move: Fighting Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Healthy Advantage 4
+	Passive 3: Debut: Fighting Zone
+	Passive 4: Fighting Shift
+	Passive 5: Sync Freebie
+	Passive 6: S-Move: Physical Boost ↑2 9
+	Passive 7: Fighting Zone Extension 5
+	Passive 8: Fighting Zone: Team Moves ↑ 3
+	Passive 9: Fighting Zone: S-Moves ↑ 5
+	Passive 10: Brawling Acceleration 2
+	Passive 11: Lessen Poison 7
+	Passive 12: Pinpoint Entry 3
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Poison (Remove)
+
+  NPC Right 2-1: Lass - Breloom
+ 	Weakness: Poison
+		19250 HP
+		998 Attack
+		83 Defense
+		998 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Drain Punch (Unlimited)
+	Move 2: Close Combat (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Drain Punch (Unlimited)
+	Move 5: Rock Slide (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Fighting Zone Extension 3
+	Passive 3: Pinpoint Entry 1
+
+  NPC Left 3-1: Ace Trainer - Chesnaught
+ 	Weakness: Poison
+		19250 HP
+		998 Attack
+		83 Defense
+		998 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  📢🎯 Focus on these!
+	Focus 1: Physical Moves
+  ⚔️ Base Move Sets
+	Move 1: Double-Edge (Unlimited)
+	Move 2: Close Combat (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Double-Edge (Unlimited)
+	Move 5: Hyper Beam (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Wise Entry ×3
+	Passive 2: Fighting Shift
+	Passive 3: Standfast 9
+	Passive 4: Fighting Zone Extension 3
+	Passive 5: Pinpoint Entry 1
+
+
+
+=======================END=======================
+
+
+Story Event Sub-zero—My Past, My Future
+
+Total First-Time Reward
+
+💎 Gems x390 
+🍬 3★ Tech Move Candy x1 
+🍬 4★ Strike Move Candy x1 
+---------------------
+Featured Quest
+Challenge Pasio’s Trainers: Part 1 (Normal)
+Challenge Pasio’s Trainers: Part 2 (Hard)
+Challenge Pasio’s Trainers: Part 3 (Very Hard)
+Challenge Pasio’s Trainers: Part 4 (Super Hard)
+Daily Extreme Battle 1 (Ultra Hard)
+
+Items Target
+Event Voucher F
+
+Featured Sync Pair 
+Grusha & Cetitan (Male♂️) x1.6
+Volkner & Luxray (Male♂️) x1.4
+Brycen & Cryogonal (Genderless) x1.4
+
+Featured Types 
+Ice x1.2
+
+Detail Quest
+---
+Meeting Grusha
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Challenge Pasio’s Trainers: Part 1 (Normal)
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+
+---
+Smoldering Flame
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Challenge Pasio’s Trainers: Part 2 (Hard)
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+
+---
+Young and Overconfident
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Challenge Pasio’s Trainers: Part 3 (Very Hard)
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+
+---
+The Course of Life
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+	- New Quest: 🚩 Challenge Pasio’s Trainers: Part 4 (Super Hard)
+	- New Quest: 🚩 Daily Extreme Battle 1 (Ultra Hard)
+	- New Quest: 🚩 Battle Challenge! Round 1 (Super Hard)
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+
+---
+Challenge Pasio’s Trainers: Part 1 (Normal)
+Rec.Lv: Lv 10
+Required Stamina: 10
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Voucher F (x7)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x30)
+	- New Quest: 🚩 Smoldering Flame
+Difficulty: Normal Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Ice
+Enemy will use Attack: Dragon, Trainer Moves, Rock, Psychic, Dark, Grass
+
+Battle 1
+🎁 Rate Drop Rewards
+  160 XP - 200 Coins
+	[50%] 1~2 🎟️ Event Voucher F (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Ace Trainer Robbie
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Ace Trainer - Altaria
+ 	Weakness: Ice
+		945 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		16 Speed
+  ⚔️ Base Move Sets
+	Move 1: Outrage (Unlimited)
+	Move 2: Dragon Claw (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Attack All (Uses 1)
+	Sync Move: Dragon Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Clearheaded
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Scientist - Claydol
+ 	Weakness: Ice
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Zen Headbutt (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Street Thug - Cacturne
+ 	Weakness: Ice
+		189 HP
+		9 Attack
+		11 Defense
+		9 Sp. Atk
+		11 Sp. Def
+		22 Speed
+  ⚔️ Base Move Sets
+	Move 1: Power Trip (Unlimited)
+	Move 2: Bullet Seed (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Pasio’s Trainers: Part 2 (Hard)
+Rec.Lv: Lv 50
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Voucher F (x14)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x30)
+	- New Quest: 🚩 Young and Overconfident
+Difficulty: Hard Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Ice
+Enemy will use Attack: Dragon, Trainer Moves, Rock, Psychic, Dark, Grass
+
+Battle 1
+🎁 Rate Drop Rewards
+  750 XP - 400 Coins
+	[50%] 1~3 🎟️ Event Voucher F (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Ace Trainer Robbie
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Ace Trainer - Altaria
+ 	Weakness: Ice
+		3000 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		78 Speed
+  ⚔️ Base Move Sets
+	Move 1: Outrage (Unlimited)
+	Move 2: Dragon Claw (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Attack All (Uses 1)
+	Sync Move: Dragon Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Clearheaded
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Scientist - Claydol
+ 	Weakness: Ice
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Zen Headbutt (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Street Thug - Cacturne
+ 	Weakness: Ice
+		600 HP
+		126 Attack
+		35 Defense
+		126 Sp. Atk
+		35 Sp. Def
+		104 Speed
+  ⚔️ Base Move Sets
+	Move 1: Power Trip (Unlimited)
+	Move 2: Bullet Seed (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Pasio’s Trainers: Part 3 (Very Hard)
+Rec.Lv: Lv 80
+Required Stamina: 15
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Voucher F (x16)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x30)
+	- New Quest: 🚩 The Course of Life
+Difficulty: Very Hard Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Ice
+Enemy will use Attack: Dragon, Trainer Moves, Rock, Psychic, Dark, Grass
+
+Battle 1
+🎁 Rate Drop Rewards
+  1200 XP - 600 Coins
+	[50%] 1~3 🎟️ Event Voucher F (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Ace Trainer Robbie
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Ace Trainer - Altaria
+ 	Weakness: Ice
+		4125 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		135 Speed
+  ⚔️ Base Move Sets
+	Move 1: Outrage (Unlimited)
+	Move 2: Dragon Claw (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Attack All (Uses 1)
+	Sync Move: Dragon Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Clearheaded
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Scientist - Claydol
+ 	Weakness: Ice
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Zen Headbutt (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Street Thug - Cacturne
+ 	Weakness: Ice
+		825 HP
+		372 Attack
+		55 Defense
+		372 Sp. Atk
+		55 Sp. Def
+		180 Speed
+  ⚔️ Base Move Sets
+	Move 1: Power Trip (Unlimited)
+	Move 2: Bullet Seed (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Challenge Pasio’s Trainers: Part 4 (Super Hard)
+Rec.Lv: Lv 100
+Required Stamina: 20
+Use Skip Ticket: Yes
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Voucher F (x26)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x30)
+Difficulty: Super Hard Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Ice
+Enemy will use Attack: Dragon, Trainer Moves, Rock, Psychic, Dark, Grass
+
+Battle 1
+🎁 Rate Drop Rewards
+  2500 XP - 1500 Coins
+	[50%] 1~4 🎟️ Event Voucher F (x1)
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 2
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Ace Trainer Robbie
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Ace Trainer - Altaria
+ 	Weakness: Ice
+		4875 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		141 Speed
+  ⚔️ Base Move Sets
+	Move 1: Outrage (Unlimited)
+	Move 2: Dragon Claw (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Attack All (Uses 1)
+	Sync Move: Dragon Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Clearheaded
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Scientist - Claydol
+ 	Weakness: Ice
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Zen Headbutt (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Street Thug - Cacturne
+ 	Weakness: Ice
+		975 HP
+		690 Attack
+		71 Defense
+		690 Sp. Atk
+		71 Sp. Def
+		188 Speed
+  ⚔️ Base Move Sets
+	Move 1: Power Trip (Unlimited)
+	Move 2: Bullet Seed (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Daily Extreme Battle 1 (Ultra Hard)
+Rec.Lv: Lv 140
+Number of times played: 1
+Required Stamina: 30
+Type Story: Events 
+Completion Rewards:
+	- Item 1: 🎟️ Event Voucher F (x100)
+First-Time Rewards:
+	- Item 1: 💎 Gems (x30)
+The quest resets daily until the event concludes
+Difficulty: Ultra Hard Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Ice
+Enemy will use Attack: Dragon, Trainer Moves, Rock, Psychic, Dark, Grass
+
+Battle 1
+🎁 Rate Drop Rewards
+  3000 XP - 2000 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 3
+Enemy Gauge Limit: 6
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): Default
+⚠️ Boss Hints
+Name NPC: Ace Trainer Robbie
+🔁 Enemy Team Turn Order: 1 -> 2 -> 1 -> 3 -> loop
+  NPC Center 1-1: Ace Trainer - Altaria
+ 	Weakness: Ice
+		5775 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		153 Speed
+  ⚔️ Base Move Sets
+	Move 1: Outrage (Unlimited)
+	Move 2: Dragon Claw (Uses 2)
+	Move 3: X Speed All (Uses 1)
+	Move 4: X Attack All (Uses 1)
+	Sync Move: Dragon Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Clearheaded
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Lessen Confusion (Remove)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Right 2-1: Scientist - Claydol
+ 	Weakness: Ice
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Rock Tomb (Unlimited)
+	Move 2: Zen Headbutt (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+  NPC Left 3-1: Street Thug - Cacturne
+ 	Weakness: Ice
+		1155 HP
+		1152 Attack
+		83 Defense
+		1152 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Power Trip (Unlimited)
+	Move 2: Bullet Seed (Unlimited)
+  🔁 Move Rotation
+	Pattern: Auto (game picks move) -> stop
+
+
+---
+Battle Challenge! Round 1 (Super Hard)
+Rec.Lv: Lv 110
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- New Quest: 🚩 Battle Challenge! Round 2 (Ultra Hard)
+	- Item 3: 🍬 3★ Tech Move Candy (x1)
+Difficulty: Super Hard Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Electric Ice
+Enemy will use Attack: Flying, Normal, Trainer Moves, Fire
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Flying Zone
+	Focus 2: Physical Moves
+	Focus 3: Defense Down
+  NPC Center 1-1: Malva - Talonflame
+ 	Weakness: Electric
+		16500 HP
+		602 Attack
+		65 Defense
+		602 Sp. Atk
+		65 Sp. Def
+		60 Speed
+  📢🎯 Focus on these!
+	Focus 1: Attack Down
+	Focus 2: Sp. Atk Down
+  ⚔️ Base Move Sets
+	Move 1: Brave Bird (Unlimited)
+	Move 2: Aerial Ace (Unlimited)
+	Move 3: Swift (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Move 5: Giga Impact (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Flying Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Stout Heart 3
+	Passive 2: Steady Resolve 3
+	Passive 3: Landing Pad
+	Passive 4: Barrel Roll 2
+	Passive 5: S-Move: Flying Zone
+	Passive 6: Flying Zone Extension 5
+	Passive 7: Brain Sync 5
+	Passive 8: Brawn Sync 5
+	Passive 9: Standfast 9
+	Passive 10: Flying Shift
+	Passive 11: Ferocious Entry 2
+	Passive 12: Move Gauge Refresh 9
+	Passive 13: Team Pinpoint Entry 1
+	Passive 14: Defense Crush 9
+	Passive 15: Catalyst
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Stout Heart (Remove)
+	● Steady Resolve (Remove)
+
+  NPC Right 2-1: Beauty - Fearow
+ 	Weakness: Ice
+		6000 HP
+		602 Attack
+		65 Defense
+		602 Sp. Atk
+		65 Sp. Def
+		184 Speed
+  ⚔️ Base Move Sets
+	Move 1: Aerial Ace (Unlimited)
+	Move 2: Quick Attack (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Aerial Ace (Unlimited)
+	Move 5: Heat Wave (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Flying Zone Extension 5
+	Passive 2: Barrel Roll 2
+	Passive 3: Flying Shift
+	Passive 4: Defense Crush 9
+
+  NPC Left 3-1: Ace Trainer - Swellow
+ 	Weakness: Ice
+		6000 HP
+		430 Attack
+		65 Defense
+		430 Sp. Atk
+		65 Sp. Def
+		184 Speed
+  ⚔️ Base Move Sets
+	Move 1: Brave Bird (Unlimited)
+	Move 2: Quick Attack (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Brave Bird (Unlimited)
+	Move 5: Heat Wave (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Flying Zone Extension 5
+	Passive 2: Barrel Roll 2
+	Passive 3: Flying Shift
+	Passive 4: Standfast 9
+	Passive 5: Defense Crush 9
+
+
+---
+Battle Challenge! Round 2 (Ultra Hard)
+Rec.Lv: Lv 140
+No Stamina Required
+Type Story: Events 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x100)
+	- Item 2: 🍬 4★ Strike Move Candy (x1)
+Difficulty: Ultra Hard Single
+Start: 23/1/2027 06:00:00
+End: 12/2/2027 06:00:00
+Weakness: Electric Ice
+Enemy will use Attack: Flying, Normal, Trainer Moves, Fire
+
+Battle 1
+🎁 Rate Drop Rewards
+  0 XP - 0 Coins
+🔼 Passive Damage Reduction (Enemy): Center Only - Level 4
+Enemy Gauge Limit: 4
+Enemy Sync Countdown: 6
+Speed Recovery Gauge (Enemy): 68.7%
+⚠️ Boss Hints
+🚨 Watch out for these!
+	Focus 1: Flying Zone
+	Focus 2: Physical Moves
+	Focus 3: Defense Down
+  NPC Center 1-1: Malva - Talonflame
+ 	Weakness: Electric
+		21175 HP
+		1344 Attack
+		83 Defense
+		1344 Sp. Atk
+		83 Sp. Def
+		67 Speed
+  📢🎯 Focus on these!
+	Focus 1: Attack Down
+	Focus 2: Sp. Atk Down
+  ⚔️ Base Move Sets
+	Move 1: Brave Bird (Unlimited)
+	Move 2: Aerial Ace (Unlimited)
+	Move 3: Swift (Uses 1)
+	Move 4: X Speed All (Uses 1)
+	Move 5: Giga Impact (Uses 1)
+	Move 6: X Attack All (Uses 1)
+	Sync Move: Flying Sync Impact
+  🛡️ Base Passive Sets
+	Passive 1: Stout Heart 3
+	Passive 2: Steady Resolve 3
+	Passive 3: Landing Pad
+	Passive 4: Barrel Roll 2
+	Passive 5: S-Move: Flying Zone
+	Passive 6: Flying Zone Extension 5
+	Passive 7: Brain Sync 5
+	Passive 8: Brawn Sync 5
+	Passive 9: Standfast 9
+	Passive 10: Flying Shift
+	Passive 11: Ferocious Entry 2
+	Passive 12: Move Gauge Refresh 9
+	Passive 13: Team Pinpoint Entry 1
+	Passive 14: Defense Crush 9
+	Passive 15: Catalyst
+  🔼 Upgrade/Downgrade Passive Damage Reduction
+	● Stout Heart (Remove)
+	● Steady Resolve (Remove)
+
+  NPC Right 2-1: Beauty - Fearow
+ 	Weakness: Ice
+		7700 HP
+		1344 Attack
+		83 Defense
+		1344 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Aerial Ace (Unlimited)
+	Move 2: Quick Attack (Uses 1)
+	Move 3: X Defense All (Uses 1)
+	Move 4: Aerial Ace (Unlimited)
+	Move 5: Heat Wave (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Flying Zone Extension 5
+	Passive 2: Barrel Roll 2
+	Passive 3: Flying Shift
+	Passive 4: Defense Crush 9
+
+  NPC Left 3-1: Ace Trainer - Swellow
+ 	Weakness: Ice
+		7700 HP
+		960 Attack
+		83 Defense
+		960 Sp. Atk
+		83 Sp. Def
+		204 Speed
+  ⚔️ Base Move Sets
+	Move 1: Brave Bird (Unlimited)
+	Move 2: Quick Attack (Uses 1)
+	Move 3: X Sp. Def All (Uses 1)
+	Move 4: Brave Bird (Unlimited)
+	Move 5: Heat Wave (Unlimited)
+  🛡️ Base Passive Sets
+	Passive 1: Flying Zone Extension 5
+	Passive 2: Barrel Roll 2
+	Passive 3: Flying Shift
+	Passive 4: Standfast 9
+	Passive 5: Defense Crush 9
+
+
+
+=======================END=======================
+
+
+🤝 A day with Arc Suit Grusha
+
+Total First-Time Reward
+
+💎 Gems x10 
+---------------------
+Detail Quest
+---
+A Day with Arc Suit Grusha
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+
+
+=======================END=======================
+
+
+🤝 A day with Arc Suit Kieran
+
+Total First-Time Reward
+
+💎 Gems x10 
+---------------------
+Detail Quest
+---
+A Day with Arc Suit Kieran
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+
+
+=======================END=======================
+
+
+🤝 A day with Corbeau
+
+Total First-Time Reward
+
+💎 Gems x10 
+---------------------
+Detail Quest
+---
+A Day with Corbeau
+No Stamina Required
+Type Story: Sync Pair Stories 
+First-Time Rewards:
+	- Item 1: 💎 Gems (x10)
+
+
+=======================END=======================
+
+
