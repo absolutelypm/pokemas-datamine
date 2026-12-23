@@ -910,7 +910,7 @@ Name NPC: Lass Brianna
 	Move 4: X Sp. Atk (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Lass - Alcremie
  	Weakness: Steel
@@ -925,7 +925,7 @@ Name NPC: Lass Brianna
 	Move 2: Dazzling Gleam (Uses 1)
 	Move 3: X Sp. Atk (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Alcremie
  	Weakness: Steel
@@ -940,7 +940,7 @@ Name NPC: Lass Brianna
 	Move 2: Light Screen (Uses 1)
 	Move 3: X Speed (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -995,7 +995,7 @@ Name NPC: Lass Brianna
 	Move 4: X Sp. Atk (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Lass - Alcremie
  	Weakness: Steel
@@ -1010,7 +1010,7 @@ Name NPC: Lass Brianna
 	Move 2: Dazzling Gleam (Uses 1)
 	Move 3: X Sp. Atk (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Alcremie
  	Weakness: Steel
@@ -1025,7 +1025,7 @@ Name NPC: Lass Brianna
 	Move 2: Light Screen (Uses 1)
 	Move 3: X Speed (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -1080,7 +1080,7 @@ Name NPC: Lass Brianna
 	Move 4: X Sp. Atk (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Lass - Alcremie
  	Weakness: Steel
@@ -1095,7 +1095,7 @@ Name NPC: Lass Brianna
 	Move 2: Dazzling Gleam (Uses 1)
 	Move 3: X Sp. Atk (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Alcremie
  	Weakness: Steel
@@ -1110,7 +1110,7 @@ Name NPC: Lass Brianna
 	Move 2: Light Screen (Uses 1)
 	Move 3: X Speed (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -1165,7 +1165,7 @@ Name NPC: Lass Brianna
 	Move 4: X Sp. Atk (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Lass - Alcremie
  	Weakness: Steel
@@ -1180,7 +1180,7 @@ Name NPC: Lass Brianna
 	Move 2: Dazzling Gleam (Uses 1)
 	Move 3: X Sp. Atk (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Alcremie
  	Weakness: Steel
@@ -1195,7 +1195,7 @@ Name NPC: Lass Brianna
 	Move 2: Light Screen (Uses 1)
 	Move 3: X Speed (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -1250,7 +1250,7 @@ Name NPC: Lass Brianna
 	Move 4: X Sp. Atk (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Lass - Alcremie
  	Weakness: Steel
@@ -1265,7 +1265,7 @@ Name NPC: Lass Brianna
 	Move 2: Dazzling Gleam (Uses 1)
 	Move 3: X Sp. Atk (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Alcremie
  	Weakness: Steel
@@ -1280,7 +1280,7 @@ Name NPC: Lass Brianna
 	Move 2: Light Screen (Uses 1)
 	Move 3: X Speed (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -1350,7 +1350,7 @@ Name NPC: Lass Annabelle
 	Move 4: X Accuracy All (Uses 1)
 	Sync Move: Electric Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Lass - Pikachu
  	Weakness: Ground
@@ -1365,7 +1365,7 @@ Name NPC: Lass Annabelle
 	Move 2: Headbutt (Unlimited)
 	Move 3: X Sp. Def (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Pikachu
  	Weakness: Ground
@@ -1380,7 +1380,7 @@ Name NPC: Lass Annabelle
 	Move 2: Headbutt (Unlimited)
 	Move 3: X Sp. Def (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -1435,7 +1435,7 @@ Name NPC: Lass Annabelle
 	Move 4: X Accuracy All (Uses 1)
 	Sync Move: Electric Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Preschooler - Mareep
  	Weakness: Ground
@@ -1450,7 +1450,7 @@ Name NPC: Lass Annabelle
 	Move 2: Headbutt (Unlimited)
 	Move 3: X Sp. Def (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Mareep
  	Weakness: Ground
@@ -1465,7 +1465,7 @@ Name NPC: Lass Annabelle
 	Move 2: Headbutt (Unlimited)
 	Move 3: X Sp. Def (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 
@@ -2422,7 +2422,7 @@ Name NPC: Masked Man
 	Move 4: X Speed All (Uses 1)
 	Sync Move: Dark Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Pokémon Ranger - Togekiss
  	Weakness: Steel
@@ -2436,7 +2436,7 @@ Name NPC: Masked Man
 	Move 1: Ice Punch (Unlimited)
 	Move 2: Ice Beam (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Camper - Abomasnow
  	Weakness: Rock
@@ -2450,7 +2450,7 @@ Name NPC: Masked Man
 	Move 1: Air Cutter (Uses 1)
 	Move 2: Air Slash (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -2496,7 +2496,7 @@ Name NPC: Masked Man
 	Move 4: X Speed All (Uses 1)
 	Sync Move: Dark Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Pokémon Ranger - Togekiss
  	Weakness: Steel
@@ -2510,7 +2510,7 @@ Name NPC: Masked Man
 	Move 1: Ice Punch (Unlimited)
 	Move 2: Ice Beam (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Camper - Abomasnow
  	Weakness: Rock
@@ -2524,7 +2524,7 @@ Name NPC: Masked Man
 	Move 1: Air Cutter (Uses 1)
 	Move 2: Air Slash (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -2570,7 +2570,7 @@ Name NPC: Masked Man
 	Move 4: X Speed All (Uses 1)
 	Sync Move: Dark Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Pokémon Ranger - Togekiss
  	Weakness: Steel
@@ -2584,7 +2584,7 @@ Name NPC: Masked Man
 	Move 1: Ice Punch (Unlimited)
 	Move 2: Ice Beam (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Camper - Abomasnow
  	Weakness: Rock
@@ -2598,7 +2598,7 @@ Name NPC: Masked Man
 	Move 1: Air Cutter (Uses 1)
 	Move 2: Air Slash (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -2643,7 +2643,7 @@ Name NPC: Masked Man
 	Move 4: X Speed All (Uses 1)
 	Sync Move: Dark Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Pokémon Ranger - Togekiss
  	Weakness: Steel
@@ -2657,7 +2657,7 @@ Name NPC: Masked Man
 	Move 1: Ice Punch (Unlimited)
 	Move 2: Ice Beam (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Camper - Abomasnow
  	Weakness: Rock
@@ -2671,7 +2671,7 @@ Name NPC: Masked Man
 	Move 1: Air Cutter (Uses 1)
 	Move 2: Air Slash (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -2716,7 +2716,7 @@ Name NPC: Masked Man
 	Move 4: X Speed All (Uses 1)
 	Sync Move: Dark Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Pokémon Ranger - Togekiss
  	Weakness: Steel
@@ -2730,7 +2730,7 @@ Name NPC: Masked Man
 	Move 1: Ice Punch (Unlimited)
 	Move 2: Ice Beam (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Camper - Abomasnow
  	Weakness: Rock
@@ -2744,7 +2744,7 @@ Name NPC: Masked Man
 	Move 1: Air Cutter (Uses 1)
 	Move 2: Air Slash (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -3064,7 +3064,7 @@ Name NPC: Beauty Anais
 	Move 4: X Sp. Atk All (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Poké Fan - Milotic
  	Weakness: Grass
@@ -3078,7 +3078,7 @@ Name NPC: Beauty Anais
 	Move 1: Play Rough (Unlimited)
 	Move 2: Crunch (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Tyrantrum
  	Weakness: Dragon
@@ -3092,7 +3092,7 @@ Name NPC: Beauty Anais
 	Move 1: Draining Kiss (Unlimited)
 	Move 2: Disarming Voice (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -3138,7 +3138,7 @@ Name NPC: Beauty Anais
 	Move 4: X Sp. Atk All (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Poké Fan - Milotic
  	Weakness: Grass
@@ -3152,7 +3152,7 @@ Name NPC: Beauty Anais
 	Move 1: Play Rough (Unlimited)
 	Move 2: Crunch (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Tyrantrum
  	Weakness: Dragon
@@ -3166,7 +3166,7 @@ Name NPC: Beauty Anais
 	Move 1: Draining Kiss (Unlimited)
 	Move 2: Disarming Voice (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -3212,7 +3212,7 @@ Name NPC: Beauty Anais
 	Move 4: X Sp. Atk All (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Poké Fan - Milotic
  	Weakness: Grass
@@ -3226,7 +3226,7 @@ Name NPC: Beauty Anais
 	Move 1: Play Rough (Unlimited)
 	Move 2: Crunch (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Tyrantrum
  	Weakness: Dragon
@@ -3240,7 +3240,7 @@ Name NPC: Beauty Anais
 	Move 1: Draining Kiss (Unlimited)
 	Move 2: Disarming Voice (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -3285,7 +3285,7 @@ Name NPC: Beauty Anais
 	Move 4: X Sp. Atk All (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Poké Fan - Milotic
  	Weakness: Grass
@@ -3299,7 +3299,7 @@ Name NPC: Beauty Anais
 	Move 1: Play Rough (Unlimited)
 	Move 2: Crunch (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Tyrantrum
  	Weakness: Dragon
@@ -3313,7 +3313,7 @@ Name NPC: Beauty Anais
 	Move 1: Draining Kiss (Unlimited)
 	Move 2: Disarming Voice (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -3358,7 +3358,7 @@ Name NPC: Beauty Anais
 	Move 4: X Sp. Atk All (Uses 1)
 	Sync Move: Fairy Sync Beam
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Poké Fan - Milotic
  	Weakness: Grass
@@ -3372,7 +3372,7 @@ Name NPC: Beauty Anais
 	Move 1: Play Rough (Unlimited)
 	Move 2: Crunch (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Lass - Tyrantrum
  	Weakness: Dragon
@@ -3386,7 +3386,7 @@ Name NPC: Beauty Anais
 	Move 1: Draining Kiss (Unlimited)
 	Move 2: Disarming Voice (Uses 1)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -3710,7 +3710,7 @@ Name NPC: Masked Woman
   🔼 Upgrade/Downgrade Passive Damage Reduction
 	● Lessen Poison (Remove)
   🔁 Move Rotation
-	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> reset
 
   NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
  	Weakness: Poison
@@ -3725,7 +3725,7 @@ Name NPC: Masked Woman
 	Move 2: X Sp. Atk All (Uses 1)
 	Move 3: Air Cutter (Uses 1)
   🔁 Move Rotation
-	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> reset
 
   NPC Left 3-1: Rising Star (Team Break) - Jumpluff
  	Weakness: Poison
@@ -3739,7 +3739,7 @@ Name NPC: Masked Woman
 	Move 1: Dazzling Gleam (Uses 1)
 	Move 2: Giga Drain (Unlimited)
   🔁 Move Rotation
-	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+	Pattern: Dazzling Gleam -> Giga Drain -> reset
 
 
 ---
@@ -3793,7 +3793,7 @@ Name NPC: Masked Woman
   🔼 Upgrade/Downgrade Passive Damage Reduction
 	● Lessen Poison (Remove)
   🔁 Move Rotation
-	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> reset
 
   NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
  	Weakness: Poison
@@ -3808,7 +3808,7 @@ Name NPC: Masked Woman
 	Move 2: X Sp. Atk All (Uses 1)
 	Move 3: Air Cutter (Uses 1)
   🔁 Move Rotation
-	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> reset
 
   NPC Left 3-1: Rising Star (Team Break) - Jumpluff
  	Weakness: Poison
@@ -3822,7 +3822,7 @@ Name NPC: Masked Woman
 	Move 1: Dazzling Gleam (Uses 1)
 	Move 2: Giga Drain (Unlimited)
   🔁 Move Rotation
-	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+	Pattern: Dazzling Gleam -> Giga Drain -> reset
 
 
 ---
@@ -3876,7 +3876,7 @@ Name NPC: Masked Woman
   🔼 Upgrade/Downgrade Passive Damage Reduction
 	● Lessen Poison (Remove)
   🔁 Move Rotation
-	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> reset
 
   NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
  	Weakness: Poison
@@ -3891,7 +3891,7 @@ Name NPC: Masked Woman
 	Move 2: X Sp. Atk All (Uses 1)
 	Move 3: Air Cutter (Uses 1)
   🔁 Move Rotation
-	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> reset
 
   NPC Left 3-1: Rising Star (Team Break) - Jumpluff
  	Weakness: Poison
@@ -3905,7 +3905,7 @@ Name NPC: Masked Woman
 	Move 1: Dazzling Gleam (Uses 1)
 	Move 2: Giga Drain (Unlimited)
   🔁 Move Rotation
-	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+	Pattern: Dazzling Gleam -> Giga Drain -> reset
 
 
 ---
@@ -3958,7 +3958,7 @@ Name NPC: Masked Woman
   🔼 Upgrade/Downgrade Passive Damage Reduction
 	● Lessen Poison (Remove)
   🔁 Move Rotation
-	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> reset
 
   NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
  	Weakness: Poison
@@ -3973,7 +3973,7 @@ Name NPC: Masked Woman
 	Move 2: X Sp. Atk All (Uses 1)
 	Move 3: Air Cutter (Uses 1)
   🔁 Move Rotation
-	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> reset
 
   NPC Left 3-1: Rising Star (Team Break) - Jumpluff
  	Weakness: Poison
@@ -3987,7 +3987,7 @@ Name NPC: Masked Woman
 	Move 1: Dazzling Gleam (Uses 1)
 	Move 2: Giga Drain (Unlimited)
   🔁 Move Rotation
-	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+	Pattern: Dazzling Gleam -> Giga Drain -> reset
 
 
 ---
@@ -4040,7 +4040,7 @@ Name NPC: Masked Woman
   🔼 Upgrade/Downgrade Passive Damage Reduction
 	● Lessen Poison 5
   🔁 Move Rotation
-	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> stop (empty slot 5/6 skipped)
+	Pattern: Body Slam -> X Speed All -> Moonblast -> X Sp. Atk All -> reset
 
   NPC Right 2-1: Black Belt (Team Break) - Nuzleaf
  	Weakness: Poison
@@ -4055,7 +4055,7 @@ Name NPC: Masked Woman
 	Move 2: X Sp. Atk All (Uses 1)
 	Move 3: Air Cutter (Uses 1)
   🔁 Move Rotation
-	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> stop (empty slot 4/5/6 skipped)
+	Pattern: Energy Ball -> X Sp. Atk All -> Air Cutter -> reset
 
   NPC Left 3-1: Rising Star (Team Break) - Jumpluff
  	Weakness: Poison
@@ -4069,7 +4069,7 @@ Name NPC: Masked Woman
 	Move 1: Dazzling Gleam (Uses 1)
 	Move 2: Giga Drain (Unlimited)
   🔁 Move Rotation
-	Pattern: Dazzling Gleam -> Giga Drain -> stop (empty slot 3/4/5/6 skipped)
+	Pattern: Dazzling Gleam -> Giga Drain -> reset
 
 
 ---
@@ -4401,7 +4401,7 @@ Name NPC: Ace Trainer Robbie
   🛡️ Base Passive Sets
 	Passive 1: Clearheaded
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Scientist - Claydol
  	Weakness: Ice
@@ -4415,7 +4415,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Rock Tomb (Unlimited)
 	Move 2: Zen Headbutt (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Street Thug - Cacturne
  	Weakness: Ice
@@ -4429,7 +4429,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Power Trip (Unlimited)
 	Move 2: Bullet Seed (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -4477,7 +4477,7 @@ Name NPC: Ace Trainer Robbie
   🛡️ Base Passive Sets
 	Passive 1: Clearheaded
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Scientist - Claydol
  	Weakness: Ice
@@ -4491,7 +4491,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Rock Tomb (Unlimited)
 	Move 2: Zen Headbutt (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Street Thug - Cacturne
  	Weakness: Ice
@@ -4505,7 +4505,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Power Trip (Unlimited)
 	Move 2: Bullet Seed (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -4553,7 +4553,7 @@ Name NPC: Ace Trainer Robbie
   🛡️ Base Passive Sets
 	Passive 1: Clearheaded
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Scientist - Claydol
  	Weakness: Ice
@@ -4567,7 +4567,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Rock Tomb (Unlimited)
 	Move 2: Zen Headbutt (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Street Thug - Cacturne
  	Weakness: Ice
@@ -4581,7 +4581,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Power Trip (Unlimited)
 	Move 2: Bullet Seed (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -4628,7 +4628,7 @@ Name NPC: Ace Trainer Robbie
   🛡️ Base Passive Sets
 	Passive 1: Clearheaded
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Scientist - Claydol
  	Weakness: Ice
@@ -4642,7 +4642,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Rock Tomb (Unlimited)
 	Move 2: Zen Headbutt (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Street Thug - Cacturne
  	Weakness: Ice
@@ -4656,7 +4656,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Power Trip (Unlimited)
 	Move 2: Bullet Seed (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
@@ -4705,7 +4705,7 @@ Name NPC: Ace Trainer Robbie
   🔼 Upgrade/Downgrade Passive Damage Reduction
 	● Lessen Confusion (Remove)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Right 2-1: Scientist - Claydol
  	Weakness: Ice
@@ -4719,7 +4719,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Rock Tomb (Unlimited)
 	Move 2: Zen Headbutt (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
   NPC Left 3-1: Street Thug - Cacturne
  	Weakness: Ice
@@ -4733,7 +4733,7 @@ Name NPC: Ace Trainer Robbie
 	Move 1: Power Trip (Unlimited)
 	Move 2: Bullet Seed (Unlimited)
   🔁 Move Rotation
-	Pattern: Auto (game picks move) -> stop
+	Pattern: Auto (game picks move)
 
 
 ---
