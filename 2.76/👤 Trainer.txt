@@ -378,7 +378,7 @@ Type: Poison
 Category: Physical
 User: Pokemon
 Description: Has a chance (30%) of leaving the target poisoned.
-Power: 92 (1)/110 (5↑ MAX) | Accuracy: 100 | Gauge: 3 | Target: An opponent | Effect Tag: -- | Max uses: --
+Power: 92 (1)/110 (5↑ MAX) → 276 (1)/330 (5↑ MAX) (Passive Effect: The Best Part of Battle) | Accuracy: 100 | Gauge: 3 | Target: An opponent | Effect Tag: -- | Max uses: --
 
 Move 2: Kalos Passion
 Category: Status
